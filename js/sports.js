@@ -394,6 +394,9 @@ function loadHouse() {
 function afterHouse() {
   const h = S.house;
   if (S.houseRole === 'owner') pullOwnerMirror();
+  // v11/28 (Scott: "thats been done before"): a household made before the relay knew about households is sent once when the owner opens
+  // Marvel Magic, and again whenever this device's copy is out of date - no need to edit the household first
+  if (S.houseRole === 'owner' && h && window.mmMembership && mmMembership.houseState && mmMembership.houseState(h.memberEmails || []) === 'pending') houseShare(h);
   if (h && S.houseRole === 'member' && (h.services || []).length) { S.mine = [...new Set([...S.mine, ...h.services])]; save('mine', S.mine); }   // the household's services
   if (h && h.kidsPin && !S.kids.pin) { S.kids = { ...S.kids, pin: h.kidsPin }; save('kids', S.kids); }
   draw();
