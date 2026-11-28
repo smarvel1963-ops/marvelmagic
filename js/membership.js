@@ -10,6 +10,10 @@
 //    can't be reached the device stays unlocked for 2 more weeks (a relay problem never locks out a paying household).
 //  - one membership covers up to 6 TVs and phones (the relay's own household list, separate from the Hub apps).
 // Nothing in the app is deleted while it is locked; joining opens everything again.
+// v11/28 HOUSEHOLDS (Scott 11/28: "yes build it" - one $4.99 covers up to 6 people in the home, the owner adds them by email, kids need
+//  no email): the owner's household emails (Settings -> My Household, js/sports.js saveHouse) are sent to the relay (task mmhouse, relay
+//  v26) from a device unlocked with the owner's email. A member then unlocks their own phone / TV with THEIR email + the 6-digit code
+//  sent to it; the relay answers "household" while the owner's membership is paid up (or the owner is on the free-for-life list).
 // v11/21 (Scott "yes" to finishing the paywall): the same screen can be opened before day 30 (Settings 'Unlock with my email',
 //  and Whop's ?welcome=1 return after checkout) with a 'Not now' button; a notice shows the last 7 free days, once a day.
 (function () {
@@ -19,7 +23,7 @@
   // payment system inside a store app, so there: no price, no Join button, no QR - members just sign in with their email.
   const storeApp = () => { try { return !!(window.MMNative && typeof MMNative.store === 'function' && MMNative.store()); } catch (e) { return false; } };
   const DAY = 86400000, TRIAL_DAYS = 30, RECHECK_DAYS = 7, GRACE_DAYS = 14;
-  const K_TRIAL = 'mm.trialStart', K_MEMBER = 'mm.member', K_DEV = 'mm.device', K_OWNER = 'mm.owner';
+  const K_TRIAL = 'mm.trialStart', K_MEMBER = 'mm.member', K_DEV = 'mm.device', K_OWNER = 'mm.owner', K_HOUSE = 'mm.houseSync';
   // THE OWNER NEVER LOCKS (Scott 11/21: "my email should never lock out of my own product"). Kept as a SHA-256 of the email, so the
   // address isn't printed in public code. Typing the email is NOT enough (anyone could): the device becomes the owner's only after
   // proof - the 6-digit code emailed to that address, or a Google sign-in with that verified email. Then it never locks and never
@@ -64,8 +68,33 @@
     if (j.valid) { put(K_MEMBER, { buyer, ok: true, checked: Date.now(), status: j.status || '', until: j.until || null }); await makeOwner(buyer); return 'ok'; }
     if (j.status === 'needs code') return 'code';
     const m = member(); if (m && m.buyer === buyer) put(K_MEMBER, Object.assign({}, m, { ok: false, checked: Date.now(), status: j.status || '' }));
-    return j.status === 'not found' ? "We couldn't find a Marvel Magic membership for that email. Use the email you joined with." : (j.status || "That email isn't unlocked yet.");
+    return j.status === 'not found' ? "We couldn't find a Marvel Magic membership for that email. Use the email you joined with - or, in a household, the email the owner added." : (j.status || "That email isn't unlocked yet.");
   }
+  // v11/28 HOUSEHOLDS: send the owner's household emails to the relay. Only works on a device unlocked with the owner's own email
+  // (the relay checks the membership AND that this device proved that email). -> 'ok' | 'unlock' | message. Kept per device.
+  const sameList = (a, b) => JSON.stringify([...(a || [])].sort()) === JSON.stringify([...(b || [])].sort());
+  async function syncHouse(emails) {
+    const list = [...new Set((emails || []).map(e => String(e || '').trim().toLowerCase()).filter(e => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)))].slice(0, 5);
+    const m = member();
+    if (!m || !m.ok || !m.buyer) { put(K_HOUSE, { emails: list, ok: false, status: 'unlock', at: Date.now() }); return 'unlock'; }
+    let j; try { j = await relay({ task: 'mmhouse', buyer: m.buyer, device: device(), app: 'marvelmagic', emails: list }); } catch (e) { j = { error: "Couldn't reach the check - it tries again next time." }; }
+    // relay v26 reply {ok, emails, taken}: 'taken' = already in another home's household (never moved over)
+    const ok = !!(j && j.ok), status = ok ? 'ok' : j && j.status === 'needs code' ? 'unlock' : (j && (j.error || j.status)) || 'not saved';
+    const taken = ok && Array.isArray(j.taken) ? j.taken.map(e => String(e).toLowerCase()) : [];
+    put(K_HOUSE, { emails: list, ok, status, taken, at: Date.now() });
+    return status;
+  }
+  // what the household box shows: shared = the relay holds exactly these emails
+  function houseState(emails) {
+    const h = get(K_HOUSE, null), list = (emails || []).map(e => String(e || '').toLowerCase()).filter(Boolean);
+    if (!list.length) return 'none';
+    if (h && h.ok && sameList(h.emails, list)) return 'shared';
+    return h && h.status === 'unlock' || !(member() || {}).ok ? 'unlock' : 'pending';
+  }
+  const houseTaken = () => (get(K_HOUSE, null) || {}).taken || [];
+  const houseMsg = () => { const h = get(K_HOUSE, null); return h && !h.ok && h.status !== 'unlock' ? String(h.status || '') : ''; };
+  // after this device unlocks with an email, re-send the household the owner set up here (js/sports.js sets mmHouseEmails)
+  function afterUnlock() { try { if (typeof window.mmHouseEmails === 'function') { const e = window.mmHouseEmails(); if (e) syncHouse(e).then(refresh); } } catch (x) { /* the box offers it again */ } }
 
   // ---------------------------------------------------------------- the lock screen
   // v11/18 the pay-to-stay page in the Job / Cooking / Family Hub style (Scott: "build both now same style"): the theater over a
@@ -88,12 +117,12 @@
           ${st ? `<div class="mml-stats" aria-label="What your household has done">${st}</div><p class="mml-me">You've made Marvel Magic your own. Keep your guide, your channels and your games together.</p>` : ''}
           <div class="mml-feats">${feat('📺', 'Your TV guide')}${feat('⭐', 'Your channels')}${feat('🏟️', 'Every game on its channel')}${feat('🎬', 'Free movies & shows')}</div></div></div>
       <div class="mml-r">
-        ${storeApp() ? `<p class="mml-storenote">Marvel Magic members: sign in with the email you joined with.</p>` : `<div class="mml-row"><div class="mml-price"><em>ONE PRICE · WHOLE HOUSEHOLD</em><b>$4.99</b><small>a month · cancel any time</small><p>Every TV and phone in your home, up to 6.</p></div>
+        ${storeApp() ? `<p class="mml-storenote">Marvel Magic members: sign in with the email you joined with.</p>` : `<div class="mml-row"><div class="mml-price"><em>ONE PRICE · WHOLE HOUSEHOLD</em><b>$4.99</b><small>a month · cancel any time</small><p>Up to 6 people in your home, on every TV and phone.</p></div>
           <div class="mml-qrbox"><div class="mml-qr" id="mmlQr" aria-label="QR code for joining Marvel Magic"></div><small>On a TV? Scan with your phone to join.</small></div></div>
         <a class="mml-join" href="${escH(JOIN)}" target="_blank" rel="noopener">Keep the Magic - $4.99/month</a>`}
       ${STEP === 'code' ? `<form class="mml-form" id="mmlCode"><label for="mmlCodeIn">We emailed a 6-digit code to <b>${escH(BUYER)}</b>. Enter it here:</label>
           <div class="mml-in"><input id="mmlCodeIn" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="123456"><button class="mml-btn">Confirm</button></div></form>`
-        : `<form class="mml-form" id="mmlEmail"><label for="mmlEmailIn">Already joined? Enter the email you joined with:</label>
+        : `<form class="mml-form" id="mmlEmail"><label for="mmlEmailIn">Already joined - or in a household? Enter your email:</label>
           <div class="mml-in"><input id="mmlEmailIn" type="email" autocomplete="email" placeholder="you@example.com" value="${escH(BUYER)}"><button class="mml-btn">Unlock</button></div></form>`}
       <p class="mml-msg" role="status">${escH(MSG)}</p>
       <p class="mml-safe"><span aria-hidden="true">🔒</span>Everything you set up stays safe on this device. It all opens again the moment you unlock.</p>
@@ -118,7 +147,7 @@
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(BUYER)) { MSG = 'Enter the email you joined with.'; draw(); return; }
       MSG = 'Checking...'; draw();
       const r = await verify(BUYER);
-      if (r === 'ok') { MSG = ''; STEP = 'join'; FORCE = false; HEAD = ''; draw(); notice(); refresh(); return; }
+      if (r === 'ok') { MSG = ''; STEP = 'join'; FORCE = false; HEAD = ''; draw(); notice(); refresh(); afterUnlock(); return; }
       if (r === 'code' || (r !== 'ok' && await isOwnerEmail(BUYER))) {
         let j; try { j = await relay({ task: 'code', buyer: BUYER, device: device() }); } catch (err) { j = { error: "Couldn't reach the check - try again in a minute." }; }
         if (j && j.sent) { STEP = 'code'; MSG = ''; } else MSG = (j && j.error) || "Couldn't send the code - try again in a minute.";
@@ -134,7 +163,7 @@
       if (!j || !j.ok) { MSG = (j && j.error) || "That code didn't work. Check the email, or go back and send a new one."; draw(); return; }
       if (await makeOwner(BUYER)) { MSG = ''; STEP = 'join'; FORCE = false; HEAD = ''; draw(); notice(); refresh(); return; }   // the code proved it's the owner's email
       const r = await verify(BUYER);
-      if (r === 'ok') { MSG = ''; STEP = 'join'; FORCE = false; HEAD = ''; draw(); notice(); refresh(); return; }
+      if (r === 'ok') { MSG = ''; STEP = 'join'; FORCE = false; HEAD = ''; draw(); notice(); refresh(); afterUnlock(); return; }
       MSG = r === 'code' ? 'Please try the code again.' : r; draw();
     }
   }
@@ -251,7 +280,7 @@
     MSG = 'Enter the email you joined with to unlock this device.'; draw();
   }
 
-  window.mmMembership = { daysLeft, locked, owner, signedIn, member: () => member(), memberGood: () => memberGood(member()), draw, open, close, storeApp };
+  window.mmMembership = { daysLeft, locked, owner, signedIn, member: () => member(), memberGood: () => memberGood(member()), draw, open, close, storeApp, syncHouse, houseState, houseTaken, houseMsg };
   document.addEventListener('submit', onSubmit, true);
   document.addEventListener('keydown', onKey, true);
   // While the screen is up, focus never sits behind it (the app's own TV focus moves to a poster after a redraw): pull it back.

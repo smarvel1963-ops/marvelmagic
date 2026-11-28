@@ -550,6 +550,7 @@ document.addEventListener('click', e => {
   else if (t.hasAttribute('data-acct2')) acctPress();
   else if (t.hasAttribute('data-tvupd')) { try { MMNative.checkUpdate(); } catch (e) { /* older TV app: the box explains */ } }
   else if (t.hasAttribute('data-liteforce')) { save('liteForce', !load('liteForce', false)); liteCheck(); const y = window.scrollY; draw(); window.scrollTo(0, y); }   // 11/21 low-memory mode by hand
+  else if (t.hasAttribute('data-hhshare')) { if (S.house) houseShare(S.house); }   // v11/28 households: send the emails to the relay again
   else if (t.hasAttribute('data-mmunlock')) { if (window.mmMembership) mmMembership.open('Unlock Marvel Magic'); }
   else if (t.dataset.frsvc) { S.freeSvc = t.dataset.frsvc; save('freeSvc', S.freeSvc); const y = window.scrollY; draw(); window.scrollTo(0, y); }
   else if (t.dataset.frcat) { S.freeCat = t.dataset.frcat; const y = window.scrollY; draw(); window.scrollTo(0, y); }

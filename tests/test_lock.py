@@ -24,9 +24,15 @@ def fake_relay(state):
         t = req.get("task")
         if t == "verify":
             if req.get("app") != "marvelmagic": body = {"valid": False, "status": "wrong app"}
+            elif req.get("buyer") in state.get("house", []): body = {"valid": True, "status": "household", "until": None} if state["confirmed"] else {"valid": False, "status": "needs code"}
             elif req.get("buyer") != GOOD: body = {"valid": False, "status": "not found"}
             elif not state["confirmed"]: body = {"valid": False, "status": "needs code"}
             else: body = {"valid": True, "status": "active", "until": None}
+        elif t == "mmhouse":   # v11/28 households (relay v26): only the paid-up owner, on a device that proved the email
+            if req.get("buyer") != GOOD or not state["confirmed"]: body = {"ok": False, "status": "needs code"}
+            else:
+                em = [e for e in (req.get("emails") or []) if e != "taken@example.com"]
+                state["house"] = em; body = {"ok": True, "emails": em, "taken": [e for e in (req.get("emails") or []) if e == "taken@example.com"]}
         elif t == "code": body = {"sent": True}
         elif t == "confirm": state["confirmed"] = req.get("code") == "123456"; body = {"ok": state["confirmed"]}
         else: body = {"error": "unknown"}
@@ -61,7 +67,7 @@ def main():
         check("locked: one screen with the price", pg.evaluate("mmMembership.locked()") and "Your 30 free days are up" in t and "$4.99" in t and "a month" in t, t[:200])
         check("v11/18 Scott's style: 'Keep the magic playing.' over the theater, what stays together, one household price, Keep the Magic",
               "Keep the magic playing." in t and pg.evaluate("(document.querySelector('#mmLock .mml-heroimg') || {}).getAttribute('src')") == "hero_theater.jpg"
-              and "ONE PRICE" in t and "up to 6" in t and "Your TV guide" in t and "Keep the Magic - $4.99/month" in t, t[:400])
+              and "ONE PRICE" in t and "Up to 6 people" in t and "Your TV guide" in t and "Keep the Magic - $4.99/month" in t, t[:400])
         check("a TV-wide screen: the pitch on the left, joining on the right", pg.evaluate("(() => { const l = document.querySelector('#mmLock .mml-l').getBoundingClientRect(), r = document.querySelector('#mmLock .mml-r').getBoundingClientRect(); return r.left >= l.right - 1; })()"))
         check("the Join button goes to the Whop checkout in a new tab", pg.evaluate("(() => { const a = document.querySelector('#mmLock .mml-join'); return a && a.href === 'https://whop.com/commander-marvel-por-picks/marvel-magic' && a.target === '_blank'; })()"))
         check("a QR code of the same link for the TV", pg.evaluate("!!document.querySelector('#mmlQr img, #mmlQr canvas')"))
@@ -142,6 +148,35 @@ def main():
         check("someone else's Google sign-in doesn't unlock", pg.evaluate("mmMembership.locked()"))
         pg.evaluate(f"mmMembership.signedIn({{ email: '{OWNER.upper()}', emailVerified: true, isAnonymous: false }})"); pg.wait_for_timeout(300)
         check("the owner's Google sign-in unlocks this device", not pg.evaluate("mmMembership.locked()") and not pg.query_selector("#mmLock"))
+        check("no page errors", not errs, errs[:2]); ctx.close()
+
+        print("\n[v11/28 households (Scott 11/28 'yes build it')]")
+        KID = "member@example.com"
+        ctx, pg, st, errs = open_app(b, port, (1672, 941), old)
+        check("a device not unlocked with the owner's email can't share", pg.evaluate("mmMembership.syncHouse(['member@example.com'])") == "unlock"
+              and pg.evaluate("mmMembership.houseState(['member@example.com'])") == "unlock" and not any(c.get("task") == "mmhouse" for c in st["calls"]))
+        pg.fill("#mmlEmailIn", GOOD); pg.click("#mmlEmail button"); pg.wait_for_timeout(300)
+        pg.fill("#mmlCodeIn", "123456"); pg.click("#mmlCode button"); pg.wait_for_timeout(500)
+        r = pg.evaluate(f"mmMembership.syncHouse(['{KID.upper()}', 'not an email', '{KID}'])")
+        call = next((c for c in st["calls"] if c.get("task") == "mmhouse"), {})
+        check("the owner shares: the relay gets the household emails (cleaned, one each) with the owner's email + device",
+              r == "ok" and call.get("emails") == [KID] and call.get("buyer") == GOOD and call.get("app") == "marvelmagic" and call.get("device"), call)
+        check("the household box then says everyone is shared", pg.evaluate(f"mmMembership.houseState(['{KID}'])") == "shared")
+        pg.evaluate(f"mmMembership.syncHouse(['{KID}', 'taken@example.com'])")
+        check("relay v26: an email already in another home comes back as taken and is named", pg.evaluate("mmMembership.houseTaken()") == ["taken@example.com"])
+        check("a changed list is not 'shared' until it's sent again", pg.evaluate(f"mmMembership.houseState(['{KID}', 'two@example.com'])") != "shared")
+        ctx.close()
+        st2 = {"calls": [], "confirmed": False, "house": [KID]}
+        ctx = b.new_context(viewport={"width": 390, "height": 844})
+        ctx.route(lambda u: not u.startswith(f"http://127.0.0.1:{port}") and "cdnjs.cloudflare.com" not in u, lambda r: r.abort())
+        ctx.route("**/macros/s/**", fake_relay(st2)); ctx.add_init_script(old)
+        pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
+        pg.goto(f"http://127.0.0.1:{port}/index.html", wait_until="domcontentloaded"); pg.wait_for_timeout(1200)
+        check("the lock screen tells household members to use their own email", "in a household? Enter your email" in pg.inner_text("#mmLock"))
+        pg.fill("#mmlEmailIn", KID); pg.click("#mmlEmail button"); pg.wait_for_timeout(300)
+        check("a household member's email still needs its own 6-digit code", pg.evaluate("mmMembership.locked()") and "emailed a 6-digit code" in pg.inner_text("#mmLock"))
+        pg.fill("#mmlCodeIn", "123456"); pg.click("#mmlCode button"); pg.wait_for_timeout(500)
+        check("then the member's phone unlocks on the owner's membership", not pg.evaluate("mmMembership.locked()") and not pg.query_selector("#mmLock"))
         check("no page errors", not errs, errs[:2]); ctx.close()
         b.close()
     httpd.shutdown()

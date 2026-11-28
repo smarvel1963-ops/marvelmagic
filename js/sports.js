@@ -398,10 +398,27 @@ function afterHouse() {
   if (h && h.kidsPin && !S.kids.pin) { S.kids = { ...S.kids, pin: h.kidsPin }; save('kids', S.kids); }
   draw();
 }
+// v11/28 HOUSEHOLDS (Scott 11/28 "yes build it"): the owner's member emails go to the relay too, so each one unlocks Marvel Magic with
+// their own email on the owner's membership (js/membership.js syncHouse). Kids have no email and live on a TV, so they need nothing.
+window.mmHouseEmails = () => S.houseRole === 'owner' && S.house ? (S.house.memberEmails || []) : null;
+const houseShare = h => { if (window.mmMembership && mmMembership.syncHouse) mmMembership.syncHouse(h.memberEmails || []).then(() => { if (S.tab === 10) { const y = window.scrollY; draw(); window.scrollTo(0, y); } }).catch(() => {}); };
+function houseShareLine() {
+  const h = S.house; if (!h || S.houseRole !== 'owner' || !window.mmMembership || !mmMembership.houseState) return '';
+  const st = mmMembership.houseState(h.memberEmails || []);
+  if (st === 'none') return '';
+  const taken = mmMembership.houseTaken ? mmMembership.houseTaken() : [];
+  const tk = taken.length ? `<p class="fine hhshare">Already in another home's household, so not added: ${taken.map(esc).join(', ')}. They can leave that one first.</p>` : '';
+  if (st === 'shared') return '<p class="fine hhshare ok">✓ Everyone with an email here unlocks Marvel Magic on their own phone or TV with that email - free on your membership.</p>' + tk;
+  if (st === 'unlock') return '<p class="fine hhshare">To share your membership, unlock this device with the email you joined with once.</p><button class="btn" data-mmunlock>Unlock with my email</button>';
+  const why = mmMembership.houseMsg ? mmMembership.houseMsg() : '';
+  return `<p class="fine hhshare">${why ? 'Not shared yet: ' + esc(why) + '.' : 'Sharing with your household…'} <button class="round" data-hhshare aria-label="Try again">↻</button></p>`;
+}
 function saveHouse(patch) {
   if (!me || !db || S.houseRole !== 'owner') return Promise.reject('owner');
   const h = { ...S.house, ...patch }; h.memberEmails = (h.members || []).map(m => String(m.email || '').toLowerCase()).filter(Boolean);
+  const prev = (S.house && S.house.memberEmails) || [];
   S.house = h;
+  if (JSON.stringify(prev) !== JSON.stringify(h.memberEmails) || (window.mmMembership && mmMembership.houseState && mmMembership.houseState(h.memberEmails) === 'pending')) houseShare(h);
   return db.collection('households').doc(me.uid).set({ owner: me.uid, ownerEmail: String(me.email || '').toLowerCase(), ownerName: firstName() || 'Owner', name: h.name || ((firstName() || 'My') + '’s household'), members: h.members || [], memberEmails: h.memberEmails, services: S.mine, kidsPin: S.kids.pin || '', devices: h.devices || {}, at: firebase.firestore.FieldValue.serverTimestamp() });
 }
 function houseBox() {
@@ -412,7 +429,7 @@ function houseBox() {
   const people = [{ name: (h.ownerName || 'Owner') + (role === 'owner' ? ' (you)' : ''), email: h.ownerEmail, type: 'Owner' }, ...(h.members || [])];
   const row = (m, i) => `<div class="hhrow"><span class="av hhav ${m.type === 'Kid' ? 'kid' : ''}">${esc((m.name || '?')[0].toUpperCase())}</span><span class="t"><b>${esc(m.name || '')}</b><small>${esc(m.type)}${m.email ? ' · ' + esc(m.email) : i > 0 ? ' · watches on this TV, no sign-in' : ''}${m.easy ? ' · Easy Mode' : ''}${me && m.email && m.email === String(me.email || '').toLowerCase() && role === 'member' ? ' · you' : ''}</small></span>${role === 'owner' && i > 0 ? `<button class="pill" data-mmeasy="${esc(m.id)}">${m.easy ? 'Easy Mode on' : 'Easy Mode'}</button>` : ''}${role === 'owner' && i > 0 ? `<button class="round" data-rmmember="${esc(m.id)}" aria-label="Remove ${esc(m.name)}">✕</button>` : ''}</div>`;
   const full = people.length >= HOUSE_MAX;
-  return `<p class="fine" style="margin:0 0 8px">${esc(h.name || 'Household')} · ${people.length} of ${HOUSE_MAX} people${role === 'member' ? ' · managed by ' + esc(h.ownerName || 'the owner') : ''}</p>${people.map(row).join('')}
+  return `<p class="fine" style="margin:0 0 8px">${esc(h.name || 'Household')} · ${people.length} of ${HOUSE_MAX} people${role === 'member' ? ' · managed by ' + esc(h.ownerName || 'the owner') : ''}</p>${people.map(row).join('')}${houseShareLine()}
     ${role === 'owner' ? `<div class="tvadd"><h4>📺 TVs and computers set up for someone</h4>${Object.entries(h.devices || {}).map(([u, pid]) => `<div class="hhrow"><span class="t"><b>A TV for ${esc(pid === 'owner' ? 'me' : (houseMember(pid) || {}).name || 'someone')}</b><small>signs in with no password</small></span><button class="round" data-rmdevice="${esc(u)}" aria-label="Remove this TV">✕</button></div>`).join('')}
       <form id="pairform" class="hhadd"><input id="pcode" inputmode="numeric" maxlength="7" placeholder="Code on the TV" aria-label="Code shown on the TV" required><select id="pprof" aria-label="Who uses that TV"><option value="owner">Me (${esc(h.ownerName || firstName() || 'owner')})</option>${(h.members || []).map(m => `<option value="${esc(m.id)}">${esc(m.name)}</option>`).join('')}</select><button class="btn">Add a TV</button></form></div>` : ''}
     ${role === 'owner' ? (full ? '<p class="fine">Household is full. Remove someone to add someone new.</p>' : `<form id="addmember" class="hhadd"><input id="mmname" maxlength="30" placeholder="Name" aria-label="Name" required><input id="mmemail" type="email" maxlength="80" placeholder="Email (leave blank if they only watch on this TV)" aria-label="Email"><select id="mmtype" aria-label="Type"><option>Adult</option><option>Teen</option><option>Kid</option></select><label class="stck" style="min-height:44px"><input type="checkbox" id="mmeasy"><span>Easy Mode</span></label><button class="btn">Add</button></form>`) + '<p class="fine">They sign in to Marvel Magic with that email and join automatically. Removing someone takes them out right away; their own ratings and history stay theirs.</p>' : ''}`;
