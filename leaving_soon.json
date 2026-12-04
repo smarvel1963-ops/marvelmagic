@@ -1,321 +1,975 @@
 {
- "updated": "2026-12-01T00:03Z",
+ "updated": "2026-12-04T07:19Z",
  "source": "Streaming Availability",
  "items": [
   {
-   "id": "35136",
-   "title": "A Madea Family Funeral",
+   "id": "2799",
+   "title": "Another Round",
    "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/35136/poster/horizontal/en/720.jpg?Expires=1820556355&Signature=kh7I9kCnHO3E~ElSqJtsXO~oK810X2vOrPzTmh2kw6at17dUH9kbC4X2uWMggrW8bV0SU0z8BW9NkN9HVX2TbI~2mc7e9qZZvvsNaC4C4oYNBGsnn76jUpMABgnj~IGaAgaqZeEFNemrYHryfUj9tbKunVpLAktJNKnu7y-ifvNdnUZIxPnD9g9Cr4DJeRM42CV58DU~hIZyKuA1RZhiqSieawbD8sCrALEZokjmnxjEMQRhuWTE7W8gOX65tcEoNTKQWp33p65Se~2s8lEbs31zLQirj9i2mURIF9rzwHAQcn0KIj8aHL9QnPrBgf57PkGA9vHKfpm1T1gD6pUAKg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5adbfe8f-229c-4fa5-8f5d-116b07e2deab",
-   "year": 2019,
+   "svc": "Netflix",
+   "leave": "2026-12-04",
+   "img": "https://cdn.movieofthenight.com/show/2799/poster/horizontal/en/720.jpg?Expires=1816997362&Signature=j8b-ZI-bVgU7d5HhMu8mKrf7~n5YkUtTTSaKjo7RJrNHFgZubGv1FKGbnfWOcR-pkFvChlgPqwPekvoj5fW8gPCn03khyWPYIoaTcWkCEiTY3DKDmwyvpFTvTfxXW8m2z4irY72OkIr6vGbkIPhqnOrg-B3tk6bGAblE35xNFm2VrJ7eoveWSNRkd-oXTdvc77i6Exi5MxrL3f9rbtwvAJSNsjczWsp5~9BTkF3q9uU0rFWQsbieK5fPp6hJ2Sp3HdxHLnVwWDMps~K73Yz7zKraONKTIykVbCHapnJDwrdujTp4BGRwS8D6cqwOpWlDAfYXUMa2B1~xdZAhwSkfzQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81450757",
+   "year": 2020,
    "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "32298",
-   "title": "Act of Violence",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/32298/poster/horizontal/en/720.jpg?Expires=1820761266&Signature=LM4e6ZSlniqVZRA8Xwg-Smdjy-r1us6yB988ojdmmlHxACsSO3pRZye5NkTOjCCzgQGmVc486gve9KLlSRB1VoROhwQTUlrS-Ja-bJoVyVhKYTL5xQOyD8sp-npDFW1j6EYz-pCICTWKcl4g3JgamJSk~9A8ETYAi1-VNev65NcLiO7a~BtN6aliIRp-6WR1CLShEKT8msXLOpPWepcSpYby8AV0hG9BFqs7scNvcSASA52n~9ivyjYFmG2wdEbZGjx5pWDwqEh-XZGte3RTRRCDKUTqtJGrVLQBvPuDfDNQg1o8vmhSMZmzxScMXuoGJyHHuzoNUIKAcjy4nEORQw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/bbe6edd1-673a-434a-a1ca-6d9903b6123c",
-   "year": 1949,
-   "genres": [
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "35750",
-   "title": "All Through the Night",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/35750/poster/horizontal/en/720.jpg?Expires=1821678785&Signature=MJF2oegrAY9pwzZGIbCSDhoZD5PsjaLC1DlH~ylA8D2BhLRdYxktAxVYlfEr8eDKqDkh8bj33viTtL-3Xee~sW0JNlysGqt3QM8c13B6g5wxMoIxlgn8RNC24tf6taGV4uAMBfrWumSaXThd46ffuWaKQefAPQuO6Nh7CpT40aaHLhSBvJ3rb5uRK2Yj3DgNDX88jFpaGS-WE1FG6dOBRKgzDkVUFLkMwLmckYsdoIDG1sOnKkMVmAEIpJNBdccVVnIF-otSBrq~Fx7IZPQauu2nQuPx07ARB--95X-nvGyQBhvzVPubBuMd5Qoqcub3BoUrVEEKj1-KhElM7445tQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/d5e46079-f17a-46eb-b534-0b6a8ab6df48",
-   "year": 1942,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ]
-  },
-  {
-   "id": "2297",
-   "title": "Atomic Blonde",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/2297/poster/horizontal/en/720.jpg?Expires=1818132207&Signature=ZltLPA7uiLat8uM86GCWhrgy8iSy2vKS0oIdkaDYYSTC-D4DhzyTPPSup19Iw~vU8E6iXWHoEkn8fwTMmRojTtwl1Soqease0GmtqduXcvXk11~spuFj~8owZGGLq7N45a7iDcdbjZECm~x1AWJkZRJU27bLPrjmR~0B3wCXWWWARZABdBSPCtV8RKeE~dVO1tHji5JzWD09f72RrhbTfZa3y8tKVDGjoZpULcY8rUkY6o7jcaS2wKM1lhLq21DkDJM4tjqtFvjkip8zqJ6iPPCmuYq41FygLDKm6sH8EQP8Fpg6mNJfcHyPxENMlU15x5VQYuutqdIZGNuXSjs-KQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/2ff46218-5299-4f1f-8a37-45ce4a0c70c3",
-   "year": 2017,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "68266",
-   "title": "Battle Circus",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/68266/poster/horizontal/en/720.jpg?Expires=1822113691&Signature=laVi55M3kNi~lqAZpChSgJPPG5PwjPxPlmB2LJFrxjUHXxhi4fCZnXbk-cccvF6Gey6xxQ4lCDl8x~WKuKk7ASPFSpf85Uvn53RHnAvg5QG4pzj-qIxkm9OGiMvCalU5obNdKA3KXBV-WAVTewBxZpAhKnOPbZGG79NhXFar3m0A~gzU8WqOECq3PQY137pE3x~mb2YWIcsO501cV3A9WMqw9b6n1X~xsomSOf2Up5j5BRJdv12eHgfRQMgvG6Y7p2wbgdEA7FtRqyaI-mOPRpdS5wMPxVfaKQQQheRESEjkKwTRrewt~QGQDeUyTDBZ9UjIzilti5xl7Od9~UROLg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/7697f7b3-750c-46da-8a61-2bc85b5eb494",
-   "year": 1953,
-   "genres": [
-    "Drama",
-    "Romance",
-    "War"
-   ]
-  },
-  {
-   "id": "7306",
-   "title": "Battle of the Sexes",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/7306/poster/horizontal/en/720.jpg?Expires=1818657664&Signature=JqF~9KIGhEw5cT9iVUhENeRJ6QVVeU6y6XK6n~NNdrEbpxadtK-bFWP0rdXHNYg1WGqkmtQndGK9XQTCYMNGmQdxg1E1uxYG4VAGnlnrIe6YSYivpgow5cE6ncaGziq9EiEMm-Yryr5s0IVKL4c1FfPjgXlQGdg2uTqcVijDiCcLAlU~l8lIxLES3aL3~1ZotFAxJ7Fp6wrkgteUnhXzTJTmkA-y3XU4MpEw3S0v4kOlt2NHCUbhLJJsMjaAKkQB28WzWCqJoGpFIDe0BqvnjrC1LL5RVSn3jhHJFcqDl8~0ojboNu33~1N1rWJvTM11CWm78woN3swj1HMsLl-6VQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/10d06754-8879-4f7b-864b-28e3b41355b7",
-   "year": 2017,
-   "genres": [
-    "Comedy",
     "Drama"
    ]
   },
   {
-   "id": "68246",
-   "title": "Billy Rose's Jumbo",
+   "id": "22273",
+   "title": "I'm Your Man",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/68246/poster/horizontal/en/720.jpg?Expires=1820656252&Signature=KwK4ady3ViQXYNE928~NeFvj8v7~M09l7GkUk9psrIJ6g4l2bP5rscvCM~OoTvmwN3QaX8piclbtNfHPz8AuTYn37c7GXP1pi~EgaPpwNi0GR4ygutDEd7nvNeUrTPDPi9aSAFRDOY8XMSIXNZS0U5mE1s-1oS2uRCqr1F6dn2gtEa5adLhqxkZTtr56QZPC99Hzf3jEaNdkhmaEcrKVpazOSLZWnCD4I08uWjJ4-uPkwxww1WhDvJGoTwJJdyik71CgAVytv6fwN4QbsGuban0xDl8Xl1vhvw7MzXnIDrieq75yDFoH~AMCl5ce6iPI4jfr5hiB~RAVaHwttf7oIA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/145d29f8-387e-4552-9d9d-53be339289ee",
-   "year": 1962,
+   "svc": "Netflix",
+   "leave": "2026-12-04",
+   "img": "https://cdn.movieofthenight.com/show/22273/poster/horizontal/en/720.jpg?Expires=1820194443&Signature=aH8VU9eLZYW8Kpx3CdAV0AXWp~MWtrVtBtuohOBE9kuqtYDlM8knD7BlS-uJjdlGjKKIHVYMtQA3t0jEDb6twZ3amWDjEUy2MFYcL7HY6V3vLsWp2KDYRnWYWPVpPTm2EIiisStIaxtWKU45rz4ber1mnp-wumByDh8vpdrJ6pBwo4gq-ayfSpeYW51zSEZDVrAYr4lKrkw5wpviYRFtMREhc6tRF4PBhCo4Z5BXYAQIa5lXiRohPa4xUsniJrCciRDmp-q5eNIVy-CbEhH~MXdP4OyLNJSiOpNUM9LIkMNcsJdP1wWxLoqanmJ~xnWUa8MzwRsgaAHi4q0ieBgLCw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81479294",
+   "year": 2021,
    "genres": [
     "Comedy",
     "Romance"
    ]
   },
   {
-   "id": "27443",
-   "title": "Camelot",
+   "id": "27050",
+   "title": "Karakuri Circus",
+   "type": "show",
+   "svc": "Prime Video",
+   "leave": "2026-12-04",
+   "img": "https://cdn.movieofthenight.com/show/27050/poster/horizontal/en/720.jpg?Expires=1819427064&Signature=HhPx3kKE8sTWx-tPgkTemWUYBNjSN7LxvzIRbo4Bl7Iy4O2joELRU4fsgOSwHLn3IO62YZ-yIuLBDl86PyHJdmEQBSgFjUt1JwgLNZAyKmLIfnoRi8QGdQwb5LEUT~wsfHiMv0bIsuTM23y3c6XqlwVMUOX~Oy0L2yVZM1B9Hpqje9KEQxJ6F8r1RCts93KldZqZcyHbA~ZKR6up5vPfjy2U4njMVint-NGsgHsELzsWPWLiD0wYiYFUP0-N43W8c9Jia9C0le3cWO-~W~GBBnDGAlR4p8LSN6u92Ji2mW-~XYjR5sCg-6LmmmqtATO3tUlzl1Zfi8nDCsmbrXft0A__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2b32e1f-0a2d-67cc-6187-f86d8ed91099",
+   "year": 2018,
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "353741",
+   "title": "Leopard Huntress",
+   "type": "movie",
+   "svc": "Paramount+",
+   "leave": "2026-12-04",
+   "img": "https://cdn.movieofthenight.com/show/353741/poster/horizontal/en/720.jpg?Expires=1820229320&Signature=NbomysGbNgQXI0Nf0CnpgSyvDUrEOBG7HJDvTzpUZMwchW1KVfaWBD1nEFxbkICN9R8bXL0x2aCv5J2Ib0wy09QQcfME7k8d-b6fMcCwSLIVRt~37RS3neyWS5PqILS6wg8IV~CKApmISk1oEfcl6vOtWfpUh2pEY2KzbX9pPz2Fly2xZLvo~vqKagTl1Es9WlcUz2KnlkKNOPwNdYENyIuHuRQiGpFcnKYFEn-05X9O~-QIDlxonU51L~XYgEU-f-cFa~2zSHFFW6ewDU0RZ2LNCVkJAUKzYFtkfEOwwPs5~PL1XLrVbknc1jXS1xd8gAC6nD~9ohR1Epw2i8Iggg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.paramountplus.com/movies/video/Ym3QiNggEHQv_0b_GmxaDHkynlcQzscJ/",
+   "year": 2018,
+   "genres": [
+    "Documentary"
+   ]
+  },
+  {
+   "id": "7822",
+   "title": "The Barrier",
+   "type": "show",
+   "svc": "Netflix",
+   "leave": "2026-12-04",
+   "img": "https://cdn.movieofthenight.com/show/7822/poster/horizontal/en/720.jpg?Expires=1820216330&Signature=RHqQ5MBjoSZ4e2zTCTQJN5ZYdL~tmkxv7fEUa0GMBi-p4VPLpdV0eE4AYqrOfcG24XM0TwaLuUlwWlKGUVLN8~Y8LNuk9FNyrNcErXb9p7qZep-VYNjOq0JaaSxJMQpC1W9~OkYKVfXx4qO~V7rel1C7AgGbVYWBeZDKpKQnCvE36AOCYRztNBmE98i~DB2BNTGkyCIQvB8Y4VPm2n44EkIxSZ7PYth~im26MlXqWhbthZ~-h8ddbQncoU4Jgw1uFZOT8EgBxj~6rjbbbMgPBz1ixvojm0feJI~CrsraJVo-IOPPxmwD-tBLZzH4nFAkk~PJjmq6FxGlVsmrZBjoeQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81073507",
+   "year": 2020,
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "31081",
+   "title": "Till Death",
+   "type": "show",
+   "svc": "Netflix",
+   "leave": "2026-12-04",
+   "img": "https://cdn.movieofthenight.com/show/31081/poster/horizontal/en/720.jpg?Expires=1818653964&Signature=Xsh~l4Csbv-n~73Mci0GjMcF2tUJp6kfBuu984~zbmHz5wuea74V5j1kFh2JLM1yR0YpHtg-dglfigNkmtvUNnDva-Al6zlFTvP86L~3GUig16MAGvt7IFuYvIl515bB-jU5bYdJi1M7C-FgUarH2J6Lb~hOd~pYiOPPdBcS7BSA3xXQ8MAHfEz2gTu2hux2Vng4l4zNCysYfdC-xcwLb~zRBj-dMea0Lpsk4zgwUGYI3V3rW0m51PpYRtjRP8t35lVkGrp~uwGw8U6aosHJC16XNCHYDeNr1c85YJrE9~2-~Er3WmyGvfC6YDdE5nMfrTC97ddmzvwsq41dxvcASQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81489151",
+   "year": 2021,
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "7987",
+   "title": "Anthropoid",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/7987/poster/horizontal/en/720.jpg?Expires=1820778469&Signature=Bt92wnJKsEwzR25GH6Q9Xtjh0RxuQUAHvAjyRbNBiPhKZ9IT4vTFH-f-JCb0-xGYxITEOZ8yI70dUNm7DjQMqdocqHmkUZEPykUY-TpxqtJmbdhiOCL5lCJfERomvhqYu5A4wCpfQ6NlNzLizx-IZcjzGi6Z9mPI65a3JETVjIhd47oAJ6cuhM5CwQXnFJmyclXwPGRfTcorJJsXt9lUH5voHwhN8Z9iGBu0S9ZduwTr5-WYvJ9NBo-FpbN2-1S0abqq-DRiqt4n7gAW35ybB7--3G2~Rd5v4oM2lKnDJvK1jYAanNM2ih8KK-32T7ga5MT1uF2l38zs0wSZGGaWEQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/80114667",
+   "year": 2016,
+   "genres": [
+    "Action",
+    "History"
+   ]
+  },
+  {
+   "id": "24228",
+   "title": "Bill Burr: I'm Sorry You Feel That Way",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/24228/poster/horizontal/en/720.jpg?Expires=1820748602&Signature=DpTHsObvfkwfSN-yYYj7kFeF5nDqq6hyoc0ml5ssLR2kse9n6iuH9VaJQXzkpW5Q-X6hhcmnufZLGnZsP0JAfZgLPuLQqtzw6ECjRHV35wuKndqw6FCYfowYBEL61dhb5FLPQDUvje-JT7ErSZki4esO41C19xi7x3a6W3u1mYRiVIoc4sUlzeSHBEuVZSroC-xv9nc6LE43RWgOV79CoYgRpT~9iVBB-9EwMJHrQVWuECCvncGZyBXPlPfmXOrb0-c-KTq6dsuixpkrO0-L4QFYBDnkQj4XzXN-M5iXVGF~YRd68K3cc1V4530hPAW0YDSouT6Mncw6c2-tvysvhw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/80004478",
+   "year": 2014,
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "24600745",
+   "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+   "type": "movie",
+   "svc": "Paramount+",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/24600745/poster/horizontal/en/720.jpg?Expires=1820755479&Signature=WyjQcgydqGUkjVpFu3UDV4IR7KnjcwHxDmTE7KWfUaEu9vImbmsE~rvyY~tIoprGKJk4RvttBLrQWlqE7AdETryn44ksIOFVwxDaz9S0ZnxPy9mBEaYckU3HZva4Kyd5jdczRQ0qtd~BMir8TWlNSzikKg6YRQgSsZ~g3-zJ2WaTSYwrbHMPNOXMmrybHhIh-nRsx-bSGqw9vpMOslph1whE69qlX5RTb2JMOXVACbTCXblhcFkdCiEweGcF9gs-Z57XWE-2TDMOFqybH2-49sOLn62FuXiCuMJrrYbqN39eP0RUfdHLQfZCWEjmQlJnu9mLFmoZx51Ht76GFjMb1Q__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.paramountplus.com/movies/video/ALVE01KX1F5NTPEGMBDHBBWAYA2E9C/",
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Music"
+   ]
+  },
+  {
+   "id": "13790379",
+   "title": "F Marry Kill",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/13790379/poster/horizontal/en/720.jpg?Expires=1824243486&Signature=QT3Q~o28D-MMYU1Nlk6oHuYem0yAGgO6KuQ0kl6lIrDY~c7s7mX01aAOH5v3Q5MBZleOTIwAovElrPRhDK8~oI7wk~ZqX0kk-TMLf4kgwkkLgflzk2~Ji2ByG8ChJ87FrFGk46Nqb5Mkht31zCLOfz5vyioomLa0s687t89cuo3uVmv7kQIqkwgwAyoqnLOXykegZ0DoquxxMZX-1RLmE37NNlVWwXIJj0AhGYbIUdgiW~o2CzVOGObGDE-Rx0Emjrod7vlgXlfl~eU8J9ocbz9pBBAFIYapWcOzhPbCN-vEFZhu9GbQyEVqAlRmLr8mEfbk0k6Fc6XizFpwwm2pnA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/f%2A%2A%2A-marry-kill-84e500ab-62a0-49e8-abdd-56d884693459",
+   "year": 2025,
+   "genres": [
+    "Comedy",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "23186",
+   "title": "God Help the Girl",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/23186/poster/horizontal/en/720.jpg?Expires=1821814179&Signature=lhFQc41ats9KZtwuJovM5AGDvsJW4p3H3Sxxyn9rCICiBP88AdwfQQ~2adingNDVZLRkUJr58Izy-hoHh15JCUXagAJ56wNN46v6e5XT~vqfMFPuWk~XA8SqQXwvGY0JXb~tuSj-iFVep9JnwTtg5M7RI5Xy~Htl4~HJM8aWVbat6qZxL9CvdhvBdpQ42K4KrFwCjEmb1HuYQGU2ARhZzASAhJMv4y1DvPlIXp6oI6e5GXWPt4ALvUD9NOGf4~0GqvgBilcMDRt9h~gwKLBQz7w6rpol4MobCLS4cl58Upduci3VYXbXOvp7WnY59HVn6-KYmBGPJz-qcadF5uz8TQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6b467977-50a1-415f-9550-4565fcdec36c",
+   "year": 2014,
+   "genres": [
+    "Drama",
+    "Music"
+   ]
+  },
+  {
+   "id": "4303612",
+   "title": "In Camera",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/4303612/poster/horizontal/en/720.jpg?Expires=1826560045&Signature=lDst9H5iBM-dXapjWbpkSv4VZQBGBqGoi0GaZu7aIJ1FTcKHGnowIKJN-wyi7I6EilP-smLUNKkJ8jdlOQlE~j6IOes8g5pX47UdsLEdOEaks4-RXB3kRi3yHz8DNTtRrHEPqeRBRiptpdno3WB4lEeXQQQmzDakodlXySm8xAmuk9uVWRXhAGt5cbU61Ei3hc9P1xPC7i2Pa~nk3tlKQV23ZkbtKsZuU5-DFaVtXbYNjM8qUlNxHmyCerNH3kVsglyq8K2OtDTKPpPeUIK5sGXOzQzKpCDDGFq7PTYve9Xt3sfV-XDZtwqZ5U1QBmumK86IonBhrFgkEAAb4YjC0w__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f468ca72-958a-40f8-9d65-861bee9d0237",
+   "year": 2024,
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "130",
+   "title": "Memento",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/130/poster/horizontal/en/720.jpg?Expires=1816221107&Signature=KgvGU0dAGS2ys8-FjPj12YXgNTlGamDd-rwNQ9XdwvdVtyGeYdcABk6AkzUE2Ll4qM6YKpNwgmyWv3otBTomuhLB9446iUljlN4Os7G5i9YHhzBkNcRgrJPrYaxEYgCu3Tgd6CJ4PSnJLxAr-9XYJvhWEsX2wpH49LfWT7kvSZPK6eTqgsYHcdTxvWj9FI7n~d5ahDS-WMB3ReDaZucWojUwM~UlH2S~i4RBGQL-8OEYaz-~M39xJjQEQUJqOT45DeMExHx~zZDsJelINgfrTRSXgcKSbX59Aa1Zrr~SmYse51dwu8m1ra~QbNpxkVwuA0hwXFYau7IcWEZXf8FBCQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/60020435",
+   "year": 2000,
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "8954959",
+   "title": "Parthenope",
    "type": "movie",
    "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/27443/poster/horizontal/en/720.jpg?Expires=1820680480&Signature=d8f7iVx0JfjRRYZ1-TvhgVl4BwcRdbgA50OuRn9pD~ylSE7A-Znk8nArzQQH4XctyoQbqmy9CcD2yFnLnkgFh07e0tVSEzHPJrtCOJ7FdMRdb8sKWPyFVT6yyi9SLSs5-bPZfImB8lSlHoMiGCoD6jK7JwbIZ4hU96EI2kgOFJb~Ej3g-LSkS1jjOiL3VEgXTzvFGJ5Tm9Q3jrPNMThinBGIyYo~9~O9Ij6hdhSOddzpy7caK8pGLO0Ov-QAY7QXAFcOK~JFLYJclGPa3K10FH~AkSLYZctEODhRY0HTsasA7D3z-A7--~~uv5ARPAyJruZJbTMu4SWyZ~vI0khnxQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/67b42b4a-52c5-4778-957b-5e588b58b992",
-   "year": 1967,
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/8954959/poster/horizontal/en/720.jpg?Expires=1824254060&Signature=eLrCv8zXT0n9wSb569Q72l2aH~JVom5YlKMmEl1k2KS-W0Xtw1yjjtVxupeiXGlwtY3~IKhCTmN2NKgYusvUWHYKLMyorR7McfQxKoasnXWnnfDcrCy5IGugnFdMvESaOounmZTBw47BBmVPLHjioRFkOdaIIp8iAbp0v7PNcLCTTnwAie5ylifc09627y-a7ErR-D9Y~ZVAkiPJ9YAv7VMa9rEltKYyTqd9OWN909py-X0S9vybW6DWEC6uCb9jREpk8Adm6eTnKeZWh9RDCQOcpTdNEuGfaos~DaURH-3IyEymdvqfrnhQ1dvBLpYc7XS2720qdG08vnsw0vDgng__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://play.hbomax.com/movie/3ccfe5d6-fe90-4441-a324-ab90a68c49cd",
+   "year": 2024,
    "genres": [
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "4800882",
+   "title": "Sky Peals",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/4800882/poster/horizontal/en/720.jpg?Expires=1824292658&Signature=bA2i48xehh2ZNl30d6vMy90DjHZ8sVmjSGRT9bHusSeUOMEOpuu0nVkRJJoAD8PS~dvLRFgdJ3Js6Pe6jwbVH9z40~2rKwBj3msEGEjjHLNccNWpjMRuW7ZrdH5uwuG5~Ot5vcGrtvMoqhhmT6CzJzPZ-3Jt4gHfu7fVjf0zhdw2xxw9LEVOS3fhemN5E79it5VMafeSEz6lGdO7imcbULozA28Cy3ZxkyD3jZoKOE3u1Gt3FVkjRFHNlRZjlazrRVvNSsbtBDsz-2S5-Oe2PXdSztpbz8cW6NuH2uXfqArwtWgSDvEgKESdYUswPNSsaPCd06IUmuyy2-va-5ynLg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18c4a5d5-8b0b-405c-bc75-27743599ec21",
+   "year": 2024,
+   "genres": [
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "31522",
+   "title": "Spring Baking Championship",
+   "type": "show",
+   "svc": "Hulu",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/31522/poster/horizontal/en/720.jpg?Expires=1819931070&Signature=k9SzcZyNaPFkXxCp37e~4TPetqeyViVPkPwPWgSwR9wiUdf4AAxq09e9KJF42mm4GOgLiFBrdWJG2U-TglVjtCeF7fqVh~y1OUcvYDCzoj0W0wwqqzOgNVjU7j0BbBVldRCJf7asFTbeFc~lw7nbHAWgJJpIGqUT-ExQJ1CT6GfLSqeSN1lCmrUtsNf-LlQw1rpZqmxYD9erA2kzrtx62Xk-8TqRBhZm4mvVvJGWidIq3RcgLT6IVwY6Dm9gtWEaBXqQ6DUlUK5ETzxNJButAG9CKOIFyQIUcJPGCP9m8A4LvT4dQg9Zspw~ZkuZBuwjXPla3whP0QoKhg86VTYJMg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/series/spring-baking-championship-c93afed0-f8cd-4563-af7b-b61d29866369",
+   "year": 2015,
+   "genres": [
+    "Family",
+    "Reality"
+   ]
+  },
+  {
+   "id": "5794",
+   "title": "The Grinch",
+   "type": "movie",
+   "svc": "Peacock",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/5794/poster/horizontal/en/720.jpg?Expires=1821353149&Signature=lnuatyEZTCHsxD-tBrrqXC6yh8m-y~-5Osv4eP9b5udocS~VmjHpk~kJGOClmt7MGhuxGIECtiP0Iyq7tYay13y0V0ndSgiITDFibdPLSvA5YbZAP2jaryl6-IgFsi3rdHanUBtLn-It2mcYhQ1ySaU4yuZlkgrmKNudtj6nVf9p0PC-dcTwLbYU7JM049uia~gCEwmhxCrkaxS5wVEH2urfbRS0glqvZAYkc8Il3PzC7jglOk2xzx~QbP4xT50PjwzSfm-K9Us4dQrHrq7-5cWIyKVdF7wbNMxpBij6WvfpQsP-c8xi25fIlJSoxcwA~MN6w2Lm4ZyogT7CoivdbQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/movies/the-grinch/d80c79b0-0934-3e01-9d82-ffea0da42311",
+   "year": 2018,
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "200799",
+   "title": "The Recce",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-05",
+   "img": "https://cdn.movieofthenight.com/show/200799/poster/horizontal/en/720.jpg?Expires=1826522316&Signature=ephLKDO68n-YuQJvqngOYTcRBSPiOLR468uVT-HLE5df8Eo2A8YrqA0plvDYUlWcumQGzMOMFs7l4c695WKwKP6sNXzA6rHUXD19~c1K8Sn7DGogPqE1gZEI2fVX4ItOJVV-f7jH6z2MiC6f5Yzx6nIr~LZujfsCutC42nD0rsUwPx7FVIuXPkpIkyeViy7IfbiCKKi8SFywheKWhqBSjHZK2sudD~niIHtOanJIQYCN6CiqzFWt1~M6A5-rStgRMs30fxKvtkGhEZXjx~d~tuSPBzX~khXZiofl9pr~xwpjhE869blcnSAwJfqe6j4CYwfqOtJJq3W67judWf9plg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c4bbb636-359b-c921-b27e-9cfdd0ce0a50",
+   "year": 2018,
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "3764",
+   "title": "Cardinal",
+   "type": "show",
+   "svc": "Hulu",
+   "leave": "2026-12-06",
+   "img": "https://cdn.movieofthenight.com/show/3764/poster/horizontal/en/720.jpg?Expires=1819913131&Signature=BmWtKUkfAza9O5bTjg7R8wg0DA3rKdY5hpIfYHVZNoCbaawY3PQvlBL-4qyl1Qj9jQVQU0aV0OdnBbL9irnm0rEokrSmUO~tWocY46WhIBJqmr4PVw1lL2dS-lfJzXeZFSEyA0fsoKwjF4lVG9jVHbd8RP2N89O9DeJTZ94zfTfdjHRHo61RZJfaEjmp5JLAnSnF96NoJXp32KeGDlo-IyNpQ~38zu1CplASFRxB1vP19wQdOuEaB4e6RR05RNVW-bZtvFs7xXypsP~G9MUmTaQXxyw3e2sya7w1YmCJcRDe99seYoRZYdBgAwOuz7PyZx7rzvnp9Foldr~Xtv2rnA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/series/cardinal-585bde84-bbc5-4701-aee1-6f009e88b71e",
+   "year": 2017,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "14321",
+   "title": "Iron Chef",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-06",
+   "img": "https://cdn.movieofthenight.com/show/14321/poster/horizontal/en/720.jpg?Expires=1820713469&Signature=SYSFr2nnYJZgOddJMmUvijUUTYCRrzJ~RCFMSIPsHHG~XR3ovG377zfnh3blxbIuoYR6aOXOTOZ8~EKYghTMNzbxFKCuNBSWNjsTseyUm~f6CmnOu34Bes0rBGZb~83tdeJ33ziQJzt09vHlt3FekekRKNvTnTd5soD3uzxMtq0oBCMzC1qgABtnDYy5kpJmNowqfgXRWB7fcao1Dn8HZLAinFEcm1ipNfiIWYrUrA6X2G4CUAuz3GMUELNvPUPDD~fKCFNU8-Yfvh5VhUfpz~117n3mw1BZuZCCqMIVFDW2f5mmSc9qhsIBtluAqjjkX~l7012sduaAwo-J0M15NA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/iron-chef/6227423241448932112",
+   "year": 1993,
+   "genres": [
+    "Reality"
+   ]
+  },
+  {
+   "id": "27805269",
+   "title": "NBC Nightly News",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-06",
+   "img": "https://cdn.movieofthenight.com/show/27805269/poster/horizontal/en/720.jpg?Expires=1827831658&Signature=MJbwmzhwBpjUmxFfFNbmOtYYdno1pwQ2AtkSg6aakeTu4~Hmi9tJoyuJDZbxtzVKv-YUxZbPP-2EI7S3y959457G-~IrK6OgxL2~LoUHkqJhpTubX19VFTytEaeg1XJMBYhtEv7RNGlIY1RHiY9gw0bc51sphu6KI0xO9jN8Ok9MSu8chsuDU3lW4PkWf037CcyIPwUROtsU6FQ20s8h6zXhDlUDnlGDLmy5tuvVGemh6ap8HMuofNzgiYvrgQJqULPTyvZs2CcdjOVjm5mB7lfkZf0QinGhyvCcyOk8~ueKD2cOpVyD2fVh8xEibkLStl2ZBWq7wj0vT~obF4eSkw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/nbc-nightly-news-with-tom-llamas/5179882095261176112",
+   "year": 1970,
+   "genres": [
+    "News"
+   ]
+  },
+  {
+   "id": "14625883",
+   "title": "The Ballad of Wallis Island",
+   "type": "movie",
+   "svc": "Peacock",
+   "leave": "2026-12-06",
+   "img": "https://cdn.movieofthenight.com/show/14625883/poster/horizontal/en/720.jpg?Expires=1815820378&Signature=Qs89bcPvwNBCEf2T6Z6600t0m4xzWD5kW68Mq3YanBUcwMm3ZFJx7Gg826THH0Zub7n98PUdlPIFn9uRB-aHPnbPN5tzzSzZ8sZvhOyft13xeXzHppiwC~rcJ4gLni85-ep1nYTi8y5oO6wu3s93VSw26NJ5qvLIyW4dOMThxd127bFbrNGbJTHJNi9sfJ33wZCdxf-H3Gb-CXLChmnGcJUdLZW1UMY~dQxV3gGmf2X-59K0-b6V1xFkBocuNQAARq7Picx2z6mAOQ3GeX2CNbtrbiOlg0lXJw~8ubcXwEUQL2T67WTuVajYo0cFWi533~RUhRKtHnTh9CK~u3XoCg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/movies/the-ballad-of-wallis-island/be2c6021-a686-3362-8400-c1ef7770deeb",
+   "year": 2025,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ]
+  },
+  {
+   "id": "2093532",
+   "title": "You're Killing Me",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-06",
+   "img": "https://cdn.movieofthenight.com/show/2093532/poster/horizontal/en/720.jpg?Expires=1820229786&Signature=f0aoIVioM~F001VloUh4OcM5mEI-LlVwHzJrkZqT1i44uj8hoRuUwNzzgK5Ed--4ltrPVcOlem4L67htERvs9fhcShMC5sVnPpJM3BJmZVsioZJD6AEXzAwQp~dgHX2O87tlWo5DLCJ9Qp2WFrIFIEuVu-SB51MeVri8GOEDwZupPayI19jLa~aKcHOMhUANJkpV1DpxweMMKjrTR14RcbiUEw22NpCsNZ~lst~bLkS9XXOpaZkkM7OgMHCWYozMnPyFAflEk5B2RQFXrvl8xds4e5chkOIijhgnWiMMe9U48YSeEgCxZyhBOSq26QR3QrbVfZuZyXMejAw2XKIwKQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/82160875",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Horror",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "263602",
+   "title": "Becoming Led Zeppelin",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-07",
+   "img": "https://cdn.movieofthenight.com/show/263602/poster/horizontal/en/720.jpg?Expires=1824263543&Signature=K~rxtS0eI7YE7KprAwbOm346OlDBO8r08WJMOqxEf3wzfiB75wfeJeeE-By43FEMG0EkfKuc2XY71ZJXuA5-9k0OnidOlMGPPx2xK74bzLWuBlR0u4-7YzVa59lvwWaHwRoNX9EoVSU86mpwumYUgxqAzGq1Qdlmv53HTq5u8lAMueJALggd4rky-X9vBh94nONtQzfmkaXhqsB8SLnCzLD9-Ml9SXsI0cEfU8VmZEtvos2FW-noQsoiJeIKjGfu3DQtF05eiYrA2sKsSI~EOFu~vdkPGOLXKmNJUGPLyccH2wWSG7r43Tz0u52M9~eWviniNx-4ghj1meltblBAFg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/82018943",
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Music"
+   ]
+  },
+  {
+   "id": "14168083",
+   "title": "Freediver",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-07",
+   "img": "https://cdn.movieofthenight.com/show/14168083/poster/horizontal/en/720.jpg?Expires=1819925361&Signature=HJIqS0-pRGKPjtvLukazQp2Ok6gbeFTgShN~3xEqQz3WiaBksJkwxXLdYh7GdILSlkrEx5V9DWBf-xGi5e--m5HAXpYYN0Gb6VyfeF6nZx5-ogsZ~lVrSOWOyNzmzVsnHCK3SfJ5tR0yjzX6sX9VAbK6T2cSp2~m0Cyq8J6~rK-mRoorWTYGLR74ZJmc2BXV3fEeYzdpRwNCdlsovk-APSi9GHR--qhFGKJR12hzAIsVE1u03GeIJZw99YRe7Pf6D5Bf2cZKqFPKMG-EfTOZRjAKPlBMa4-Cb5J0L6nXdaXxGenzKUqeJ8ZkM8znRlbT3Z7Zc7u-lrjIMXu2Nr2MXg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d13238cf-6d62-47f4-bf71-fc7b5df3c77a",
+   "year": 2024,
+   "genres": [
+    "Documentary"
+   ]
+  },
+  {
+   "id": "6756457",
+   "title": "No Way Up",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-07",
+   "img": "https://cdn.movieofthenight.com/show/6756457/poster/horizontal/en/720.jpg?Expires=1821532056&Signature=IHTH8XeS6DPZ0WWIQST5rl~77I7PWNEatVI3TFbXG0RzQlUlCuFIcEnJS~jXV2vjrrwVZVJQs03Jy9RyieKLoaXb8wcG-w9M308nnX1i9gNbKUyi9J1U7n2iXubReA1hy5D2FVM8vmYm~RzA6SdeRfPAGB33pTEkaD4EHbCg0pIKfujNmROcPcEpCl111ZjuN~WzWSqkPD3w4vW8oMW~Nog4sk8~Igl~cWfgXkkhIrRQoQNVF32wWdRDfIcQ0hevUF04abBmfAzmmaJQNO8FuZYQkGq5NxnBWzNbZJpkO~LYDT685Oppgtxz9Lz7naaflP5hDxueN4Y-UO3FrQE5NQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/no-way-up-df6977a8-9b20-453f-b88a-cbaebddbb28c",
+   "year": 2024,
+   "genres": [
+    "Action",
     "Adventure"
    ]
   },
   {
-   "id": "2365",
-   "title": "Carrie",
+   "id": "929536",
+   "title": "Operation Napoleon",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/2365/poster/horizontal/en/720.jpg?Expires=1815960778&Signature=aG8XK3WwMSFdA481ns2oqv2wB8nxrKzBAkOvwoOxYyWlE0HIzLb-nm9hxWaWe7fGvcoVsY~ERibB4eTmeMoWxHxFdp-Yjx~uhKjxlUfKuPo7nIJbM5rR-RrQaCcGlMN9NdvXDabFHREEIrh5XC0NDuDHWXvr404VuBrP4v5v7Q5WMN~v2FbxUfkQECEzK-tVfEUNLe7JsJc40RdzcIAu2Ag-vFy26ct72wrekPOVNs4Jz318jxopswL7RrQRs6ADKM8pLabnrflbcFLGmhUXlO6WIIKF31xmAO70eIJM~~F0SRsJa7tASCgk~SDmEqMfmRt7yQVEB98s2Suj210umA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/6d50b04d-bb21-4bdc-8a21-3e93d2f50c25",
-   "year": 1976,
+   "svc": "Hulu",
+   "leave": "2026-12-07",
+   "img": "https://cdn.movieofthenight.com/show/929536/poster/horizontal/en/720.jpg?Expires=1820752572&Signature=U~wp--wtJDWRL1eDCnGg9WnhtqhZnXjGeu9qljPixHm3PWcA-Y6ZUf2CI2BcDzuYvJHbP3NU1t-cVmMEr9fomdPtvVBFXIR3JHEFsTf4TrQUmKV9zDXwplWLUpKJpHbYdqT1mL~nsgYIcGXgqAcrdKgH0TNUTav2FUQmVYv9DUk2AuXNNH1BeJTfTDA4EwP~QVn0N4sqlXthgl4ci41knZZXbmbUDYbV0q8cBso1ZCW6LWlb0Tx7Uzzb4WW~-8mcgGevdwqgfyH3zqS3xc3~HirHvG0OiDQ573Uj8NnVXw6niksvvN~lYupqwLwjmOA7lgETp2chwJMBNzdRRMna9w__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/operation-napoleon-d7c39197-ff66-41e1-9521-5869f4e8be3e",
+   "year": 2023,
    "genres": [
-    "Horror"
+    "Action",
+    "Adventure",
+    "Thriller"
    ]
   },
   {
-   "id": "56120",
-   "title": "Dames",
+   "id": "7605",
+   "title": "Shut Eye",
+   "type": "show",
+   "svc": "Hulu",
+   "leave": "2026-12-07",
+   "img": "https://cdn.movieofthenight.com/show/7605/poster/horizontal/en/720.jpg?Expires=1820739935&Signature=fjs1Zrf1h9LY11bSuqBkB4qIEukzbXa4diyj1hZEKGQ6bdXUeRkq1L9LY11Jt-Fiff-o3iYtSUtTjYwi9v98xjCiKKWhIq755P6QFgtdJrB0fbxd~eFumfKQG0OmKtgud2hFXTo5jHYbUa3QzzVLupeC2Qcep--g6nKLmJEEwt6KQ3iTOBQNkdWG4QjtOdLDFf2Bs8jnqhIVV9lmMdoYUfVh7M4DDFlt3Wasvtv3~B7LrQf3WJnDGVthv4lBUxjiCx3NoiSuU-zdhNWkQsy6g3Ut2t4TbOB-TEF6m0zbuu4sv3mHXFcZB9UM3ilU1SS7-algVSSGkMGhUuAms4ZnXg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/series/shut-eye-428bbf70-94bf-4527-8816-514e5c292a33",
+   "year": 2016,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "5461092",
+   "title": "Six in the City",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-07",
+   "img": "https://cdn.movieofthenight.com/show/5461092/poster/horizontal/en/720.jpg?Expires=1819918049&Signature=jX3peQlb9xJdzaOYazdGdvUwuq1jiz1xnzl4VJue3CXe~sa3ODbj-Ureh9S4x86cu0fY7zIEgQLe58qwbpwn1tHgO-gdA4BGIMhVXKtimQEfOyVMDXqByq-i1pKmOw~wwUE5mZ99LFPrnm2U6C~N-oKrjZCllXgP7YfwP3vm0~30VQiKW7Eysw7dDN3Y36-9FkbOgc5XUZvilwTZ7MzkpdhKSoj2Uwg8l~-vaYxAutT80kRQQcQikd19VrWwg4ZGxhDVbj-YF~kdeQnhr1-wmKEwZ3sayrsYSNWJ2vCGD34JL0XKeKszZR8mOOZlcnGP1mDYSHaulpUG2Vv4VH4knA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81733749",
+   "year": 2023,
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "24601344",
+   "title": "You, Me & Tuscany",
+   "type": "movie",
+   "svc": "Peacock",
+   "leave": "2026-12-07",
+   "img": "https://cdn.movieofthenight.com/show/24601344/poster/horizontal/en/720.jpg?Expires=1824534491&Signature=b9VULe4YjAKS3Bh-UhbmXhh-ZvZHBpNANPJkZXMC~Wf068JWYcMj-bsYXzFhCEs5wFXmSwCHVx6RVw0Qe9SkfhhvfIdQEWH50OoQjIrekZvicO0lLYn7JvnwQCPBb9Wl4pnsOjIVm9fPoUBYopd9tyjJek9d2cccE2T4Ij8QA6OOosMZfBNNsNTlvU91zyh3~SUdb8xjTkLA06XcbcIkl31rDgLYEjQ-MrcumiWJ~hg-Av7HZUyFXA5zBBLT4NVZ0cqcLFoq6GEkpZZx0M428kcH1TCIcveGPH5C1spKkWR6UZ8FVuwMocb2RGySZkVa1F29G4OZBYhshxp706FlXg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/movies/you-me-and-tuscany/d44046fd-c68a-3683-b34e-154318f5fabc",
+   "year": 2026,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "id": "2215",
+   "title": "Go On",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-08",
+   "img": "https://cdn.movieofthenight.com/show/2215/poster/horizontal/en/720.jpg?Expires=1821948294&Signature=E~tBRe-j9x6Pts4NwSkmfh7EfsSarpgjVDfTYqfdXpTjtqi7Soq6Fe5qZkxKdwusVj-qIdXcOsb9M-CGUsK4xMrUehrQiIHgRWGkwSQirby7chjTw-~8UZMT3ySQl1dFSidwXG1OwXb0ZRzwzh5WMV0Ka623WRhS67~yWtChfwT1EtC-IubAjffc5KIJGj6giEcTQ3j4W08l6g-My3vlmEpHxgzAJNCzn2TQe1qcs0d96DlAolqTOLN2zQOgj7cWaiG94wJfBheUgOJHnkIPCOiidGhn0rKjqe827TwKpu8n0cbW~0CDeQqPcnwe4meTa5Ytqg6r-dnbWCNWbBi7-Q__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/go-on/6173635870840998112",
+   "year": 2012,
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "9293194",
+   "title": "Heretic",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-08",
+   "img": "https://cdn.movieofthenight.com/show/9293194/poster/horizontal/en/720.jpg?Expires=1821354320&Signature=feWHkPsr~wFWw1lhtMm~w8n2NxyMXoK1bkGBelBxeneeKNEDAw1YxQEYJ7Fu5OjrPefw~ffRiiKLEiXRF99-h1ySxjF6UFxBB7JWIbVqMYIWTlmoYmc-SldKtFJiyxREEiefadI5AODKkLW7DzYK2AajasgF~ijLpEU0edVXQzW2E1ZW2NAjt9IKYgIWohau8hAnJqsqEJGObV2m8pqLlh2i0ZHBbWvnj31Gr6FrPY5mBH4y~meayD5Eo1Xu99MJYX3HKQ3QJuWDASZpnedxHPlAeZ7ZqTR73iU8i4gtQHGVHF6zIbAtG43nuuWrQCZzP7Jyba2C73SIsPTDnwn~Ig__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/heretic-0957a9a1-015a-4bbf-913b-9da75572bb8d",
+   "year": 2024,
+   "genres": [
+    "Horror",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "14310",
+   "title": "Saaho",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-08",
+   "img": "https://cdn.movieofthenight.com/show/14310/poster/horizontal/en/720.jpg?Expires=1819917333&Signature=egy164RazMHD7liVlqqF0o-4ZPrHh0bbxgJgpjlRXhKd5Teu7bxVdKL19ORePXv0grdWErsfO4dC1zH2M~C2uJqA7T1xCxza5JmJZreoxjuMQyg2lBP0oHpBs3lAsUbS~lCuHv4CvezHofWUnrFnT38kKyWPpmX~mCxEhbXE7N8RvYTxGYSXKKLoNXcwBFCWO4Hb5xNiEhxfOMwTcXh3VMp2CUTZV7XnFbqnvGGvWqnRjizkK~vsBtyCp3PHJNf9YEIIRPNtj7Quo3FeHzlTOZscLnL6ccR5n1nA30rLtIobx4d1OAovxSHHuT8qgXUgUvxS9ei3QbCbrmQVjPqmQw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81157385",
+   "year": 2019,
+   "genres": [
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "8233002",
+   "title": "Sew Torn",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-08",
+   "img": "https://cdn.movieofthenight.com/show/8233002/poster/horizontal/en/720.jpg?Expires=1817826545&Signature=CxeEIXJt8w-mcZ5D13MY0SKeW8QBUsrz3lzKkAcGVfDwCHRV3L2kVr72om7wYjizt4Sm5I3cMJvRdsPIl8j1SjTDxlBXVj6DrsV0Sa2e3vikAcraAQJXpxzmJvjFdGYXM3lRRRADHlYO7gvJTYVsSARDjJfMyBG5IihHLdr7kmgE07AOUkRni4dGIw4pcDDiS-mIkFjR7OYCkR5tWhLRtyDvRHS3QC5cy9THfsmW1u9pUow1tcMtuaGCwSKd5cwvcnZLLkJImVsrbBRybEo5TWZ50XG0qFWSB5LLHm9Yzwxa0feHVxDTwyTCdMuhCTi3RM3h-qp2oLJPe7dTA5Yt7w__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cd7a8f92-224e-49cf-9cbd-c072e6b5d580",
+   "year": 2025,
+   "genres": [
+    "Comedy",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "68626",
+   "title": "Surfwise",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-08",
+   "img": "https://cdn.movieofthenight.com/show/68626/poster/horizontal/en/720.jpg?Expires=1822168644&Signature=QOu64mnE0uKDRKjTcYIwM5V~8bp3OEgOoNPrwNsr1ms4dDY7P4CZPHSq51E0QW-hNlj756XMI7P94PzXFBUbX8hDV3gqBztZEXETLFCYtnzwb-TYFXYOtfUvDMEce0Kzcfv5x4SG5WyekQKJbtGI5Itd11ZYCM~XQgK~aWgAymsh4U-BuXmfW6ctsGXKn16HktObT6SqkbgILCJplS0Uf2sL8GGJHCfNlLa5qheWgLXfuczPl151sKwwNR5OVj0Ck38DP6Op9B1FbTHdToFY89noVB6RBve02qHFp5JMVPpoP~kTYgwP5Mr4726TfOLILCA10AwRSbb~OVTRsFzkww__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00c94605-b0e4-4659-9513-bd9a2ad25aa0",
+   "year": 2007,
+   "genres": [
+    "Documentary"
+   ]
+  },
+  {
+   "id": "8572",
+   "title": "The Croods: A New Age",
+   "type": "movie",
+   "svc": "Peacock",
+   "leave": "2026-12-08",
+   "img": "https://cdn.movieofthenight.com/show/8572/poster/horizontal/en/720.jpg?Expires=1819903650&Signature=fuNzfSpTPCEWKiVqX2ayNKYSphDQaCs513n8ZHF1cVsA4Dsz7BOBuh5wzTRIj9sV4K7TpuYtT4YS2S8FRomjWNoNDuHj7iievxj1o0bQeCVSPd4e5apchQPu~mddm99u0ZdQPALPvzEeiOVq9GzLmxjauSmq0x8Ts60x8mGj1G4asactEWx6EGcEvItzBFXIjvEKRL4HOyo0ZS44YYx2CtZ~RTToBcPVIk0e3wHZ2MwSiZj-LQf195HMJz0AQHMskGzjyNaQjrfi8puPriLddWyS-GtLOatOb1KMIWiRqaoFeME1R1CVfPsUUgw0srox-5LZaux0J~bM3J-dD7-teQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/movies/the-croods-a-new-age/8ceae510-02dc-3af9-9c75-12760980c170",
+   "year": 2020,
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "26598168",
+   "title": "Utrka života",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-08",
+   "img": "https://cdn.movieofthenight.com/show/26598168/poster/horizontal/en/720.jpg?Expires=1823579279&Signature=Wp9v1A41-Qk~ARpf40Ak-Panp3aepcqJAQ44zObNwqJsL3Rx3m9~CqQYUvKK3vm2VOaluohpbVrVn5U3u6snS0~rl4~u-wnrkHuIk2262MJFt~ygmpuxtG20QN~bFWkaDrifqq1tORD11zfisku~T6FcvTZgkX9010IgWvNk9R9aQVBOoJqPgjcq5yq0WxzRBaP5YZr-PUgHBGTT5NVDb9s9VfaelAAUo8nGrgvLhSO0pMxf8H~lOp0BDir6yUPAILE3ZJNSSNGLevfHae5xjufW3ztS-tyo0FRAX1d4Dm9EqIZKXr~SyhU7l5oYKJbCS50wmHN2jpikdZ5kP6TSHQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/82759049",
+   "year": 2026,
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "9962",
+   "title": "Alaskan Bush People",
+   "type": "show",
+   "svc": "Netflix",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/9962/poster/horizontal/en/720.jpg?Expires=1818589820&Signature=XfAF9s4xplMPvbyjBwX9Ca7xnrtRd4lti3z88yjcqzdCTjh54vL-0oHD0gp7rxLVdgvQ5YhuKpZ00XYA5YzEcmff5LX2bAYw83K51wL8jKuZPNGV3bxd-prDSDm~fLpEpy6cMlBVdW7cIp1yLc60Zj~b2axFMBH23frjoZj20lelQEV1wMVKoq9ijLdMm~ewo9~Jpgg9b3JeUlJ4VL5SEGHBiFbPJ~KKD97jevvsAceZk5pt9yWsrVaIPJJMN-SKsJNDbDZbbKW-YGDorgysmTr0BV4AHVjcUCb83M3XNZuSYGk1JwIlUrWbJN8Sl6P14PMaStREzJB-MY8byLFsPQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81780339",
+   "year": 2014,
+   "genres": [
+    "Reality"
+   ]
+  },
+  {
+   "id": "4303650",
+   "title": "Aporia",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/4303650/poster/horizontal/en/720.jpg?Expires=1819336613&Signature=hqMyHshfUYKos~V~IMWU9N8apORu1hG-NP8zSvxYNWiVnYCWS38y3~l5rxs1G39Tf5G0q-kfJ9~d1gfeIYOR9cDu6aw6cDLzroxAWHeRDYYLsVmHKzRYzpKC~sa~R7FncRLQEWIE6qpESqRHJa8xexp4CyzIjJnruqSoHCQ-AnrF6dJPejgvDGtr35g2KRYpX7MXQJGHNVv~AcDnsFxVT4hbmOYdRc52IoSgmp26RYI9MBtQ8JuakKDV1P24~ojUy2ts-fwDgc5Op2CIY20wIzNaX5ruW0xt9iCbvcQjjbBST0yVO1sBmFWo1szOxRsda6sbkMf08s2FIZL-WRFCzg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/aporia-d97d2dfb-b3d6-444d-9e4b-408045a84599",
+   "year": 2023,
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "1141",
+   "title": "Defiance",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/1141/poster/horizontal/en/720.jpg?Expires=1820710604&Signature=iSEl8qzxBkiGvnsI5hafV5RJzNC6ZbT1Chy-l5BnAtFrHhjlV2BFU3MzDPyw3J9e0qzuVuFWsvs29jQS7XiB94carguKKs~sFSBIyY4DYu6TAu-BJy9V2VrHrGvSJH0HLttPZPXs-pUakLnHsbXacHnIiHnWCiKzmcQxwsIqQ7-GXql7bO0uCOQPgofTyTqy5MdoxP1A9GiaVgHauXofrhIYv9ygTI78NySMUIt1p6JgdbVMdrq3B2LcGEAdZ9ohppKEpmmx9pFLguirU~1M7Gfnq4yoLyszWQKSXJmeCHYQJjM227hIvuRtKXDipm3RsZrOFWPOrpOuI5bfLJiRFA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/defiance/7296020182887366112",
+   "year": 2013,
+   "genres": [
+    "Action",
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "8906",
+   "title": "Destination Truth",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/8906/poster/horizontal/en/720.jpg?Expires=1821965636&Signature=RXHXVKrmGUoS5UQKYjYFrDLxcIZG6HWcniPxX8zaI1JppUsEhHl3v6xV~sNQFTl8YhnW7aNb66pANRMlOEFB69cfCJCLnWcI5rvpJTuulaHpdjo7xEbOvMWMulmgsTXrHHrzeaTZ3owLMpp8cSa~TsZJnwFn54gifmo~hvGFAKZ4Be9c7jCOePeYT26DgqyOqaAjAjj6tMeYQMskjnCdgUGxqev-4MFv8Bg~BkH5svahzNsKMAPsN1iNPpLT8X625dgS1axJVFVK7a-LWzJVcnmlSAsPN7Czqb-PIZ2KFXLtzIqXrJt9U-q9xYpnb14SDWp~NQE4kg0lCbTpCeoVYg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/destination-truth/8621560946488324112",
+   "year": 2007,
+   "genres": [
+    "Reality"
+   ]
+  },
+  {
+   "id": "125373",
+   "title": "Dogtanian and the Three Muskehounds",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/125373/poster/horizontal/en/720.jpg?Expires=1820618145&Signature=iJeWe4IvfIo9XZ6y5~cs70~GNz-fwfAA5T2CJV9b62awLxPmuJwRCaWs-k2ZpU0Yw6itAZuO4z3oJuIlQFMuqwC8FcGA1IM1tl1Ef2oZrCAoDf3RMGWa4YG964Z6EVk9QVk7XhpUNuh12gOFqy5goBIdJUfopkt9MK04xsLD79GxjRlHlkhpdt9a-6rN5ZX1sxQNRzyYAA76A64AVXcHlsx8NklmAR~2hwjisdLnsLUE6e3hf4YYUEO720pehKceLLtqqkoXaELOyqVxUGmrGU7fewEe8A9HlXjTRo8BPvQn~ZnxZXrczsl8lJG485OUYiMxH6s2-2TJAFNU2H-C4Q__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/the-dog-knight-9f59aa5c-80d1-4524-835b-db1201209607",
+   "year": 2021,
+   "genres": [
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "4767",
+   "title": "Gunsmoke",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/4767/poster/horizontal/en/720.jpg?Expires=1820582207&Signature=QL3xnokT1fE17V-oeaAG1-mivKjMtAXBOruRIAovYoSkbesIbSCQwy~nck0HefTaFFjg5RB2zfpLJOF7RLSRH650E0kw8rQ-d8A5sUvsIdwl5pSffObBs4cJ3z25v~6cZAXjSvRaKTyS2OMPesi9ug-vTnoKXqHBYd-NGEz-OG-B2NWUEU6utB9vmp0K67ide1fCpof88LUDmpbOA~WP9hZhsJKNeedrd3797kzdcwiLfoo3s6SuAyXP6qmEp1d5fiRidd3TCWxNnOwSsP4FvJqdhgapRaNi-uCUVT8mVVRtUDlQz4hkmIoOgFLTwQhTj8UJXJVhP0mFCGVouBjXew__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/gunsmoke/8237281418065786112",
+   "year": 1955,
+   "genres": [
+    "Western"
+   ]
+  },
+  {
+   "id": "33612",
+   "title": "Laal Kaptaan",
+   "type": "movie",
+   "svc": "Prime Video",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/33612/poster/horizontal/en/720.jpg?Expires=1820625162&Signature=UxRtrZuDpz~vr3Mjeq1K~zAkcLkK1tkQ6sQUHLxbcPStF2~F3J-VZxJ9PA3AleJwFMjKSdPfH2A9LOZw25qDJkfLEtM-XOHVuZ4VcfS5fNhPxszqwjjWVAB-Qnr9zEF5Qd-JV1dBC2c1FffEo7VlfbpdcPOw93yRu13z4t6C-3y4cAenIgym5l~YA8~3LNAnJuyApGsIRFaNww0xNTcvabzcnNV5Qzg6EYHBTUKqh3rbmjBq3-L1~Lz-bHrEECP1Qpy~~9R1~OS-tex2Sg6rKPeuBWLKNpIoTGpDmtjjYo6Wbp7PfIp5ajJUjtwb-Q18ghhyCpk-npn9F7Fw~duTgA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48b7513a-4895-e058-000b-dd6836e0a21f",
+   "year": 2019,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "4735",
+   "title": "Lipstick Jungle",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/4735/poster/horizontal/en/720.jpg?Expires=1822181994&Signature=BxTMd-f0CuhPTzBx1X-FGTgmEbDWVGIVpHDuIrgUq0~-zHlAyAywfiG54DK13-q3yZaMi7Vo8XGxGfZBlA2cMTc1~PVYxwiIcfuIZ781wpHU3hVRqBaPKnaC2qGA2C-x4FtpmArl9vp081pOsmyqfBUsI1lEvyaVABACH38zCeb8CTgWBcygA9ZiOLmuOKQzxUXJBJaRTIth5tmtiYiyS3mdYnR1KapSrijQpDDHXHoWSgFgnG5U8tLnOYq4n9RTPkYIkS7cksiABnGMbF~gVHey0L8gISM0eQ1tzng8MFA8W03tuWUGWIrvOs-dD7rOgkUjZf~SVHw0DWNVC-080w__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/lipstick-jungle/5994420492050715112",
+   "year": 2008,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "8861139",
+   "title": "Longlegs",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/8861139/poster/horizontal/en/720.jpg?Expires=1826394595&Signature=gwyRwnTei~sBoK5zODqBK-7Uzo7mPCvU~twoqxmq79GJbhedm9IpdIk938WIZFQ6Y77c-x-XWFXFYdBPIdImVVgbQAljX192BUiG0qnBZHG6gx1~M7gONka7Uj0~eBjJJVDLVUHk2gnkHoaOSASYe4bkDmYAI89-W~HQ5mVaues1jBc7VOwbZeVBYaeazgyW3iZee7x1x2xlHF26ycMfpgwyEgiOvY2RySuv4LLIB-X5uE3HUx0~JQnF-~x-xyWuFVP0jgeaf~JdTRZRK-IRs9s2gs5gZ8dQ1QIZdoZhFTt25Brzfza8TxdSb0zMQTbVtARY0-EYEUZ8vvO9JYB~LA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/longlegs-5630ae80-4166-40cf-945b-09fc55616156",
+   "year": 2024,
+   "genres": [
+    "Crime",
+    "Horror",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "1866252",
+   "title": "Renfield",
+   "type": "movie",
+   "svc": "Peacock",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/1866252/poster/horizontal/en/720.jpg?Expires=1821438267&Signature=cXbPHM3ogMImxsn7lwf3QfBBU1U14AlwCaOTdMvMaUbhdcbtipjMRGBP8kHFSFYF7K3aQxkr-QnNHktP6i0mYldC94RUMIAhwKFz2-umbUjLOAdINoxNYE7NN4AvdW6qhnduw~EFoLikk0qpc3yW7OJ6-jNEtcOoSTS1c12ihaUh6g3mVBFKg6QWhTcKxxeMhSMRVW5aKt~np5GgDqYnpzPvZ2kRLxuv2xaGLJd~rNrAuiZmn~ZsUdFnhkfYgbiqfYSivWvU4EwoqspSGEAAbmPPGLchuw~tRbL48u7S-5Qoh5UnZklvroozlIubbt6Y05RQlrPgity97v8O6JFlRw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/movies/renfield/c75f96b0-9daa-3251-a790-3c406ea53a35",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "4757",
+   "title": "The Bionic Woman",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/4757/poster/horizontal/en/720.jpg?Expires=1821939662&Signature=hWKAUi3LI6YGhNxI0Ai9k6lzs2LEHhD4ElTHzXPP1fBoKU9N98h-Ya2ApHRoo6RoXNP8-l34TWkZSQUNBKJlsCPyAWTuiczv-CcHYEw8swyaKbripvAPgr2Luh7hnkiuJLZGzBPi3~h5Wx7kkqT6Osi1t6dd9HXUuGI6Dt~dOTGQKOKdt4p8m61CKFNZKb9m7ccxwzHPsKfVhVdUX~0fKE8kfDusSr1Rn6Hkh1gY-PtWg5TxPpJkeZQRkQxd7K6eFCsNRF2dZW1A~~RkFRnd62C6ula~B6ploa8yYxfYZcSWeouZmCdl7wRMlAtLy7Vuc31oQ0agx5NF-5QZ3MkIRQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/the-bionic-woman/6421353749210192112",
+   "year": 1976,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "343",
+   "title": "The Last Kingdom",
+   "type": "show",
+   "svc": "Netflix",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/343/poster/horizontal/en/720.jpg?Expires=1817912987&Signature=IScrgSgKOxgFoittUWYeBluvn5diXKXW7uGGUPBkWQXav9oh1fav~M0fw-R22DTT-hQ11ngLxVWYcqZQORoXK7fYgXyrTFSSv01w5iTLAaKxJnXvm66hwpNv3G9B4AhHWtbD46mJdB81Cpldd7NdHCkB-hOmt8at0XXqkteIa0aTndFXhXtcMAOufRoA~AYwgwWD5osUBbEugc1jUCUeyOdriKibNey1LpnZYtPdr93U2MQEF2WBhlQQayOCEXFD-AQGPYvtXyPJZkvaPcWT5wDYY0w3CnmqU9s0mIW1pZhuAXU1WGEwwjzbMI7gj2ZZUJhYpvJDn6cyf6Ohtwq~5w__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/80074249",
+   "year": 2015,
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "804178",
+   "title": "The Pod Generation",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/804178/poster/horizontal/en/720.jpg?Expires=1820146155&Signature=Kfow-iYLGl4D2T6cX25MAbNIIcqzz29-v-ZBV84YqoIbJBRhlA6RrVqvOLz9cDKMXzhFgtbXnMM7Lsz-Q9SHrXh~7r4WD6oS2cjiihN3nnMcgEacDAM9KHNjJNgI5-rnOfU1IMyrBzlq85oCknmZbyza0YPlqgltjksW1wVKmr02a0p5EiCfb0ejsfeiu5OGObNZqw0xuHQ7eUAlLbMW4v8kj5fB5q16g1nETNRS0aY~fMUxq3b3UpmQzJ9joReb2RRjlAqtmyKQZVA~2iztQLUAAkcg2HnS7~L0I8IdfidLBjVv1vbJ~r605D5ly5tpBvWrkrV5K9-hm~IvsyzBqQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/the-pod-generation-bbaed7a9-94db-4abf-94dd-7995212e753b",
+   "year": 2023,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "14382289",
+   "title": "The Real Full Monty",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-09",
+   "img": "https://cdn.movieofthenight.com/show/14382289/poster/horizontal/en/720.jpg?Expires=1820731611&Signature=LNDIQCJmlgu2bjorWcZF3T3fvqIG7iwa5BuCWDlT1kdEU3vZKTHf8cKd92r6Jau0UxuzkoequJVOwjsYx2-DLX2VAK9REdyqJrq3j4YlmsjM-pntdPqqpNv3G82Hf-8dUOI51~bmfm1Xf2Vsc~U1L7dtTgpGYBk1D8usSWdORt2ojow317KV648gdNTcWrTVghGuEXSJolylSuXRbRGLUhlw2k6u6oIyn9MJ1mHlG4K6upecAprzDN1w0M26B-ImAbJg2bUCDn8z~z6mRFXq6QqRhwxCrghdXp2YlNkElHDOSuafg4tQOqNWMWM60jBb0L5QYHdM6YdohJQxFuO75A__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/series/the-real-full-monty-99466d34-5b37-4592-9a68-0c59bfc1cc0c",
+   "year": 2024,
+   "genres": [
+    "Documentary"
+   ]
+  },
+  {
+   "id": "8857280",
+   "title": "Better Man",
+   "type": "movie",
+   "svc": "Paramount+",
+   "leave": "2026-12-10",
+   "img": "https://cdn.movieofthenight.com/show/8857280/poster/horizontal/en/720.jpg?Expires=1819943731&Signature=UfywNXxJpFr2F8M~1urB2garqpLqfOHm1hM2NzHZWnh8p6iRSo6P9b64lKTODGV3Z~RUBLRTrNkq0--YjJC7tRgt~yw7kZ1jagHMqYPNEXyWHZLxiDYndSTBUSHvTwuf8zSCT4UdQVALqcXwuPlixWUNHwYKF~BHHVMW5AlLLWWn8p2C9nxskElII9c64NYaAxiszR-wxmApX5IJZt86BoU9h4h9GFORyqV9K0SzxmGWmeZgheTk4FNCE4WXtuYRq2X6jUiDlzAuydSMGBDMNExacX9qCnGQDi9GkTUpmwfjEEYwTAvOgjrMkHcqf08luGiwWQ9SXb4hYFp4ymXw~w__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.paramountplus.com/movies/video/xTaqM7R58hq7PDgwbzbPDpaLc5UN5sew/",
+   "year": 2024,
+   "genres": [
+    "Fantasy",
+    "Music"
+   ]
+  },
+  {
+   "id": "9310968",
+   "title": "General Hospital",
+   "type": "show",
+   "svc": "Hulu",
+   "leave": "2026-12-10",
+   "img": "https://cdn.movieofthenight.com/show/9310968/poster/horizontal/en/720.jpg?Expires=1818109617&Signature=LkJHVloo598yqGg8usdzwplRfcS9cYTahk6IRWbqF7sclGolD1VPX4eYv15JTYrv0bbrdqpymsvxEtEGrTg-RHwOMExUvcVE-rg9HHxkVVsnBkhPsPI~AofaT6pVjsTl4XDy3g7vgXtuttap64Ggcfb2JEGIf2hDiveCFVR5F0lRtTm344~g-F8FPdl0oVzdDn-qbF2-aeIgyi8uxh-rzAMB-ybtoOg7t8jjbsjwIaYbBzlYv8j7RvgjHXBfVldBFB1YcYQo5Mhs1AcQSoA6Rxy228Fczdheq8vKTRILqz5fmalfl38SxQ22C4~IWS54y4KT5KlaGdOBiJt~3SQbmA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/series/general-hospital-b767a2da-2797-4cb4-99cb-86cf8f2bc54a",
+   "year": 1963,
+   "genres": [
+    "Crime",
+    "Romance"
+   ]
+  },
+  {
+   "id": "4033164",
+   "title": "Gran Turismo",
    "type": "movie",
    "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/56120/poster/horizontal/en/720.jpg?Expires=1822211352&Signature=ZAU4axrIVLYV8NtY0tl6skiSlrdQf0ynyRYHg9e4eS~zYUes~vz9s~lQMkQiO0FZ4a-us5dRyRcnjkjMgO3TYZJPHAwotKo3yDJaKz7nT2A7FoszqsQ2bnR~UMVwZTbQ0sgKPVklBY5zR8Cmeo8vzrOGNIAzzhBsX~0LC7zQYejA76rUca88zspA7CS9Z5L6KdBuNdXI6v4qVCHBbuN43TLcsiueRPS0jX20LQ84gAzIkIDGcLcDLI-h2JhTEOkXLLUQXRPBmJfA1fiRUMTMN4m3uUcYD5R3fINfILButBL83FmPq5y8XpF9PCbZSEtIlzadUMdqmXP6ZBniEAZ9mw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/7317aace-0dde-473f-9052-6071cceff64f",
-   "year": 1934,
+   "leave": "2026-12-10",
+   "img": "https://cdn.movieofthenight.com/show/4033164/poster/horizontal/en/720.jpg?Expires=1821438473&Signature=fT4l1eC2tQLkqeUvZHtWlp38M99wikwu9LZ8zGQLCb5jr~TwikjiaWVUGCTaS5V0nkVLhbWyG7mCppuiZVcWsQIXhhPsnafwG5705hkhkWSUiq3p-B~rH36GbBgz9mM3TMUnS0YFVw6tBVe4EPNHK9CH9Uq27IrH2B-kA98X0-ck~aRt2ZEbyOHdcU2Uu2cOQfAURBa2qfk9AePD333M664Ec87w1VwOff2GCr2p8A8sb8cDPguQ404Le3JaNod8Vqvj3E2-1C-TSjlAkNxB18UcCgMP3qzasVChNJYrzEKya27UQcdBrYTmMk8UfgxU54szxoxte4IlFwhi0yUwGQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://play.hbomax.com/movie/895154e2-3935-421c-91b8-e8cd2f97caab",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "24592764",
+   "title": "Hirayasumi",
+   "type": "show",
+   "svc": "Prime Video",
+   "leave": "2026-12-10",
+   "img": "https://cdn.movieofthenight.com/show/24592764/poster/horizontal/en/720.jpg?Expires=1818496795&Signature=d7Fx1CQJSUExcg~77Rp7ox9iZ4q4BvXek506jJT-AVBUaghrs7--51wpGMgzBouhAwMFpzKnHDekZOz3UwawoiuVXf6UyeBH8n9GGZghbIRydtwefbb145ZJ1qp2L8sgScT5jCFckc4qyW7z6CH-tvcI0D8cHlkDFIAsDRkBgRhhxxBbAVbjwtHdIs4FHm6QPZArXrvceCP2usyXC~CMYHWmonYzgR5XSJ8JtmxbxRwt4zYuJTpFPKdrqZB-JF6jNxwFpNFuCs~MtWvo3EjNT1SxQdwTzcdIb453cBIoOY5HvxNrnm80geG0Locw5p4ugPcOZo7L1IXKOkcnXuu0NA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.457bec5c-4a9d-4ed1-b7a8-9972b9ce6798",
+   "year": 2025,
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "14625884",
+   "title": "How to Train Your Dragon",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-10",
+   "img": "https://cdn.movieofthenight.com/show/14625884/poster/horizontal/en/720.jpg?Expires=1815779634&Signature=k52ZrD2OcVw~hSIFH3cUXKC~e7pHihfmWORnpHfYTJiGFE4ZzLnSU3RS2Wcn5DO2L3tWW2w7CltcYYGFyJ4slt5VDzOzAE2LARIiPpAIwHdmW4zZLAdcbZcPrdEGe0CGMo-C6j5BJkgXBkqzAQO5eCJQP8OM4nO~3Bge4L6NOQv-wizCkY2ZE-Q9wVyF1DaV10jgkXk2hKtEvWjWm6DuAa2xbiT0Tfiohc6ytjQTbIsJhOJEyiwY~C-I5r4FeE8ITZM7l4ttH~v82SP~XAGoL6m8GeeQvNvrk27NWIfdDu2~37sQz9xkVziosefL97B94k9KwrxemjPlXuvTuvdWOg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/83077834",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "35148",
+   "title": "Two",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-10",
+   "img": "https://cdn.movieofthenight.com/show/35148/poster/horizontal/en/720.jpg?Expires=1818595003&Signature=P13F3coccN0tKIHers9OO21TzZT5eV0s8Z~lTveVfloKRsEBtD2GFDVnBIr9tdQ9BvgzUDdz0D~RMNhj9hygGRTqojJ8MkChcQBxId-HL-FRLO2~Y7ZYyqnDXezTJhZOKHXVv8qL2XrS0tbMJp3QfkEyI63O0vRyxH00PIp6bjwj3yVgGLo~o7AhRECEJg~XGXjTLz6PNVxXPuXGb8rsOYwGJnOVbG4mXtt5N9b5FC253aWJKfPsXXZROdO6inB4gTv7AcuT6XhF9uNohJZfVwDcRZyl9C1ktkbYXq9HMoFLTfdyqQ15-O-XrHQcynBIyhG7zKOM3x0fMZjlnAXhOw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/80202902",
+   "year": 2021,
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "66125",
+   "title": "Mapplethorpe",
+   "type": "movie",
+   "svc": "Netflix",
+   "leave": "2026-12-11",
+   "img": "https://cdn.movieofthenight.com/show/66125/poster/horizontal/en/720.jpg?Expires=1820682307&Signature=KzNaVy1uN2Iwl6NGNFS02-vCMfFr8ZDG10Kiyd9vI7gVWMVVDfxlZ5dIAP5uyQJcLwLJKO26Tiab7QPZOkuRJ80-mI3tgSSVO7jFCJz11lV2oxz5iSmahrOAf0QUYIsRA0lC-1ECWASM4SdWDWQfqqg-zedJIZwfy3LQic~b5x2N9sk5WTqKgNfyAmBMYb6tRgAwO8Kt0xsR8zXvJyDxQ44~z2tTpqLN9lSDvj5cX1lAvVE5s0qwldWD3nLNOzwXNEu-8K5O1fJwJ4TO~k6MEt9q26Uj7qSwek0fn8Zxubq8uDrQofFJUfKkrS8PP8Q623SwLGB3RB4Mh-iK5Cy7Tw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81017021",
+   "year": 2019,
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "17337939",
+   "title": "Spinal Tap II: The End Continues",
+   "type": "movie",
+   "svc": "HBO Max",
+   "leave": "2026-12-11",
+   "img": "https://cdn.movieofthenight.com/show/17337939/poster/horizontal/en/720.jpg?Expires=1827305085&Signature=QlV3daq2qQ93LxOJDMHQBV0YiCIY6R~lFKNm10xihqkdynC55EXGd~~uxf1acn9JsGUGW-iI72WTUEnUKzqfRO3mfaUtZMGn9jYZ~gYTAiXvvfOrysVQ73qC7Xwfs6sdNGMMVn~n1V1LqzYkLF8wlp8EfrYIdWO4DfrVkp5FpgT~1xP7h0TPcCSOORTigIooJGPA2UfXrFItg3isJiN-dJ1sX7VxXCcolGhMbqwDD6EMgLMMQ9hDicYFL4pNL3CED-~eKCZ4MWwHBJVyhxiRTrDviiCgYHeOwBAQ86566lDazdnGHA0c4Wr6JtPgP7bZ7Sf9Or~4K6tkXdBZPG40XQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://play.hbomax.com/movie/f3bf7c8f-1c44-4a35-9bb2-8f583c5e90bb",
+   "year": 2025,
    "genres": [
     "Comedy",
     "Music"
    ]
   },
   {
-   "id": "5045861",
-   "title": "Dark Harvest",
+   "id": "10397",
+   "title": "The Fabelmans",
    "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/5045861/poster/horizontal/en/720.jpg?Expires=1820165114&Signature=Nv1scDb5KtbSCijUODkBsYfyOqIDLurPPuHk0tx4JwEKRo5A4C6vG9aujZI~q0K4tS~zVcPZUyA-iNHuxp72PWrys~OU3ZAU8UGYeQIv44X66qJpcZrya42gY9uUORFqYa0gBTZDqH3RnjnPpmFjgOQLhQ4m5KIs786ExJ422-dNGu1l4GxlQPcoySTdSp13bsM4KRdo32eKQPDMFL9rUxm3YfmKl1k~Lgn3zpXm4ikm8XwUxI68Z2k88rtfLLrK4jfPA-t0ZVcMZhCmWUFemGDwAWTPWBykmK9P9I4JvaM95s2tEh3ZRvRfFFVek2g~PwaVal5J~e9jTiZeHt-akQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1b2092bc-1085-438c-b5a9-b7fb496ee26d",
-   "year": 2023,
+   "svc": "Peacock",
+   "leave": "2026-12-11",
+   "img": "https://cdn.movieofthenight.com/show/10397/poster/horizontal/en/720.jpg?Expires=1816082443&Signature=D5c8yQE9D9TKYrb6MR8~8zkYOS3uUaxQZrrd4viFlIPlqJw9M5G17yHEDDUENQV~PRl0qvyRWKD-eXFVJcvBlVt3mFmvBMxV-jeKItEde4kwrf98RfOarUPtRfIPX28xdmhOOypBh3wnUk1USWc6yC4Q9~8ZBdHDmvWMcoZZ-NLfnYZtsa10wC7dONl3rFqOzh5NSLUPICZahQRu34ykEre~iQsp7JyHMnYTpE3qM2xUE2XlZzDtYkUjUxloAOA9lxNoabvQQE2a0DYjArgJYctQcJuXKjkXpiuuF~p9F-ZTs56FGuT2Ul9RGfmYZNPcPu-UnhIxMN6vXFi3DYiIQQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/movies/the-fabelmans/2a5217ac-bb12-3e04-8867-f88ae97c4660",
+   "year": 2022,
    "genres": [
-    "Fantasy",
-    "Horror"
+    "Drama"
    ]
   },
   {
-   "id": "12019",
-   "title": "Diary of a Wimpy Kid: Dog Days",
+   "id": "29766",
+   "title": "Two If by Sea",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/12019/poster/horizontal/en/720.jpg?Expires=1820808039&Signature=HZmXIVOPoMAmxwRt0~dZWx9vxHqTg-gabLkBMjPOqxMLYwnQsHGkbir580Rji5NQnZF2df~OpFkzUrbYkP6xT0w8RrO0DByHb5tJ6du9ZgziLmfvoFF0kb~WSBoT2~BVweroa8xISgGI7LQt7HGa8Bz88rcynlNz1CdreGlRP6Vk4FVBk88Lvfvsew15tOVk1G3U2tLcfUz7KXICLxO8B1Y6OhLisWFPL6fW40TyvXC4eAcU2HJOj0qIHcCly5diIfMETXx6qqyUNKZb~X7dH-WRgh24i4xFGX~ZCoBgLADz2ETbNGAd0g4LKIqDnWdzz1i1CEc5U3KCKQFPqymMeQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/99a21c33-296d-4081-be42-d0400c244db0",
-   "year": 2012,
+   "svc": "Netflix",
+   "leave": "2026-12-11",
+   "img": "https://cdn.movieofthenight.com/show/29766/poster/horizontal/en/720.jpg?Expires=1820726907&Signature=Yv-QicIg6BPCg5hJFMpZOYuFh5gac09WjVNTyAE86M8DS~OKs-ujffwYAwYk0Q6bFk8yDTTgfdY6x~OyepsIHxOCsMvVexM4XogCUTwcT4ZyAimQNJsNo3ek9AFGAobMh5cyWhTzQv6PKkeA6b6uNQZkhhwOevIqmNIoMn0OV35rjXKSOx3IdysC5G-KNRxwaysKDt34PWAaYiJ0iSQG4J2zgZI8A8IklSGKbSUF5hvyjMb3ry39UlUc8iRMAFofO5ZuVWClT7cd8OC5ckFnEvHV~Gbd4YyW4rIso56jxViAv1HH6FqDuuXj2FvMJUQphHZR6Gbr22SzYfbLSR-03g__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/1073263",
+   "year": 1996,
    "genres": [
     "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "68419",
-   "title": "Du Barry Was a Lady",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/68419/poster/horizontal/en/720.jpg?Expires=1818668137&Signature=BikqaU0CRPNxbuZvqHO8QYYx9TvvvrgO3brVH--keyve8HPvxktqac1FIJqZYy~y86s2oIwUGrTV5iV0VSXk7KbUaEbYWor7bgWxFfO7~eDukNDQbIM5APAepNhODISbvrm0H6v7Xza5o6hh3xzD~qsf4M3~zS276yRxn2lpZ86E-~CYc2Mb-XZBrB1gfKaAu9WDib2eSQ-pfBX3EBuobnvsHmNMB2j04Fpan87IrdLSfsiV4-SCQzyjREPRM8WKA7zOF00PYTFTL~99LXs2NfhoR80Z1ImlxUjhOohy5k2tmAqKbgO4twAXjcftiNIsuiJ2gvXvXfLAu9YPC1yGng__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/e976d5a3-cce5-4111-8300-274616129f01",
-   "year": 1943,
-   "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "191499",
-   "title": "Duffy of San Quentin",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/191499/poster/horizontal/en/720.jpg?Expires=1820802179&Signature=k2m0kf9YMI0sjrzTg-rJm8bMZ38DkeQfZtAf~sKWmnCdcXaqS3kL8VMZ59463LG57uBuw7314TbcbHSEbrtlcRxgd8lI3T3xXfnci6MlH2Y2ZP8MCuvW9OFq9IN3zjObSzpXIYOi8JWirR4GuQ5nGbh5fXBczkGPdVQ4rInCuB5oCX91rFIgWtIxj4AXMJUGa07KnFG6XK9MwDV3UfvxxDJC~wXKSV~g8G~a5SCk9haJ7usFsEtIB4U~6taCxAyrknBVrCXKVocKRX57rzLqxDwnP8BJ348TnTRIYwTI3SfW1ApptCHO0QKXS3ElA6mmlXyoxAFpBoVtMgQjQWBOPg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/37beeffd-ff6b-4620-993e-a351ad45365b",
-   "year": 1954,
-   "genres": [
-    "Action",
     "Crime",
-    "Drama"
+    "Romance"
    ]
   },
   {
-   "id": "2745",
-   "title": "Evil Dead II",
+   "id": "11320",
+   "title": "Wildlife",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/2745/poster/horizontal/en/720.jpg?Expires=1817913965&Signature=HjrsNGjuOcV28RmC7DY7Mkk4itrjl0tZYaxS2nXxHau3y3uN2KzJWqIQ6~ivO4OhQpWTXhxoF9u3iJtTFnW7CQQ2g~dTRB135HhDfs04QQfCSKTZDZ3nSTsrsmLF8Jcy9nkKzu~kO2BK-mMFeuoRaWb-U9ctXgKpz7sdTmBEWb7YsKCCFAEqRzwQd5kYjfaTtz2PqrKd9dFlP5PLz6syCiXNhoQF3q8plvDxSHzYV4wjCIBEmsehL3CpruqSMFRWkWN~FL5puy~Jky71dJ-4qTWgHnsDCkVJmmMlXy8PkE74c1PIUWT5fbYX6oaCSpZP~viXtym7jsxSaBtxhXls6g__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/0f91efa9-deb9-4d82-b260-f6cc8954c004",
-   "year": 1987,
-   "genres": [
-    "Comedy",
-    "Horror"
-   ]
-  },
-  {
-   "id": "37396",
-   "title": "Executive Suite",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/37396/poster/horizontal/en/720.jpg?Expires=1822115125&Signature=Ka7-IV2iUoY3V9kwTorgAZf6~utI9EMqyaz87Fm4PDh1LvU9kTRjoTHYur-7sopTSrQ8cmWStTL5cMmlhQvwZojVocNU7Jlj1XsoCWi6BaClbZejtoC-649QNWikx3UKaNjcxi56vSLMMemom8-38JYfKUlpb64O9tV4~bd8fWM2QB7YX2EuT8f0-ocH0XuWggWUHTnhpMcHhT9tLxcqkV~CGKj5ikjqDPIHu90-wa1FiGAzPRXYTU1FYx3uDNOxRSBozEyE8vvZ8k24CHnf-2sOk-Faq0J-aexQKZjgTBf~q3i4ykaspNZKuUTJ1dNIYGQPX2i0me380IfP9LjNUA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/3bc22931-03c5-47df-b3e0-6960a02f93a1",
-   "year": 1954,
+   "svc": "Netflix",
+   "leave": "2026-12-11",
+   "img": "https://cdn.movieofthenight.com/show/11320/poster/horizontal/en/720.jpg?Expires=1817612777&Signature=CcaTGzYlTg9gzZmWYEQO6xr-~5BXNUFPXP6g1MHAYc7myMEnr9BXZMXcjhygC888KDh3ATJMQhOQgD7YPWVg~pds1JAESs1pFmOBljKA7mBfS2dzPID8rTp320M5iiVUG8ix07JB9IUJJusZOcVIDZQ0zW70HC9E1rKEVWtlHKdgu66TgslQHab7F1bozqPaw-vREmJVKEhoUrcPXmB7inJ5A2yhxLbFzFa6nj-nJGLutMvWbvX87DLvo31UAlRCy~xlMtJ6gZDIo1hVviVJu6FQSJegwQAjRRkcbyzpFTxRlX4nOMNddv7rGy4UDCbBgIJb53~lz02sGLuOty75ug__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/80244085",
+   "year": 2018,
    "genres": [
     "Drama"
    ]
   },
   {
-   "id": "1594",
-   "title": "Final Destination",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/1594/poster/horizontal/en/720.jpg?Expires=1813732488&Signature=eCh26qcEdrAegcMk6CGZjBGEg9ObohPgkQi1A1hODdoqCqq4OeMhrtlTByWLddHCra0NjivI6Uwcn5N5K4CgglxZOEEVe8R7dH7zxo7YnTWCxhF57n9gPBHDT4~8vB-Xa4WRqY5vC6wrDEeLQPGB65js9q-xq7kTx89T-mH7iDRRznpN243wTptmdwZM8nIQc0PPIdi7Tb-cpeELiK8nwOBcu9hAaU2xW0THxJFWzkN22zWJnDZWC0rbSCCjRFNP3mAlF-V9u2Ndk2sRagZBlZhSuKYNWvjvAYLCzEcPMWlFdXOlMg5eVe7eJzEi5QF4LU75pQIDfQTa3ifUrmNhew__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/0ae3ced5-06ed-444d-b29f-4157e7871fa1",
-   "year": 2000,
+   "id": "16253349",
+   "title": "House of Knives",
+   "type": "show",
+   "svc": "Hulu",
+   "leave": "2026-12-12",
+   "img": "https://cdn.movieofthenight.com/show/16253349/poster/horizontal/en/720.jpg?Expires=1824272601&Signature=Ira1ULgrotA2AyeZMa-RYzWDPuYiTao4G56-qnc~OvasS6xWBeYdpDxjcQVofFUmK-m5SItiuGTFo1q5kiNuTYj1NFxQwZmq2eEFq-Z3FqUZM9~Zx272TBH-PAhiqZw2oTh1aewsk1f4NsO-mUQJai5Wad0dBS6lMsKUsMlsDMcU4IDSCpXN~URJbY~eCk8mOdS4igIXwUejIwxT5yFrd6-SZe8cYP~6QiEFaSmCMBsUjhbrC52d~5OW9RwR-6eEiVFHfPQT7CwtEXSTIr3V01WI5fbYC3owbc3ID8cHmekSVF2mrrZZiMTvUZSn1kqz8RAbDT3cPy8Lg4SivFMtZA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/series/house-of-knives-df8d6917-c88a-4163-b529-e0fe57d77741",
+   "year": 2025,
    "genres": [
-    "Horror",
-    "Thriller"
+    "Reality"
    ]
   },
   {
-   "id": "2709",
-   "title": "Final Destination 2",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/2709/poster/horizontal/en/720.jpg?Expires=1819282742&Signature=jVLEOxp9MfEfLNhgvfF-moBfALSSXYbCdvL36yYuI4Z9qiorPH7mdfqmzVs7CyBg8OozIwPjfGfW176Sj0q~kG9x0AZI12~xrFEreeyETwwwgJ6m-IAatErPIn03qllwu3ThBTxNEvMt3r1oWZEKh1WTUybQSlA~tRqfkWBkBJGqxq1BvLnn77KldMk~fDK8tUAkOwraznaUVEy~8jqVQbeVNN1t7n7ZSZnCRew4OVbYn8eO3CjMfx88SqBf8KF2cLIkjxF-~~nQZi~pkpCq-JG13h4R0ysFQzp9ulsAHL7A-sWIJw0GPdJWo4OY2VsB72L3F8rvtustapf70lm5Zw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/0c2197de-46f4-454c-a007-929308d3ef90",
-   "year": 2003,
-   "genres": [
-    "Horror",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "8265",
-   "title": "Freaks",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/8265/poster/horizontal/en/720.jpg?Expires=1821864373&Signature=NsbooAQcK3oOdTsErT66hhKFz9pjmHxdi6ydldkuD-RzueHlwWTKuhFujbMQRU9~VQOHseNYN6EjM5SkdZkmgZbKEz1hXn5H5z~owgnxce2VX1qnY3KqwUl5fnXSBXmKWJhVOupRjUkqGpy58VLatzixP0gZ-YIdLSkUiZiF-B-EttxHUhp3dh~~hYRcAqaKA6hXZjlqXhQbR~9CyrBp1N4xhBWuxgPfVH5ta-s4i2H8A3rLafIPgwXZhbZnrSKoXEjQ92paIXi1bDZSRx8YE-M2MtWlAFtCEVGgcenPYXtJt4Rft3FqDooAluv29HaINRCETlRZAoq7pf4khSs0AA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/57c9355b-8fd4-4157-974e-6c67e40e4512",
-   "year": 1932,
-   "genres": [
-    "Drama",
-    "Horror"
-   ]
-  },
-  {
-   "id": "9575",
-   "title": "Girls Trip",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/9575/poster/horizontal/en/720.jpg?Expires=1819339201&Signature=VyzsWi6i6GAdURjd-IBwIAgScx4NWwi-US79n8uyLQjr4lPIabLEgh-ou6Cs-mzuQNtph0~ILy4irm6rcjO4tJxMEEmwVHJq0wf9DnCo33IcilrbzEdv36CRRKPLyA9AyTvBdziBVDQRs7fcHeq7RrA8SanbGNAIkKO9~UzI4xmf-tigf0IipSE78q~rbwCkNTAJJYCkuQ~GCFzg7DCnExkdlxkVGh~hBy5k-MnUKfpYr18gppGORFlGs~KlwXt1KV-iEWHnzXqbCHc1njl7gGrefhxQutavHuSXBf6XkZp6gQjrW9zw3h5CXcZxnv5a6K2s2WRkQgLuJM3vyzuSaA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/d85c5b8b-cbc9-438b-9dff-233476fa4065",
-   "year": 2017,
+   "id": "22094",
+   "title": "JAPAN SINKS: People of Hope",
+   "type": "show",
+   "svc": "Netflix",
+   "leave": "2026-12-12",
+   "img": "https://cdn.movieofthenight.com/show/22094/poster/horizontal/en/720.jpg?Expires=1820198144&Signature=KKTHvAJyvzZHM1rkwYHloGcgj8tdUubIrX~-QkhFZ8XYMy6JEVAndfWLNMuP~CR--eTQK45wTnr7vPeg1kpCS9i7TIK2WN3EoU5fYsxZpvorNTwshllFbTYcHVp8Xz6~e2zeCCa0SA21YdoOYf1rP~0sZqeBDmhoRdCsGHQNAf41hKuC0kzZ4yacGvhemEECUx5vLDnk15RiZ61AvpBSzz4tFc5GzdmyYnZK4fCC4wv1VPVosj6aXGCXM0YZNJpVA3fNV~V8Xs2kK4RVN73zWXQbHj5fGmqND-mRM6fOb23pMdZqPpu10yAO2UPnL1rC2rpG0N6Pd1gAf~Ib61ZrUw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/81477445",
+   "year": 2021,
    "genres": [
     "Adventure",
-    "Comedy"
+    "Drama",
+    "Science Fiction"
    ]
   },
   {
-   "id": "266119",
-   "title": "Goldberg - P.I.",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://www.movieofthenight.com/media/image.svg?title=Goldberg+-+P.I.&width=720&direction=horizontal",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6517c562-ce41-4602-a026-6dc8c30e3f62",
-   "year": 2011,
+   "id": "76198",
+   "title": "Road Wars",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-12",
+   "img": "https://cdn.movieofthenight.com/show/76198/poster/horizontal/en/720.jpg?Expires=1818487842&Signature=LhLHsEspNANgZ2nF6KQgXXHgCdOa~iTFBdCt--yXLyrWK8pjAU6psb40kYMuSN9Fi1HW46xYDordoZOM6ZGMk36HBpMXZFSY~qaSuyJ7Wa2tXYXWNweBYRpxxlESYEoj75W67iDflAk-Rk3qA3bl57PnPg2ur0nwIUDepV110iWS-tfW~~ZTbyAoqnw~km5tDOnhpgJSs9Q9QbcLsZ-VbAVn0pKzq4JtbHW85tDF~aFyCIBRc8xZ~OlwT3Qv5MGrbFHJgjjzmil-bQQEKgfuvEx2flsdMcCvHIV4zTg1EmGZJb4jfBe-3g-lCSnWoXbKYLzVwiUNGZTgv0JabbD1Lg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/road-wars/9189243727734653112",
+   "year": 2022,
    "genres": [
-    "Comedy"
+    "Reality"
    ]
   },
   {
-   "id": "2093786",
-   "title": "Guy Ritchie's The Covenant",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/2093786/poster/horizontal/en/720.jpg?Expires=1816376669&Signature=aDNwqaAhPiW5yczS5evFhfGVUrEW37kPCWzhnUIgiLAjlzYk862R-574z1fDxAO8ahbwl18XI7wPfkWotF6cs0WR0JecyrESvH5aYtQ~5X0xzdlYXkH094A9cEag7uGu7NzOMhQf0LiM2nrnuNbR6f359Y80CVvDcxNF3nCZz~eUdBFjq4f3RtsZV1b6Fimp-AYpYK5JieDL32bVFwu8F0Viv7JeKVLETJ46D0IVWwp6Iu68RVJ9LIVf~4N0E6wOFBlMSojY3cGik0HrYPoAJGh4Vpy2DtQdZxKoS4r1iO7kLJ6PmIPR5G5ANR5mzGxCrk~2mWajGLOXIlE0AoD9qA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ca82caa-fa12-4c24-bf8d-4a1fd08bf6cf",
-   "year": 2023,
+   "id": "7567",
+   "title": "The First 48",
+   "type": "show",
+   "svc": "Peacock",
+   "leave": "2026-12-12",
+   "img": "https://cdn.movieofthenight.com/show/7567/poster/horizontal/en/720.jpg?Expires=1817564712&Signature=D0b9SaYt7ZyIRdMS9meaxJ2yfhwNzr-HcMgfQQYA1Kipjddo0R7j-GkOWQCXf7kto~FAbUeICFAXDSg9T~blnpcEfYrgwb1pB5FfR3EC5ESfl3wH3xUqpFBwow178t8BwiuvsBtbcKcFvoR4T4sS8oFpvY59G37K91pHqO24tcFF~NjP50HATYbNJ7q8r4rbzUiGWLr2hiBxM725b1zt47SmLzHML5AzeujmgeYoBrNItF3qVgni3tanEiD71bIXHDfh7-keHLSuwR7t2f9xsSLdVDM~IF-KPG2MLWRc-YtfMWjueR5jKRmeOZYdCiOXWlaKgEP6pM5paC-5zbLjEw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.peacocktv.com/watch/asset/tv/the-first-48/5275531181213775112",
+   "year": 2004,
    "genres": [
-    "Action",
-    "Thriller"
+    "Crime",
+    "Documentary",
+    "Mystery"
    ]
   },
   {
-   "id": "1871",
-   "title": "Hidden Figures",
-   "type": "movie",
+   "id": "31129",
+   "title": "Top Gear America",
+   "type": "show",
    "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/1871/poster/horizontal/en/720.jpg?Expires=1813730924&Signature=ONNh4o84madKVX0zGoIF90a7SjI1VlB8KhOCE~7ifDjojubfGfQrUc0c-U7tQwlz~FS6e0QgIgUPE~bjn1-Ub9IVovDKgcUu~MvNXpjFwHMHdyKGALWsOkje3tvykzDNvKQuYEFTQCWNEBQ873WcfKaSmRan0LZP-9ryDuR3KzAMNnCfJVfVHl610IAWk6oh~iQu2b1QfZOF7Iw5e2Fw13Fh9BhNu8XPnpQRi4tgj2e~zV9JD4TtsbKgSllv9xsycTwHYp6s1yemOpq1KtcojNftAQzzXgw~778cEcBet-rRtIdfiALcCoMBEYb3vA-EvX2Hk68I8ZJPpd-g6VN5~Q__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/fef402b4-627a-4278-8eff-6e51b043513b",
+   "leave": "2026-12-12",
+   "img": "https://cdn.movieofthenight.com/show/31129/poster/horizontal/en/720.jpg?Expires=1820617195&Signature=dXlwLdiXkEX8vJ-tEKkVqqEwFqVreuj7HXL57lHIb9t-n3XLrY2mCXwwweyXVQ1ju4u3D1TJgX8eONoAu05KF2T4OkFMvxdTXMK6M1Gq4hp-YOnwF39mp4WdNDInxFg9jcONAmhBCl9REViFLWyD8dLPzuBOFaLaTUpzJvKPjfvF~sIHVVRYZYX-r-e1MWXhQ6QCS2SUr1cf35RrVgxPVrYmv9EuqhCCJ3rBWsdq5~4-OaVRkpHgh5-YupRVI7eEDRxz~JpU12nQINF7dTxq9PRVDRk8mWKG4XTKl8UJOydZvtwAyIaCMcgXhybCuivoJLKOMNIaqBJQ~7FHFcRcqg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://play.hbomax.com/show/af87fb60-8915-4840-813d-7893e7c84c5e",
+   "year": 2021,
+   "genres": [
+    "Reality"
+   ]
+  },
+  {
+   "id": "84827",
+   "title": "Mack & Rita",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-13",
+   "img": "https://cdn.movieofthenight.com/show/84827/poster/horizontal/en/720.jpg?Expires=1820621629&Signature=FnheFLtlSO3yk87Qwp0z2-dVt5y1wPSvg4wthGZtRV24SbCZ0frPWmaa4iP6Dzj3NfILmKXkPwnsP6B2RPjBJz2LoMKhbSL-WTAseDM9j5R9CymGS7OwGTtbFq3L8JmZVMlGG1Ctan1lWuNDRV7cxw6n5GSqWDZpI82Mmh8qdLwVdr--FkR5J9Bc-6zdTjqOXuC2ALcI3T3ezv~Tm46rayqLQJOW41XYaoQj6VlsiPBxLMJrrY5aknDAcC-z3wS8Px0W2Hb44Kjjb8JpTylgDkIxuyIJiX~L2KqXNtVWMkfK49aeamwxjRRIx8WVnQ8xOMpLF7zOvAoG2Bb9xT-Law__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/mack-&-rita-847ecdfc-42dc-4679-92fd-7ddfb1ac017d",
+   "year": 2022,
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "14115",
+   "title": "Snapped",
+   "type": "show",
+   "svc": "Hulu",
+   "leave": "2026-12-13",
+   "img": "https://cdn.movieofthenight.com/show/14115/poster/horizontal/en/720.jpg?Expires=1818345734&Signature=Rvfaww3O7gVPChLp99p5qrWnCM5lw6u9YaaHMaqi6qldfq6jX~~QulLVzK-oMVnC8PJtSe0M8KEYgeCLrdbHhCJ9ULTyFsVpAkqZtBhlndRidHlxVfxGPOl3-OvU8u25ppv-HASyM5FxNxHA8Hf-uKDisvV1~W9dsLp~dynJ1OGhEHJu0n0XnRliOk4aGwoge67AkI~qnWFLccqiR5GSH8JCY3acbRWDLG861QZwt6bO4UlP6FrBsaSdFLkXKoaUF6NCDIz4Azu1P0z893Be3UD7VKO86W1k3zZk2f4LEOXddLXUWx19I0Y6i4NkxRxadX9nciw6ADirxN6022nLiw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/series/snapped-9a321bc8-dba4-4d7b-8915-e58c521e0adb",
+   "year": 2004,
+   "genres": [
+    "Crime",
+    "Documentary"
+   ]
+  },
+  {
+   "id": "12574",
+   "title": "Tokyo Trial",
+   "type": "show",
+   "svc": "Netflix",
+   "leave": "2026-12-13",
+   "img": "https://cdn.movieofthenight.com/show/12574/poster/horizontal/en/720.jpg?Expires=1819923898&Signature=T79QdS188G4kobQ9cdQfFUxGUWUjyb0KzL428qft8LRJCEIA2w9~6jOAKqEl5ic2IEC~IEf0rd4kEuiY5Nie-P83GS9Pb~Ivt1XsKvgSM4dph5tS9iJWj~Ma3UuHQuoyyD-cn8dYZ-jS9Li36FHDf5AEwBmMx4z7RZZKZN~9PVZ2CdgPnNfr7GKkJKMGkVaOiYjX1Gr0nHCHCpH5MS3uexEt1RMF647as2kLAPBG8xdogEREP8EcCA0alFFKNSytS9Ue3joNm2GvoAcEds8iE63wm9lfgD3oDTCUklEqN7JvKxtHUnGFPEcNcTKKvsXGnHGZ7Iw4LVcnx8Gm4XKZcg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.netflix.com/title/80091880",
    "year": 2016,
    "genres": [
     "Drama",
@@ -323,726 +977,77 @@
    ]
   },
   {
-   "id": "149341",
-   "title": "Holla",
+   "id": "210",
+   "title": "The Hunger Games",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/149341/poster/horizontal/en/720.jpg?Expires=1821877884&Signature=WglhVcg1arSWbydeQbfFHZJyNCJHIUHHj9yKTs4EZb1g2yIg41dHnJU4vuaDFCQt8w8JuJNodWEPGvPs4elTYQCIlrcjgv3lonavR4vMsk2qL5PB7~kxwnR8TQkdAQnEjvwWl8n62~49qqnEbze-bzPlo3g2K0HOLq5HzbHmuwUmXlEh4opk-J0oqiDKs~Ei7qZqFzZq4ZU48HyTi4LF2n6sEdwziZyopuct-K-reV8q5t6-Euj7k-S~W62-WxIvA8WVdosYFwEVHblrmQWwRA9JBJ9Hy22ERXcJkphIDXXYC1LOhwlXwP4X6X1AbKDFJlSSffqAwvRZbW9iOzqu1w__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/b295805e-49fd-4e94-941d-040850c02097",
-   "year": 2006,
-   "genres": [
-    "Horror"
-   ]
-  },
-  {
-   "id": "19951444",
-   "title": "I Am",
-   "type": "show",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/19951444/poster/horizontal/en/720.jpg?Expires=1824265977&Signature=higLmbmNr3WzI1W9HFky59KViPdVLLcl1dACuVx3yefE2hjgTfKWHSAP3Gxp6zivDgA77eN4cnCr8n1WU0SmeZ5bFOtwKS4dspi6OnSgY4VFkKsrGohnc1yd1pRY-N9GRE5i1~lVWa4B74eU4VXDpN3qGg-LtbMFIQDDEt1sU7fHoe2GKjuJPyBTreqZEfMq~9VDVbWgPP4ZeWd4Obj6AQLVkYGvOAgPgQ8iWQu6WWmkXzA-ENmK0rdNavTG0xdWhM-x~RvrpWODOymNzb0PW2prCH0QySegnAtLlk1c~fMqIPR2RofKJ3e-AfaMjDJXde3Yv6~reA7ptXnwQtkhgQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/show/81fa190c-a187-4ea8-9344-7ddb17c1a04d",
-   "year": 2018,
-   "genres": [
-    "Documentary"
-   ]
-  },
-  {
-   "id": "38563",
-   "title": "In the Good Old Summertime",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/38563/poster/horizontal/en/720.jpg?Expires=1820611222&Signature=LIh6CERPTmiyTq1ol6Qedjg-mq~NUCAa4Qpo8iQD2~PBAbGP0MAPho3QlDhPRF05UHZtO6QGekuoeCFoRMnClIe13ReW7gx1sIkpZJYFEu5JjhJoj9Axe0MhRIGW6fOs0~Zp5zejYFLFKqJlcFQV4hZF2VdSAn0o2CHBymDlybvaVl6ZICxpr1I4xexwGaSp-l~p~Ow7laRkx1bOdoB2GCFzuJKZYKsZB-4tkmJqXQ28h-6CdKGBf8DVsWAe458h~VNTdiAkWleCuSUGzt3fA3l-DeHjh--rYbdWXMx8b5AndoWBQWHnPG1Fy3NjlltegZC0b~iRnYOIhglsCTSTOg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/b863b28c-fb6f-4b69-91a4-ebad1ab6eb0a",
-   "year": 1949,
-   "genres": [
-    "Comedy",
-    "Romance"
-   ]
-  },
-  {
-   "id": "1180",
-   "title": "Interview with the Vampire",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/1180/poster/horizontal/en/720.jpg?Expires=1815909976&Signature=M1HMh1rNqV4iPhbkWmDBq7ne6IoEJo9w915h0ICi937PC5AfLh3csT69oCCmFHkHzgGCnwtgE~KY-AA-yUlEzYVfhnIR6ukqoIQCoZM5LNUtMOr3nWhMXdiOIL6rVU9Vq9k0FT3ijnYvJIugPo~3lmafTx3sT9VCHrhjwPKQDCqSYhs6CfFKI80elkrKHNVzTRh2506PQOwm1bflmNkzuyiSjtJlQ-iE8Z045-AP21kmk3nfnFO~zsXEgjSuSjcU1hZW76XNp-5-tzeR7b9vF9QIw7J91OfGOp43NL4RehEUEDcN9dg7V1bNUUVfUZD-supdSACXezVbjhFMyPXh2w__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/a2eb98ac-9c42-4a95-b9d2-ef07b2d73f27",
-   "year": 1994,
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ]
-  },
-  {
-   "id": "40532",
-   "title": "It's Always Fair Weather",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/40532/poster/horizontal/en/720.jpg?Expires=1821712853&Signature=WQ0Rw3xoZAtlcwJfOfOhj8dcZ~GBFP0v3N81ThluDkGFiD~MH5~0THW7dGWkq68ocopawkNQxVor2ubIYKJJBx8REiyGGVd1BMngS-nLowzV-~N2sbogDwSxsz26zd-clRqSJzbBa7b~rCueG99wnV05wWkgnuHEqJCCEW6XYQ49okLG6l~6ZtnE8j5DS8IwoBUEoiaMFqCX4qkl3bFz2hRzFysubE4lWlSaIGcd3xtcuXOFLJ5fhy6xUyDWZuY~~3~Yg4ZsflxnXiuKKlWKf1zeNYjC7LPAIY8w0OxNTeGevI5v4r8w5nj-wPrAmEX08fRraAu3xoid0SaPdjQksQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/730f7e02-b4ba-45a6-b769-1130586769aa",
-   "year": 1955,
-   "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "72243",
-   "title": "King of the Underworld",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/72243/poster/horizontal/en/720.jpg?Expires=1820634300&Signature=K6ZKw8QQFVFoABpnAEz31L--ks8TbVus-4L02F03EjoZLbm4MvV5uLWUPr2nqX5EoHGJPEZf~XB3VGhxUbxyI0LUnuyDP79qNrc1dGUx1sN1tW7f0unUr5eBGORzgiLDb~Ctw2P0yjaHX05Hdwn0z94jnBBcF2wqP3oBbnweBD94xDnxgHsKWenxoJMJ2aNuO~H~5gM4mG2pDyvhxcKj54LugikbcQTICiQ0gAJbhK5uZF4JfPHkdt5w3vO~q2R8yhtRHsWRPwMEUYtHRNVApeF-4W8JJAtTNs0z2g9o~FWmWDibjAr4rx6l0UCl~Z6D9bEalrL-jay252d92SYF6g__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/df909901-e903-4325-9796-5782479d133e",
-   "year": 1939,
-   "genres": [
-    "Crime",
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "80913",
-   "title": "Kismet",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/80913/poster/horizontal/en/720.jpg?Expires=1820732512&Signature=gzVoLIbKccaL~E9P37sKQwRwJ9kSXsFzFW77qGXzS1AWUGEahWXLiY5pig0MvQKRa-1Odod2czxoqOqcEtgHCcReU~s5C-LoMcUk4dqw8oS6O947YtVHHjrvP-v~Y3y7VyTdhhdU7zM-ABOKd6mcUfp84ommQH8P-AydjcgwsnWJbAeaOuvc~NUz4k0NQtwaTWEo9MfgrYVZezk~w66D~EEe8ysQ4rgYh-cM8BeAKB5QfG9s8DeZ5IAUOMtnHgfhTNH-wxUtHLBWLrPMIazDvHgk-RBD7-3wyZZyXSjc-2Gk5SViTWc5ql1w8N29UzOLMps05YCfYc4-gr7YH5ceaQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/2b82bf17-1fcd-4d7b-ad80-f4975d4278c0",
-   "year": 1944,
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "4738",
-   "title": "Knock Knock",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/4738/poster/horizontal/en/720.jpg?Expires=1814481056&Signature=NKi4yqEnkSjliV-1SjDTnkJqIpqtzNihdVJ9EVZZep9gF8-tsF7y82uvLtsVX-4afNCiy7rnjIhx2zFwP1YREg~oI0oQr2s7IDFwfUeQOnrCBBz~2RKhHDgP--yVZdePXbsn9ubymYiTuK9NCrjn58kmFy-K3qVf6OvAZUqphTwjOn3MevxJy1qgpGXmy8vaz70VckHmv7qspVpnLJWJsqctJd1YO5J3OLahZqyvGw8fkJbUS8vYRuX-R6OGrcSnIU1hDlG9KYZ4uQptVCmfNai8cYvb5bcKIjbiPOFh3rn1e05sfVuKt-2zOppRsDQtEnXUAKu8BgkZGCImpGyP4A__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/69d426c6-2fa1-4d40-89ba-2ea361c62b4c",
-   "year": 2015,
-   "genres": [
-    "Crime",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "64153",
-   "title": "Lady Killer",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/64153/poster/horizontal/en/720.jpg?Expires=1822133834&Signature=XAjSS2TMUC3PAqRXoY0jRxpgT~BCywTiowXKPpKLP2zvYEIhbDLJFBI3U~X2ZtxLoMpKeyluAnIDzk1KxTYnMhzvUr4ntP9S7YOhLwwfY4NDf5xtuaYV6ULQivausaoCrBtYOS4cKrEQjam3CvtR8w8Je6CdVlriM~9deu7Hc3BD6NVKoZ477VVupOLH~Hj5Lqd-UUm~kgWMyLQlfi126xyH8LtmRqyybO9TLP9aF7Y4OeAiTEbTiARvigptEXQR08Je1-R61~S2JKmtyPduWD29i3R5lDusdne9fDUdXX62wkCM4Z0Q2GbeDcBHxtcnEtoOzEFa60xychKocC6eAw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/7ae1fdfd-9438-425c-979e-ccf4d08fea50",
-   "year": 1933,
-   "genres": [
-    "Comedy",
-    "Crime"
-   ]
-  },
-  {
-   "id": "47729",
-   "title": "Larceny, Inc.",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/47729/poster/horizontal/en/720.jpg?Expires=1822211044&Signature=KKM0xXBiMSiUceTJ~e5L37ZEkWBlyh9H9smqzvi~EXu6GsvREVdjUJwAXq7LH9dVPAaEFsjfayMlWlIy7IYWqToHI5Vzxmdk1Hvp9hr9XiIwviiEynNVB7-cZK~0oJbEGE34qwrECN-i6k3kza-qLSHdHcHCLps-XhhP~28qvfSAh93L1BuNclg-ix0Gc7C3eJc0g-Fc2s7dwodZjY8Q3lE1vdclCnlmTyxM-48mAAipYuAvBITYf~d4ugyTiFuYlF6dNuJm0hnlNovDFxdDDabg932dGqbw1jgZ-i~OIMHzfKBi-uAWV~-ntNeSUU3FjBUhHjett-7KY6rxaZQJ-g__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/ff4e302f-b047-4c63-aa1c-f47e45e9d9f9",
-   "year": 1942,
-   "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "40351",
-   "title": "Lili",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/40351/poster/horizontal/en/720.jpg?Expires=1820648288&Signature=RwiLUyid5o8rbarE-FgP8z6R3YN1yYipqy8pVSp3LWo-5BlthIK~eEYonj8vORt9XN-K7xEYPrPgTRHDsMUqvCV4sLRbJLezwbDpsBqqADCQAXtLUVQZV-pJkIgrr-jdbk3nUnBkS5qZWfo8kW7CWzxZ8qFqfzZeMFpThcQCKnGDYOicGNya14JIf0GX90~uR~YON3vsk~Bx4GQZd013JpDC7ZCaSnM-chxKF8b600htQe0HSwcw1lLqtmSBPLZAWrQehouzOkrNqjpgfess3EpadzaXsq-Q83oA3LoKBaUFFQ2DqqInhdCfWz0X7XtwiIcjSvlvjJpcYWNr7023uw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/d4909cb2-f11d-45fc-b25d-ad81c2ffc94b",
-   "year": 1953,
-   "genres": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "42189",
-   "title": "Macao",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/42189/poster/horizontal/en/720.jpg?Expires=1820770829&Signature=DzwGu7VgH6YIhXuzgvQ9jrf404VnV6klmavRl0bHdU34xbdu5DNRhQiWzJBlE~ODsGo5TjljyUEjbHJaLMZduAQhqk9A2eM18pUTo89wNEKmabnwnv4JH8e2BSCuk61SOWpHwhFzyNeHyOLsCN-jsqfQEbtqJmyIc6W8eYJ-Oxp4hUPoz0nZjrSeQ8ZWeN19BxtPAtXSN1VGe9hnlM54RrrSjTHHbXc~ltnehWUhVArKqeI~94deB17KaDzON808ff8zB2ecfBLzPTRAzxe9~nWoCU-tyCo7ZqDZo8Yhx-tkNQp-ozAjK2DIBc2duIneeUaf1hRMDoXwYFVr8i-GqQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/0ecdb36e-68d5-4bab-996d-f700f43e7368",
-   "year": 1952,
-   "genres": [
-    "Adventure",
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "2699845",
-   "title": "Mercy",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/2699845/poster/horizontal/en/720.jpg?Expires=1818616277&Signature=lVdWt-oPJC1MFOn4MkRJrrWWOHBuDesa1f5UPNlhvK-NJSm9HtzBZ0uEOTRUD8hWv-dW3XGZQhIX8FZu-gHYQEpB1gH9JoTsuEoxIS274n3cNo9HSZK~CRac2HAuBgr~6FOQ4t1vFWr2hb4pbPZj1JVwiD3Ks8DZFtOz1ah2ht4F9pgw4ssuUtE6ywGqn0TvOJg6g2-L7-2YNeMxwVw45p1xHK7plJ~UiPRyECxKkEe2vMBRSjncnD~Zndyrdn3WO6HJegxxoxflXCfzjqnwXRlmN2VpPwHvNVGISKvOc5bx0S0sU5MEPaI9bvBtnn7sMXIOpgvCEaDQPOwyqbfgmQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f4f0c3bf-23b0-4c35-9af0-befdf9aeaf67",
-   "year": 2023,
-   "genres": [
-    "Action"
-   ]
-  },
-  {
-   "id": "134875",
-   "title": "My Favorite Spy",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/134875/poster/horizontal/en/720.jpg?Expires=1820814508&Signature=P~rYOGiPSc3MV-y4L2~lWij0SptrFSeVcktYPY6UkpcSSlcOYKrAgPc0ArSW1G3p3RBc6fcqhtduv7F8xg8vMELsqGluuR5iOFhd7FcIX5dRmaLg7YRTqq~65OWU1-kyQr-mSySmHtzn4QNueLhtwoTk3YBFZ-ePzjVGPmxCl86QXjLkvQQI7ayemejjdd3onOg-Z551EKRTfRSJ59HoT~9dv~y4mvnd9ULJVQ9zS~GfEXFek9QOL8kMH6clLMOPh9Fi83Usbl7SqHVZ4AoZAiDRiR3qDCRUAAd9w~Gc7Lbz6LC6KxGLEye5PFh1lnyusrlaoH2nbVHiw~AHOVBaNA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/ab1f0f96-6ac9-41c3-adcb-017a9cf12a33",
-   "year": 1942,
-   "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "60751",
-   "title": "Napoleon",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/60751/poster/horizontal/en/720.jpg?Expires=1821633830&Signature=lotnx0okoWJYTMASfZDherACxUuARyIs~poLE4VCRUaoORzPD6yhn8fTSDfTQzZqeMjDFdr9frds~r7Y~LCuR5~dYraNICyiDAMPM~p52v3sivTjCTI5A5VUu4q0-CJ7E9KKntWvyVXYuY1qol4y~UdkLUbvbdRbBIMlnaoSZLUrRcZQUDTFYacuyykA8EiD~lBi5dCzTWngKJGpZY8zIijnZVbuHu7orf82Cc8vWLjGXkPbin-EgvAO23CUhge4b3YEqPqd4xkM~25PVcqSPEN31NBWz3SH~GjMGSK8pgZdYlC0muMYQbjOwo1j6ZDAamjRhh6WBzqC-Dx5JFE0~w__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.666430b8-71b6-4fa8-9f10-f6b47f018300",
-   "year": 1995,
-   "genres": [
-    "Adventure",
-    "Family"
-   ]
-  },
-  {
-   "id": "68060",
-   "title": "Neptune's Daughter",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/68060/poster/horizontal/en/720.jpg?Expires=1819411398&Signature=h1d7n8AA7128BAepPJOCcfJiChaJgcrVkWPHleoIMuSq2U43DtA0RtHcvYprrHbez-UC1kcrc~dO-GdcyKvq3HwZXQQGyRKLKuIXQhIKGZtCORIEdp-~WeV4GntWfVPVfwLJRp9kvrNMMhbeDuthMPpziomfI7MQ2ANpV72jLEWGALewtC1wlF9jTyJEmyQJjZiaylSRaj0LIK6apeizHNwo1n~OZ8tnUOMhtJVXkIaSxSwVuMbssi2GF7Ch93hmju1VEZcFTIhL22ABHKtIH97BRTh~U92SOKKHaSJHuiaKTsvovS1L8TQqONdAmn6jbhoh9O4QqEqPk4i~4EhuEA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/0c85ae1f-4621-4433-8621-a544690bb8b7",
-   "year": 1949,
-   "genres": [
-    "Comedy",
-    "Romance"
-   ]
-  },
-  {
-   "id": "47205",
-   "title": "Night and Day",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/47205/poster/horizontal/en/720.jpg?Expires=1822210565&Signature=c1yyDr-azPvYcASRNHOqHHy8GeZcvHBNVU0Ge1yb34~8MVzQJw1HCfv4xAQaC-ClDhLu0I62uPhxn38z7xjyXjtDdB~8REf~Aupbe8wN-Y0EoP1TQYUmQE9II7INI9n-tGjF1Gp5syHZo0nKw~RWXrwciqMxp8RGOOyIsU1JRU7cfpCisbJ3vE7j59-Ihtfv2ZeQ9pnBSXfvBW1RNrhW1W5iUPNM4Yjeicgid-VyZzQUVKsEhMQVaFAadHFar3eD4XFWYVGndplex8D59HfgcptqkQUZuIHHvai7Rr9M3puqSlJ8WVsh7igLqeAsfytvHQuacsQF04Hi9ccru~M0jA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/644a4a78-27f8-4bba-80a8-bfd16610db21",
-   "year": 1946,
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "65885",
-   "title": "Nobody Lives Forever",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/65885/poster/horizontal/en/720.jpg?Expires=1821869448&Signature=kyJnN6OzMs36GQ9DZSr7Y2WN2zVRZ9RgfBmCEbE717Mf2bXzvj1BB4LT1whqDooY1Gq2hA99Rmd0ssFygA571j0yCiqX59BqwU3KbLCABbHa~5ifmxFEtEtI3NcS2CXW2lDD30o8vR6KsiWG203Eag7rPTVohpxcEgTv6Npj0mMDQkgKmzNITcYOVw8ZaO2hsRajbcfkMdIYgZJaaF4G5PJDeXUQp1tF1UevF0r3geNNWXakRhjpm5Lb0txN0j2PNvUKTkE0hyoruSzIzdMWsTI-Dt9eXSHtTougY9owtEi0FyqODt35DOiDnm17hP5p50JVowL1fbcqvMY8rV0hXQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/d1293f0e-a543-4c46-aa50-1d1d936b01bf",
-   "year": 1946,
-   "genres": [
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "1849",
-   "title": "Orphan",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/1849/poster/horizontal/en/720.jpg?Expires=1813730066&Signature=OvXYGTkZgUbXTQJP-oS4pUkkXqIknXNlhD0DqZ-8ryQbRVbXhnViux0SrobAPlfyz6bH8DqYXIUfxW2TCjz3ed~H2DQNuQE7A1eyId2FsOft2Ou-DqqnqzZs288xTkz7LyxBXVoWWSkM2RmvN3NfIFjBMSpngjC8shLt5uV0lmGCwV8X2qC6bOStGZmDsgqfvdQ2nHgaZ5dE1h6x7dhpmcyhicHcSK7EgwreZsPeVww8PVxpZn25~gYK6s9CniuiQht5NOVn0oLZwg9QXbL5TI714FZd38xQYseeowl4vZVczXE2kdl0oM9DyhamXbl7WwHtUE~KmByUU5TNMyw69A__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/ef8b0160-dd37-48c8-8fda-0171b9ecb785",
-   "year": 2009,
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "113028",
-   "title": "Panama Hattie",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/113028/poster/horizontal/en/720.jpg?Expires=1827393533&Signature=VqIUiMDYbrveyGFH2tQi-obWSLoqiYbt5H-HjGyCZxR9ycyiWgbjaqy~M-L5ArO7NZJnLzYM3OGD-5h1eeCKCwyMkW2AygKZgzL55e5TNpFXC-w1v3nu07hYMJLmz8HBOgt9XKqLa-DSwsl-U~cPMNNb1QR4kGR6H82nOjxd4FOkug6NkPWYUSrNlZcnqUgO4cFLU1CPltPqTS0rdiruTYoSAE-ea0mxsB~gZnLtFIYSnx7eHxarNMsuYCZOTRw9eQ6ZG5IrgilsVTzXiqvuOcl632xznIgoghSF8rpwiyFEq632jX1bu1FPU3TcIoqoUkxtgmdkaOILCw1gGRazrA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/b901c56f-21cb-48bd-9126-2dbf7d89d7a4",
-   "year": 1942,
-   "genres": [
-    "Comedy"
-   ]
-  },
-  {
-   "id": "145344",
-   "title": "Prancer: A Christmas Tale",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/145344/poster/horizontal/en/720.jpg?Expires=1819923755&Signature=idSMK9qAgTzZMbXFlTqxSBfTT8uMY1sidH81asymlzAr-RWLMXlfCgUBTVzCWSQQRMyymo91i7yQ37rYaqExX88CqlmSl-oRCjjs-9G1ErezZl1NGU6f8lvOgbznbdjSQRA2913-8vZjZkmEDX5H8fjEV2RbHv~2mGH4Z4uDxcU~yP4CcpPYPFy2aeYvx3vqdqfwiDnAY-rVh2xgdkpoZUtkD0Dp7HBUAb0cjN3L85g64n3RlfguePfPcJuEERRpxzFmbq9y1KQi~9uMnhc7M6TwvDH-haHlSGntZUUKhC87Ol5CUACGk90-K2myaVU9MX-kN7y8Ga5MtHC4SDFxrQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/550c0b97-4f66-4a03-a00c-6c3bc1fc5196",
-   "year": 2022,
-   "genres": [
-    "Family",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "81823",
-   "title": "Presenting Lily Mars",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/81823/poster/horizontal/en/720.jpg?Expires=1822138371&Signature=ctUo00MQA96BoguiePPRxKPLcAd6MTOAkEGsemk6IeKfac9csuTHY5a0gyuk17ge95puGJJbfyw99-ohbv6mNkHK1zCNfjf8SRTc15WEzFqmFokkz14-XBeortNjI~vecRuBUtVxoaQFkmRqUd32U9ZgVa3uaJqNEInNL9J7m6virnAUydiJLSKg1~sM06plmgRZY3rsxuuJPReKbKgUCUPodMz2ccuHFOeX3xyI1pA287lyGWkOh2vpSEC0Rgb1fQS59kIRmV-vNd80z0-VZQPLyGqUPmyS~9mueXrBbW~v2-Gnn2tU6gPib7uLw3NX7Ah7Sp7VvQ36cowT6MKIMA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/8213a899-61cf-41c8-9b3d-b857f54c2628",
-   "year": 1943,
-   "genres": []
-  },
-  {
-   "id": "95238",
-   "title": "Private Detective 62",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/95238/poster/horizontal/en/720.jpg?Expires=1820784602&Signature=eleDLUUnZKGaRw0nK37xrd54cC97mJOXmB~CK8VXOE0H2N4gjX6bt5udSuAeV4o~u6Sqp3dG6TEP8SlyPCPppzMB5DWOTmUHRzihtvueb0u0JkAarSfYqajEKgv~hZY4ostOWEdlHA8xyAD6A~0ke28VfDtnwuOPHdgUjCYF2DQfj8QsQTdGKuqoZQf2FZbAjVq1mbxr0PxXB0rXxsF1jvfwcgV6jPJgsR83fUa3ZgVLSsQ0ehR-BW2wloLIXe5YtVJ28R7~GlHJS8AvHiU~JM6cq5bm2iB9~ITjr7B-W7Y6eIe0KM-AwhilXCaiSnPUK7GUKmEESp1GtFCSWVzzRg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/8ab7e075-00ad-450a-868b-764664432a7c",
-   "year": 1933,
-   "genres": [
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "1879",
-   "title": "Romeo + Juliet",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/1879/poster/horizontal/en/720.jpg?Expires=1816216691&Signature=iBXDJRmS4SQ6SzNt7bL1Tc6oEqOnxk5NPBwl6-Gel9YiuWrBa460Do30BUPrcNIUfubHzDkUEaThZYtGPPZbGPU~b-B65DeLX4K5I2xasMLG2Lg5H6RZTUCSXY0d5DFANeUdHiSiMOz2c1NJqFi~AksVATF9wIQzrNDeH5wHlKZGdUMYH29oWsJnezUYwYcEbRk~ynarNgU43XMV2yhLJC9WvKwMD58EdmY3A3Ed~-jvOLAG-OkNI8Qc3aBjtQyNdRH-P-uA8bTohMIR1p1j0oV-Yu2H~No8qMZBsKXhYQ9MbKbzLaK7~8W3ZUW1iu1cAczqzITUu1sjrU45XozdNA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/772989ac-4fd0-4991-a978-4e5a3bc60f5b",
-   "year": 1996,
-   "genres": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "4806743",
-   "title": "Saltburn",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/4806743/poster/horizontal/en/720.jpg?Expires=1815907074&Signature=bILUz9SQirvrW6jfM2tucvSXmWdEPAihMnW6lK~sZkxfapKcC6uTt1s8XyLitIfJGMPuQkCVVwlNeP64e3Ax9QWkpkuiPIi8UF4nK-VU0jxYooCsymzVBDhY~h9VwROtQ~8N8EZTFtMYmTb0VcfjlqFCK-RVr2EoEooH93v-a7RB-YaIHd6iv8gbAgzpptzmsmlDTPdBZx91SC3LGGiY-swYcCIxSkB1pocpnFdsdYwahpUDZewl~grFC0t466qgo4eVlfZn23CEP6vWV5SxoQynBPJognmvb1gVMAME-syiIU6v6wlTH16cKvmYR9V38-pXdRU4-WSDPD-XAageOQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/3b1e7e8e-d19f-4be3-bda0-859aa65b4a4e",
-   "year": 2023,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "109957",
-   "title": "Serenade",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/109957/poster/horizontal/en/720.jpg?Expires=1820233848&Signature=exZHFXAdDpzWbvuMiS-5FHKEf~QjE1CBPQt9zCST3x6ZSsE715f94dSYaySuoD8xK-89VYobboogv-nLPRclc8J6-ggGnsx6Bh8qTA6KKOXRKAkS8M-yWQl~VS7VdAMlxXe0c9gVZBoy50QQcqVQDYsvUQiIGL0HpsCON~2Y1BfZWa~RxG6Sb~hIDe243xvuheMlirKB68ePfPPaDyoB-uXmD7GX8Oq5TZsdob278sdJ1ydhGSbOUWy-3a9EEsp0yUQ-v3wrc~Xy-x1Qtp65ExRteXhZbv2KUainzVT~j0fimupuARxEAKpVBytBMJxfhT6mq58fZKXzVX92I-v~9A__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/545d56d1-598f-421a-ba7a-aee162894d46",
-   "year": 1956,
-   "genres": [
-    "Drama",
-    "Music",
-    "Romance"
-   ]
-  },
-  {
-   "id": "3229",
-   "title": "Spring Breakers",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/3229/poster/horizontal/en/720.jpg?Expires=1817086755&Signature=jyoRgGlXo6e4GZJ4WmxFN7Y2TKWkIeQWCTctyijk45Vmx19MMSlYYOZobWRL2ZmMAyTxd3GAJfizwG6WIG-9LRfdaZQkNMe5QHZYg~N~IsZgCf~~bvdKntXMMKejJx3ynEZ5xkJDnBiSeAsY7PK1~TFykbfBPtBNB9o7BbjQvKO8H8FW~c8E9gaJtIpys~0g5gjxLe12EnGotGFqppGqsawyhSjCCnTmbZUrHs4bRpY8DwtYFiE-xnYGTtrVtys9C85DXAV4nFZ9DpJkVkZh2Sab97BYHJ4Q5W~wM18qH3rDgIUk-QE02EH3L8ifigzpCxAX84USvMGw7yFfLDAGow__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/8f71a9e4-b08c-47db-ba3b-39366e07d3f3",
-   "year": 2013,
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "81338",
-   "title": "Stagecoach",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/81338/poster/horizontal/en/720.jpg?Expires=1821584489&Signature=NlK-exQFoFaM6pPHqwTFBHhqGST1FoJDpmco-AsPDMv2Y52r9KAJ2ksZjhSPAMVrBTSWDzGunBX~8bahG3UacGVbJSqNvNmompxW7aDFIWrsuA36ZnTn3ua2fCqUd~cYekx5C~-1IRulpdGpG0ruiKnvL2qUYyePkRodxcq6QE14fnpS4sDxPFH-OZKL7jrdEMz4n2DpOhUG2faxWtLeKDv8uIrL4DEtiQpMvDR-7OHDcGLlSfVrTYBw7ck-MLcrMdVnulzLkiGqQH2meWGjIEKkkIQcbKS-yuGkyk45yT0cx61DcKcFeKiYxrCwSfzj5yJK9EOWMzJk8aiGrydokA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92b49331-6d59-ef2a-1f44-1408f4ce8b97",
-   "year": 1986,
-   "genres": [
-    "Western"
-   ]
-  },
-  {
-   "id": "36007",
-   "title": "Summer Stock",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/36007/poster/horizontal/en/720.jpg?Expires=1820722968&Signature=L1GPG933V5WyV6jyED22-fC4OwRX7-~7JkpuOa8IrD4Z3qVaMe-3yP03atxxZUbSaIuUqzdk0mcRyw-JL~aYkecEXCcSyR3HRmUFPYqQc7r3N55Jvzo~RMdR-8spjvYALkacglh5FgPZlMfn9YHJ3m9jHpQhAf477I2MA5Z1NWFG~nH6cKlkbEHYC5OlFsgp4~fYwyJWigDyr~gD5t851pvmDTIkoT6RJN0KHlfUEoket6PaO86Pnvdw9R9aEkoUGam2rUQXqFC3dBFd1v~5dekRSJPV2eQ5dIGv7uBgaL6bemtzV7dnriivrKF3VWxSaEV6r2Nhis5EBfyICsMTQw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/344e3bb3-5195-428a-8d12-4981e1043a72",
-   "year": 1950,
-   "genres": [
-    "Romance"
-   ]
-  },
-  {
-   "id": "26635",
-   "title": "SuperFly",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/26635/poster/horizontal/en/720.jpg?Expires=1818254954&Signature=BtOKTtwmoAqje39UPdwZHIWsntcLEkMa9ul~LFgphQmcRBvOXjjNCqyKDrL4PjZJB2J0HVB56TPRW81gMH5SHKN-HQjOBtlwCmg80oRg8z4fr13zguPYsWlSEX3sfeTFbHaChIc95lI7bSNdbze3SIOrjtmhVQawGUnrCWNtUHkspYWxino1wIQD3~SudL-E6cfRKa~NZPp2towhl7aDnTIXRXYSn3ivdZWOvXXNc1Jm5fNgLr4xPd2SJlKNImzrq492vj8EOosYQk~ScNljnJFUAPIAjVWC6HiGOusUZCmPJ7LsVq0QTAXMRf27kraFbYkY27E2O47bXHkQq4PChQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b21c18-239e-406b-4b4b-b4f4bac72813",
-   "year": 2018,
+   "svc": "Hulu",
+   "leave": "2026-12-14",
+   "img": "https://cdn.movieofthenight.com/show/210/poster/horizontal/en/720.jpg?Expires=1817393783&Signature=JRF-Glvxn0AglvmXMwv5t~mvq9IE5kvrYM~ezQowaARdCrN3n7otxBAz5iMI4owTMnt1rKsYehWy-8GRYjrJ5JRf2rgtimvScg9ZF78CYk6xi2E3jCaE3nfeBjMc2SgZ1Q6CYTdK1skAyeF8kvJCAAUb3mAiX5fEZmjnoxSIfB-lbQu9sUaliczJGiDNRqoefwvWE6j1gbx6fxGrIwR8o2bV7zBV~Ee4usDjh1ON2Rg3qWNIFaKQKGc5IbnrdwlkVUGcsaUwEuHOkf31uWRIzAMUrJCDlHX~yEGdA2sQ1W5GuI6G4ktGZfEZYWC2QYYM6MSiDlFh9oNrKUxhlS0qNQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/the-hunger-games-70e4cfbe-6fdb-4eef-9fe7-4b49d2dc211d",
+   "year": 2012,
    "genres": [
     "Action",
-    "Crime",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "59657",
-   "title": "Thank Your Lucky Stars",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/59657/poster/horizontal/en/720.jpg?Expires=1822094694&Signature=MORzzN-knE2ZAY6I8Df7GDKuHZfXGgYsRTozTBX-KkSPtBlF-8sytr05IOZ6zUoZop6tKIAW-fyny4rY5Z77ZZo6crWJX2nTIfO6KqdDlH0ctt2PgugnH~cgwWjQOYE3hQljYTpOjvCPVJpWWWczpLFmhlMFjHTEwjCzSH4qOfk6Fe-ofnkcTd1nBEEAsuQPwWDphY1TKt51xARGxP7CYeoBB4PuAQSnaESwZONuJ4afpIC89duWWArgVsXAC1W3sNojfhqwHsiB6Uz9CHHgp7s~igPjZJI~TDrUfSutHasKQ11bU48IFoE5WGNG4LMbokKWo3l~1EPyuqGZD8xnuA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/2136e57f-5daa-4988-b783-410de64e50dc",
-   "year": 1943,
-   "genres": [
-    "Comedy",
-    "Music"
-   ]
-  },
-  {
-   "id": "67903",
-   "title": "The Beast with a Million Eyes",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/67903/poster/horizontal/en/720.jpg?Expires=1821761645&Signature=V9-P0jpriDNtjfCmuOj2p-BwxeCZPCcYk1ll2xDgnDh3HdcMKswIPJrZ8vkwTMqyqeUe8p3Dg-iBFJyk2loiHqc3OeW3BHvaHbXD~9K8B0psIiwt7p7yxr9OvxoJ6awgMQvuTLva3a4YLPOlejhOwNGV-eiBJzzbEje5aw3FH05Hr4dBR8R4oyVeodLnXZe9h-9ggyB9XqfcBiuyx5vHOeEaYtgMoa~5LaCbwTsmTvrMuRKd1umgvImsSIgE0XyzgE6uj2j772ek8BIpzJOz6t9APFXf9neknatgyAwuNpyr0dnt-ygqD-lf6o9-iW69NVDAuC6Aa9d9DieD33wbMw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ea9f708-c453-23b8-bd27-45286f0db640",
-   "year": 1955,
-   "genres": [
-    "Horror",
+    "Adventure",
     "Science Fiction"
    ]
   },
   {
-   "id": "819",
-   "title": "The Cabin in the Woods",
+   "id": "390",
+   "title": "The Hunger Games: Catching Fire",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/819/poster/horizontal/en/720.jpg?Expires=1815912684&Signature=QzGJMk1Ic2U56n7f2bPJbMdQ8Ww90Vr6yxlfW8Pyo3B6vd0xISeNnFchWX2dXjGVU3HH046gYOLVxOkO7-hIMxv~AYDBalTBtkkRTWYE5F38FlWUZCLIyh9L2jJzJh7nIlfyd7HLnLhkl3yt9jh8-dgBXYtijIcKPcYwGXJ3kKVs1VNj3BKIr4SHbsZa2wN7oZFx38tHTGjffCLVBjrusiCsnQSil8NM6CFSciLeMdIAnq7qMiHT4Ka9VRaYV9cj9LObSblD48~cDuGB7oqb367TPFZ2HRC8Ubgth3U-eb4MOcqNpVtYMN97LLn12QKQb3hX1tHJQOdR4-XCtf~7Jw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/ee0bb23a-a48e-45b7-8a32-2bd8ae680aeb",
-   "year": 2012,
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "78816",
-   "title": "The Caller",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/78816/poster/horizontal/en/720.jpg?Expires=1822151999&Signature=RaXhLomEttsVPGafiE4QKzGBF1Ddz-ZSE71-y0Mb6WXlscrzJmn5MqnsV4rvLIKNMuHufBDFJ736fnydOb2IZ71-y0ihXV2b~b3l-vEAuxiq4SPtL6wJ4tuFCmJ54cS34sQPigrpdeAs89ss60avd2SS2CYykhue1Il1NCtcBmXJfcnZxoQ7gKwO6CRYS7illZ2gopBcWf7LJAGKIbTll8qFNDGLaOQ-tBtaoVXRiRuOkqggM7NiGXD31j7jK-rRVaDzXDJiFIegCgI3fS73S7njvVtOVevvwJJp8b3sBvV5K~QyFEQ2k-aTRNefZtuF9ZbdllDyeF6-zkbGV5Hn6g__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c064f66-c1e0-47e3-9d03-89f2d689137b",
-   "year": 1987,
-   "genres": [
-    "Mystery",
-    "Science Fiction",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "29161",
-   "title": "The Comedy of Terrors",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/29161/poster/horizontal/en/720.jpg?Expires=1821663648&Signature=EADsuhM4tLMqCiIJxN6Yd2CwTCtNST7D~HN9lPdZe0Gc2lScapGSpzQwjD-LoU2OCr58qoR3k10ABp74tbw9gUXmvf8d0zbHiFVS7ZUPq7pEotW3wBET4RdnJ1zTLS2I0UwtUpTP6XpCR5FKcWIDWCULpOTPCN9iiAAWZ6UHpNWLFJ3iTHLGCFc0vPdik6WXqWVWhJ2x2iBolgidzcAUNUIeMP1rw72ZXr~oMB1Xomv~arcKrnm3FEKFPVxnqPJDlWwFLAMrvRabJznsj9h7HHcLm1GbSAn0F~o6t~8b8oJ46boD8MFIEKxcY6MvuT29FqAN-2wadaL0m2G7yf7BaQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.82b8d020-f671-24be-815a-31063c086f66",
-   "year": 1964,
-   "genres": [
-    "Comedy",
-    "Horror"
-   ]
-  },
-  {
-   "id": "17762",
-   "title": "The Exception",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/17762/poster/horizontal/en/720.jpg?Expires=1820160299&Signature=WLOiZfV82po-rqHLgwid01-Lc157a3IqV5B8rjKBHwXntpPM8~ly~K~Znmnal51iUbpYYylpzz-MFqzib55AB8-d~oHLUHgdZ1ZJPVTJn3-HY9d8BogU99r4LcyyFXqAUXkVw07DB8cmD1fMXvn3yWKLhANJsi-2OVokk-StgmCrQMbGeqLTCCLW5MgCduwoQz~FH-olPzQWCYzQsVsCHH0Xe85vfEFVUZk1i2J7qs9xA7~k1eamg~OTUDLzFBQ8LzPGBf6h0sGuJnuhld8W2b4I1zg4JH1MOAtGntGqV1d97XFMHkjhSqGS-A0WpLzctP5CqiHxxI9vssotVDgFbA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a7354205-c2e8-42d5-8c65-38cc2cea714d",
-   "year": 2017,
-   "genres": [
-    "Drama",
-    "History",
-    "Romance"
-   ]
-  },
-  {
-   "id": "4264",
-   "title": "The Final Destination",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/4264/poster/horizontal/en/720.jpg?Expires=1819849754&Signature=ZTZnqJnY2NZBrx5MPZ-oX3zzMSvSn3eK3k~444uA63xQJg0cg9LKhtQMIOeAqiFBUnkpwsrm7RIZTkEHagVgW1wvJd155RNq2jix-BgECIBIoL918-86LDrHJ1gFjCoyUwpMKLLm6cWVCt~6tv7Pn1Kxt5IiX9D7G-NO0Vr83zfbmBeNF4Xv8ev5xuI6P8H508YDOjxld6PLBsz02WeCKBAkaxUwfMBvZkrNZePuDqnffLNeiFksNsEDLbbYBOEFI0136g7aAosKZn5UVqyeiek8B3lBRQBHQvcpUjkiufV9Gr~h9ZX81VotCmVcjBRGUHPpHxjYRW4HMLSVQwrRSA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/8d92d653-fb6b-45e9-b2f0-b25218da741b",
-   "year": 2009,
-   "genres": [
-    "Horror",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "42780",
-   "title": "The Lost Patrol",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/42780/poster/horizontal/en/720.jpg?Expires=1821754535&Signature=W-FaceshY5R6YITuKi1yv6OOY0GBl1pxl66PDyCwmKQX4Dt00iIzwPfK81AeI6cU6Pd1kS8YVbuEqeqj6ZzS1Ckt7ql-VmBi7cLS7NsxwF4SmFlTxCn3SLDJPTtAqClv1CqVnPai-jtajW-QGjs52BF5KhPqBo3KLG6G2cGgLMD5buvnlGJqDynewZB0hRBuaRX2r5-BlTGNUY0bWFzBfn0srsAqZ92nhffpAIDHxc3QnDaLHxtdIa8Tyn2cRBx2D-8gKOZmQ0056Mdy7lRhGL4ma34RajV0GtM9CXOel0zRYGYawGa01t8UTpYZMIiboBj0~ZsJbqHTBhUnyVT5cA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/ffc3a0ea-19c5-44ca-8e3e-9fad317d1539",
-   "year": 1934,
+   "svc": "Hulu",
+   "leave": "2026-12-14",
+   "img": "https://cdn.movieofthenight.com/show/390/poster/horizontal/en/720.jpg?Expires=1816851356&Signature=DKAKEh~XnsZU4htx38PPgQXhY1Y5AN96DF4vIiZuYZ0wum7J97XCNjLNrxHPdX0tl6oMFC-tSdwqzFXYChWbVgeVP-eFlHBLAsJvq8EIjuFhU0VMK5HnTBm-4iG3zzYAVSEiO2tT5jNvi72BBvfaq89nXfIQYZT4Nv~kLKFuAF1QFpyEVyOyqsexqwyywp-Xe-byy--5sguzZAzZNmucZhB7LPffOv6XUHuqK4fB3t5gW4nTxkhQXAyPhD9mYLDBAHjYE6agzxAlATk9YD4qrsTiHX7B~~TNY-C50G1UsKrZ4~bJslL~UgpccnbTNAAw-FZd57GlCy-rJhvDAb8PDQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/the-hunger-games:-catching-fire-2af9bcea-1cb4-4ff5-85f1-0ea3728399e8",
+   "year": 2013,
    "genres": [
     "Action",
     "Adventure"
    ]
   },
   {
-   "id": "65903",
-   "title": "The Mayor of Hell",
+   "id": "716",
+   "title": "The Hunger Games: Mockingjay - Part 1",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/65903/poster/horizontal/en/720.jpg?Expires=1820718422&Signature=Y1EaiLBbL6ZsHTBjiJvYPv9qYXXe-vPC~8Ui-oWrQM3HLXPDqzswKMaY1tu2fRa~3nMlasGkPFLeIHZLn0mUZGL00Bc1BulnelFoQUjtbJ6CFOwi3DBRyUTZmJNJhw8GGTsdv8JmW8p7SFJG-VkUzXPaTbE7UOV6kYJjU0fuPAtVaQxMcvCa5Gf~VxLbwikCNozxJ4tqW2IM8I1A~pIIhBuis6IyaoNFHN3ZuNUf9LEUaFkqwDNsDX1qvkDmGvQhxF1DergahBk9Bapex~f8iw05fKtIEPCuL9mkusJQ-AkDlu2y6CGkYVHKh-0VsUZZ6WKNaEJQ462MJKGD4TyZ6g__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/f3862efb-d4e4-458f-8ffb-11e6e3d8a35a",
-   "year": 1933,
-   "genres": [
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "21750",
-   "title": "The Sea Hawk",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/21750/poster/horizontal/en/720.jpg?Expires=1821706409&Signature=jYSZZM~MK07mFFskaN4NU6x7oIU3jMmn8i6HwfD5CuGmpZ2dw1yYOvZ2tvNFdbVh-dxT81ERkGlddkOM1BJpdFxa4MVDM0CVbd8f4tNyWEcrP6FZQBPpJPrBK7Q~09XxO6jvu0wJXm1RF5NPLwcqRq5pPrd83SUGTc4PNeYnsXi42BU~Wv9xTHimwTzG2yMauzx3nBG9tOshJOuWh~LXMwA9lsozAoPEwSTu7v8tXHpv7aI~9BwSBybJ3CxuVLcA2IWnaYhX0SZLpFPz7C0dB~3v4wBpbUojnyZidOgybLvCniaRuEAwlDJiVbhx8YzzTS-J2h-Zv2O-RfjE5goqlA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/3bd82d21-5b8d-4b61-987f-71091b7a82fc",
-   "year": 1940,
+   "svc": "Hulu",
+   "leave": "2026-12-14",
+   "img": "https://cdn.movieofthenight.com/show/716/poster/horizontal/en/720.jpg?Expires=1815913684&Signature=MxaUR3LLmrO6Il0N0nQX~ZC2bDcOxQrjJhwxyCeI9NDL4JklFYnguZHOEFQz95ZUyZq8FxfAhWwnbBcHC8pDJWANT~Ak0kYiKX9jVYVt5QpTfM7fYwqOdeEjrH1O9Ba30JlL99t4tkKCbUYjtzMANh7NGGACYYV4MrDdHqLi-0BWe1F0jiJV9Kw-cwjWVYaAPo4ADHaeVpdoif1T9yzcUIDEfDjCGT30XMwMr~aakHZVC~mR9Nb862qIrBP1VgzmFMggNl23KkZ1c2OlCBa4a7bhwp1lpZCyxSgIj5F3t~OZUmfsJxKm3FfOYn-I40cVysqUhtCsSlXqNWPspIUvzQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/the-hunger-games:-mockingjay---part-1-e593d5ec-ed65-4863-9cbf-bbd8cccee0f5",
+   "year": 2014,
    "genres": [
     "Action",
     "Adventure",
-    "History"
-   ]
-  },
-  {
-   "id": "36499",
-   "title": "The Two Mrs. Carrolls",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/36499/poster/horizontal/en/720.jpg?Expires=1820676681&Signature=DNxremjZCcVZ4wNfEC9XjDOvV78sbV6wY7jNwn682KNWj1zURbNeepS7-Z92qwqu4qMdPtnknflxdaaQhXlL1Gjf32aS-Z7NqynzuwY3Jv-YD~mjfY6mNe8bImkvYSD2z~wH5vn303agE3eevjCpEIssoSDZkIPrytIAaJFgQ6uQ1KZDyYy7Al~mZJHln~9MoAMlwz~TQTjpT-PvtTAe3eFaSUuPfZg9KXqj6ttdK9S6b7eIG6YDFYlWDxnW3XyjHlAotKumDT95vuxJtAWYgfKTYbEKmua3O75m~gPNgFzPingYJEBrj8hG7kKHnjfMBoCtq3Oth8kAGt52nLheVw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/b5d9540d-a75f-4b0b-bf71-68c91b7f452b",
-   "year": 1947,
-   "genres": [
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "24862272",
-   "title": "The Ultimate Baking Championship",
-   "type": "show",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/24862272/poster/horizontal/en/720.jpg?Expires=1821399784&Signature=gEkBOvtfsT4MP9wNxQF0B6imqKtfNk4g70vaQZy3ZQVGTLawPw7487Th8eknQpdm3TD6T7YVlsv6PgyespsCj4CaJNt~rLH0GG41-NNXmMLtJ3lS8NcQilbkFKfJhvaMwWs~CwL6mfpT1yLFuGoC5nDTxyYFrt1jRKVCpA-OFIR4pjGEmzoIAC9ZfGl5j5BgIuPaiqhFinpcM6-E~aUJlsYeKu1nJze8AXSioocVf-JVZwhaQV1fD085BDVPhZda7uPn3MpJRLQusZuFr4u5~P5qhhm8HkmEPN-v3BZ354MPiZcFX0kSc8jxNg4GObSXu-HJnNOnJ~cd5Y2pohr9cw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/show/452eab72-a879-4e8f-ba1d-b2a212e631c5",
-   "year": 2026,
-   "genres": [
-    "Reality"
-   ]
-  },
-  {
-   "id": "75064",
-   "title": "The West Point Story",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/75064/poster/horizontal/en/720.jpg?Expires=1827406393&Signature=IgAzB7PA3hwJq6esFFe3AwjFx7T9LIuisxGzkWn84cixUOf8KZIYzQ5VHc7OEqjFJLdK8GFhXJqNkVBgjOd20PQ8~IDF3UPb6rqyhIjrXC0QLwAXu47WUF8F8RJQJBTC4NhNWJXrNniwzJNpMMxQNk2ktXXNOUkx-~wv5OeO~eIDaOp7MHl19-tZ72KuroJH0r2uLso0KyrdSqi9SPWH8mZjT8rjQiJyvQlB-W9rfgf0PY54rFQKmrSSev2djCVy4dDWbCCdtr585Zm7znEV4YkiaBGzCtzjYNpKI1Ia6vBA2SbjDX9e6El-S0ERY8Nn79cDJAW2DaSCU8wbW9OUWg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/54d76174-580f-4d8c-b25d-52d65c9635b6",
-   "year": 1950,
-   "genres": [
-    "Comedy",
-    "Music"
-   ]
-  },
-  {
-   "id": "11401",
-   "title": "The Wrong Man",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/11401/poster/horizontal/en/720.jpg?Expires=1824296684&Signature=Bd84fHh1~wD1IyZTEXHaloCYawtWqCou12j0j-TwU08Q2eobxiurO1abPsfC4ZvVsarV3M9iOUL9kvrNl~PSYxd5giGptxXyg3xwjsLkbjr1Nnix3LEEcD6HxOeTX3BEWL9ZVEEJpWDR2WMZaDlrdtzErMM-Rc-3EQWBKpDU4a9icC7kvlEQrPuO3hp2KSyXTP3LLbEcy0WGTmkmRU4qgWyZfFtDnn-~pvOdKge~Pga1ztKcXdGdd85YA14Wgbs6UBxspW-q4WV-8~3bKA32CQRZd~YHCnpz9r2vS2FKIggYvusvEGRVREOQS4CmNFT96HbCsHzmBK3ljcbcSLwsVw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/f3caa611-22b5-490d-98a4-4534f601a5e2",
-   "year": 1956,
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "53094",
-   "title": "They Made Me a Criminal",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/53094/poster/horizontal/en/720.jpg?Expires=1822185199&Signature=eBMFG9EMHNMjrBTau~G2TVMZbHY9ypGgeNIsH4E8JXCVOi9yLQEIGSIrhjGSzKM6z9StfPtDqe~3qY8aHN4WyXDaO3Gk6crHFHDuZ1f9h9YgXjuZ-No3j7tAEJmW0QclDCcQxOZM8Z5oS87fSj8Qpg58XTNU2hHlKvMV0FUrLzus9ue7qyyBkbFAn-BJwXOEOjLzyrtHr~Iha2MOq2ZA9UDZnZtomKTJp-8vw12dNpMZZff5vpg3NUsUv7wKrr4llssbG6P0LaQBi4SJcbr6hrhruwR8PPlPt0qoFRVLxVDhLlrL0bn5B9DkFW5VuopT~N-MvqXgUhHgf7k27R7Msg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/4d52e960-d872-4d37-957d-1167d62ec6d2",
-   "year": 1939,
-   "genres": [
-    "Crime",
-    "Drama"
-   ]
-  },
-  {
-   "id": "23801",
-   "title": "They Were Expendable",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/23801/poster/horizontal/en/720.jpg?Expires=1821677270&Signature=iQPSh1E62rACEmlsw9hEQG-kg28abbguGQURs3QP~nDo~WX4BEgVRAFTcxqCe-W9wNa9ZAaEVWV9VnSkF7hmNnWPooSA3hiKQ9lmYbch26Vh4-0KhW~W98xLyaIPq7WbBs1Nxp5moBBxI7pO7YVRs1dJo0Olo6fJqLT7DKtf23qLPBQWT2PBBLhZoUR1hYfZ17PWsVKPUE9oYnz43Y8BgRxyf9uxlzEum8fBJiTQQ8Q5htCOfa4rNDsjoV3h47oQSxylcTR-Aj4s6fSSB7c2KCXWkKgKqUIB7AkqJH~~8s7dBlS2s4l5qU-TE6dDspYAC57DTxTQ2MTX8Aq8tB3xEw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/58ffd698-934b-4b14-a254-7afb70926540",
-   "year": 1945,
-   "genres": [
-    "Drama",
-    "War"
-   ]
-  },
-  {
-   "id": "184253",
-   "title": "This Is Not a War Story",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/184253/poster/horizontal/en/720.jpg?Expires=1820226611&Signature=cjT~u8wNQNeRBeFRNDvktKrr4HuIl2CbIbnt9FITjNSwkm52RtD1o1HVdcnKe2vJ7NPRJF2o5gKVPTaLzOLKXQ6Y0Qgzo1lE5aebOe2nERCn3k6A0dMdMe1eQYmsQxoQtL28fWnFyQ94GbMIZ-kfrgGr3D14waQii0uzAwjgyG806L-VUh03EZNNg7FBToH32Xt5jXQUjFzqw0~ApRLoBg2P2V9keA7xORFY~Og3Yqu53gDWcORiQhJcfVP6Jm-WnxZvBHVz7OP5qgktw0hLFeRxzzxnhX38KkdtsOc1nG6UWLPdx15qnlnMyf3miZFCQYovGff2BhWwivLRZ1yX1g__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/df637d9e-31cc-4a39-b0d2-143bb9dc7c4f",
-   "year": 2021,
-   "genres": [
-    "Drama",
-    "War"
-   ]
-  },
-  {
-   "id": "93971",
-   "title": "To Please a Lady",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/93971/poster/horizontal/en/720.jpg?Expires=1827363170&Signature=NIt5~phYCdgocE2Fnpg0CJwB454g2eU3Oa-GQLiG8pcpIRqXgOjDxa39yGoDAmUAi~GGZ~IV54URD~SNZ~seY8QTLw7A6jMMmC3QrCyLbpvpb84XJtjMOuUm80wmmEmeAOJKJyj7cDObI8z49vh16uWI1CnbOp7Cpe05U0Os2V1igoulgMu7iuY9PdmqZj4IqKjPKxwu1yZZwI~PbnDnDWBJRHLIWuEq0SWBIKLU9iDsG2evecAqsMU1piZL5nWR9P5r6ci2-NiaGkH5vvBMs5-yUa~-riz0h4EoZw~QpHtWYo-283NX0hbUfTC9p4cgmBFnmVGLIuUavRq-ecuAPQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/385e4cd9-3009-4d44-b037-86a9c9226b03",
-   "year": 1950,
-   "genres": [
-    "Action",
-    "Romance"
-   ]
-  },
-  {
-   "id": "76620",
-   "title": "Words and Music",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/76620/poster/horizontal/en/720.jpg?Expires=1821883853&Signature=a3pr-zwfEKiGKbkV6QlH51JiyiDtb3VfI32iI0TTP~2sjp9NDa~mvbeEQx1HCy4USG3gLIQHo1Yhyfd1tGl46grakcbe~VlArMvNj-iL0XCPA8y~-oVUD-Yhmo6oyNgRDNcE8rYxFO-iuqnQT93eQY~SgFQyJ380vfSloVYBT1PY7QczGgcNNKfuD3pxU5Lfcj8Rvq4HaOBx-acx5LCVFpe0xoc8N-3CWpv639qGVZW6MnxJOuXXD9L4TDW~~vhBRwi3deqqh-WGrWR9OGQH4IB-nYS7xls4Ewp3kDXtp86ClaWmdjye4xm~vgVhwGXZ1P~wNZO72HnDU4F7dLWTmw__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/269059b8-5b4c-48a0-9da6-4ba2d527fc0a",
-   "year": 1948,
-   "genres": []
-  },
-  {
-   "id": "4422",
-   "title": "X",
-   "type": "movie",
-   "svc": "Prime Video",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/4422/poster/horizontal/en/720.jpg?Expires=1818132768&Signature=Gh1sQKRRxROrhNsnNkvKKzyrMF5VaMDjNFOU0g2k~CThLJ6q82BsGn91sB6j0BTS1lzLEDqt5GtyQ~legEEyPBAyGwBgfz9KdAR-ehEQu7Qp5W0Oc2tTP2Cq55BXesewokLTvbRjJ34EwCp3EQ5ikjR5NF04KbIpcZsFASJtefuyanlnqTvMPMgt52L5yccS7AV2oLT3Jup8kBvmoVYUIhnn~BksgE29iQ6mLYmEWStPD1JeEPOvpUjwNC~D-PH5dnLNox1nJqDEsvRSjekyCwEDcGUrh6XwcNLq8Z6gDvcGF-pk-t~vg3OndgCdqGqwFzuZ1e4tMV-B~Zs519ySiQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0352d111-d55c-4b44-bdf0-8530aee3e1da",
-   "year": 2022,
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ]
-  },
-  {
-   "id": "356",
-   "title": "X-Men: First Class",
-   "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/356/poster/horizontal/en/720.jpg?Expires=1816218771&Signature=F88PXfy13DpBj6XUV0d3~3HmjDg8B1IKERh3JH-06rpYrB9R-cxEV2Ad0W581OixqhpY3xVvDutg9ztsxp4~SQBuE-lTL5M-UMBrthgk8yqVlARReMbushu6lJJ2~Kk0JkZcwH6dkH3Et00rn5zR8MTvmEOFYEwRzc1bxyw5WER4zupgjvzfcPhc~J6tjkmN40a0OgAg0LUB0rxCBLP3mihCG0Du~0DLlsus9UfztX0NpUBBSs7BXmGv3X6WBz0hVt84~FzURr3JoOXVsv1D70zjYAKVrh1F0zeLZwVPHV0XuHzPG7Yn7yZMsEMKseJzn-Ocw3Omfns2y0vhsHvFaA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/ca9fe618-efc1-48a5-8917-028318bfb78b",
-   "year": 2011,
-   "genres": [
-    "Action",
     "Science Fiction"
    ]
   },
   {
-   "id": "6356",
-   "title": "mid90s",
+   "id": "1166",
+   "title": "The Hunger Games: Mockingjay - Part 2",
    "type": "movie",
-   "svc": "HBO Max",
-   "leave": "2026-11-30",
-   "img": "https://cdn.movieofthenight.com/show/6356/poster/horizontal/en/720.jpg?Expires=1817395997&Signature=MmTd90FSgCgCgO8S1VH5BEgaD80Fs2ytY~fkTQJ6nT03oIKW-uUjnrU1zqkMiR4nK3W3kL43puO5tRZtiutgVk9Zo5LO4KopTZpNT0evTcMnIE7cjeNNqo2P3hRN9BL9OEbmnKJOQZH5A8F1HhQSzFLsKV0YmcgNKdt2FhT4r7uOBCBhiFQgMJv67iBVNfIzG2rAzi08Nj-tl0LIhCGLrTzjB7Fz5e7Bo9AH~3OAqLWeuzAT4JZR33qt8-1npggxpd2fIJfJxDQiHVW0TG~jhHo8RIDOzr0umfUeKAMa2wf7ZySNrd~YQQeopxnQIfTG6~IsQRSqzSmJ9-1q6QXvLg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "link": "https://play.hbomax.com/movie/af41f16f-cd8c-4aa5-ab76-ad0eb743a009",
-   "year": 2018,
+   "svc": "Hulu",
+   "leave": "2026-12-14",
+   "img": "https://cdn.movieofthenight.com/show/1166/poster/horizontal/en/720.jpg?Expires=1815911050&Signature=Mmxk6keN-wVdnCXFPJZinGErC3vBeMI2LWjhhoN1hHO3xUQDG9SE4VqJ6-4lFtfbDLSEviuXwFaGJnLpjSApsKvsvSbwNW8OZYXFpkN513zxbNqOZsrtILV2TOX80wiIssAXOp8PWUcBJp9c9wU0XubbujOWZVU6HIvqAhWrdx73fprXNwkCnpssEdRZI0zsEfajFzN~neNOOnR5MB5sAhyn2Tv2xkVKuDGLGmUhOxN-PlwqOT-Js9P2CZPzToYTDSqjx-hPGG09bJxDizngNKbRoq8RYouLRsHbGeI7NZqL2qDokdHzA8Pfq8Tf-3UqE0Sgdw3qj7L9OjL4MVudSw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/the-hunger-games:-mockingjay---part-2-e9c89abd-8942-41e4-80d6-42c9aaaacb15",
+   "year": 2015,
    "genres": [
-    "Comedy",
-    "Drama"
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "5459165",
+   "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+   "type": "movie",
+   "svc": "Hulu",
+   "leave": "2026-12-14",
+   "img": "https://cdn.movieofthenight.com/show/5459165/poster/horizontal/en/720.jpg?Expires=1821438950&Signature=IjGuVcz12SUo2E2acJRTnDc6Cqhreu9qceu-lZ6udJTdjZWMxbv~t3qwkOBtGXLfQGd-ThJ6ZTIZSfa6fBxgPyT-LnJ7JzBZbC0nUByZIheA9GqFMyBSEpdhSJiiGZAolF0sdj3adJBQYIry4lnihaC0nHoVr9D~lsjbGBEH5hrx8GC1~6P5fgdWHgz4AYcs-09TiTi4c78pCg~7NtEhHDiz84ph2O2HI8nKe8XOhzyf4gCv9Aj-d-M~DSSy1ov1SHqx~jPCLGKTaRHUqa2SKhp68o3ZaBgdQzvWC2NXzvh~YTlQ2FH58aEL2UPWwUl13yrTFzCczEMIZbNLSIAvEQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "link": "https://www.hulu.com/movie/the-hunger-games:-the-ballad-of-songbirds-and-snakes-d92c0774-861f-4af0-9a56-0722b011e0b6",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
    ]
   }
  ]
