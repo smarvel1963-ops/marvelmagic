@@ -275,7 +275,11 @@ function gWatch() {
   }
 }
 function draw() {
-  const had = focusables().indexOf(document.activeElement), gx = $('ggrid') ? $('ggrid').scrollLeft : 0, fx = $('fgrid') ? $('fgrid').scrollLeft : 0;
+  // 12/05 (Scott: guide "hop" on Fire TV): a guide box is put back by its row + spot, not by counting buttons - the preview above the
+  // guide can gain or lose a button between redraws, which moved the highlight to a different box
+  const ae = document.activeElement, gcell = ae && ae.matches && ae.matches('.grid .track .cell') ? ae : null;
+  const gpos = gcell ? { grid: gcell.closest('.grid').id, row: [...gcell.closest('.grid').querySelectorAll(':scope > .row')].indexOf(gcell.closest('.row')), left: parseFloat(gcell.style.left) || 0 } : null;
+  const had = gcell ? -1 : focusables().indexOf(ae), gx = $('ggrid') ? $('ggrid').scrollLeft : 0, fx = $('fgrid') ? $('fgrid').scrollLeft : 0;
   const gy = $('ggrid') ? $('ggrid').scrollTop : 0;
   items.length = 0;
   document.body.classList.toggle('easy', activeEasy());
@@ -296,6 +300,11 @@ function draw() {
   chColumns();
   gWatch();
   if (had >= 0) { const f = focusables(); (f[had] || f[f.length - 1]).focus({ preventScroll: true }); }
+  if (gpos && gpos.grid && $(gpos.grid)) {
+    const row = $(gpos.grid).querySelectorAll(':scope > .row')[gpos.row], cs = row ? [...row.querySelectorAll('.track .cell')].filter(c => c.matches('button:not([disabled]),a[href]')) : [];
+    const best = cs.sort((p, q) => Math.abs((parseFloat(p.style.left) || 0) - gpos.left) - Math.abs((parseFloat(q.style.left) || 0) - gpos.left))[0];
+    if (best) { best.focus({ preventScroll: true }); if (typeof guideMark === 'function') guideMark(best); }
+  }
 }
 const rateKey = x => x.show ? 's' + x.show.id : x.key;
 function rateRow(x) {

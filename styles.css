@@ -172,6 +172,9 @@ nav button{display:flex;align-items:center;gap:12px}nav svg{width:24px;height:24
 .nowline{background:rgba(255,194,75,.42);width:2px;z-index:1;box-shadow:0 0 6px rgba(255,194,75,.25)}   /* Scott 11/14: a clear line you can see through */
 .tick{display:flex;align-items:center;gap:14px;width:100%;margin-top:16px;padding:10px 16px;border-radius:12px;background:linear-gradient(90deg,#1A1440,#120E30);border:1px solid #4B3A9A;flex-wrap:wrap;font-size:17px}.tkb{padding:6px 18px;background:linear-gradient(180deg,#FFD36B,var(--gold2));color:#1A1030;font-weight:900;font-style:italic;border-radius:6px;transform:skewX(-12deg)}.tks{font-size:20px}.tkn{margin-left:auto;color:var(--gold);font-weight:650}
 @media (min-width:761px){body[data-tab="0"] .dock{display:none!important}}
+/* 12/05 (Scott: "on the guide list the top panels hop ... bouncing back and forth as you try to go down", Fire TV remote): the preview
+   panel was as tall as its show's text, so each redraw while listings arrive moved the whole guide. TV/PC: ONE fixed height, text clamped. */
+@media (min-width:761px){.gpv{height:410px;min-height:0;box-sizing:border-box}.gpvt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.gpvd{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.gpve{overflow:hidden;text-overflow:ellipsis}.gpv .gtags{max-height:34px;overflow:hidden}}
 @media (max-width:760px){.gpv{padding:18px;min-height:0}.gpv-art{width:100%;opacity:.3;-webkit-mask-image:none;mask-image:none}.gpvt{font-size:30px}.gpvd{display:none}.gbar .gsb{display:none}.tkn{margin-left:0}}
 /* SPORTS = WHERE'S MY GAME (Scott 11/14 board) */
 .sph{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:14px}.sph h1{margin:0;font-size:46px;font-weight:900;font-style:italic;letter-spacing:-.5px}.sph p{margin:0;color:#D6D0F0;font-size:17px;padding-left:18px;border-left:2px solid var(--line)}
