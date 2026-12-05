@@ -42,7 +42,7 @@ function preview(pv, now) {
     <div class="gpvk"><span class="chb">${esc(pv.net)}</span><span>${live ? 'Now Live' : 'Coming Up'} · ${esc(clock(new Date(pv.start)))} – ${esc(clock(new Date(pv.end)))}</span></div>
     <h1 class="gpvt">${esc(pv.title)}</h1>${pv.ep || pv.epName ? `<div class="gpve">${esc([pv.ep, pv.epName].filter(Boolean).join('  '))}</div>` : ''}
     ${short ? `<p class="gpvd">${esc(short)}</p>` : ''}${tags.length ? `<div class="gtags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
-    <div class="gpvb">${thumbBtn(pv)}<button class="pill" data-laterx="${reg(pv)}">${isLater(pv) ? '✓ Watch Later' : '⏰ Watch Later'}</button>${pv.start - now > 60000 ? `<button class="pill" data-remind="${esc(pv.key)}" data-rt="${esc(pv.title)}" data-rw="${pv.start}" data-rn="${esc(pv.net || '')}" data-rpage="${pv.isGame ? 2 : 0}" aria-pressed="${S.remind[pv.key] ? 'true' : 'false'}">${S.remind[pv.key] ? '✓ Reminder set' : '🔔 Remind me'}</button>` : ''}<button class="btn watch" data-i="${reg(pv)}" data-go>▶ ${live ? 'Watch Live' : 'Open'} ↗</button>${pv.show ? `<button class="pill" data-addlist="${reg(pv)}">${saved ? '✓ On My List' : '＋ My List'}</button>` : ''}</div>${whereRow(pv)}</div></section>`;
+    <div class="gpvb">${thumbBtn(pv)}${pv.net ? `<button class="pill" data-favch="${esc(pv.net)}" aria-pressed="${(S.favCh || []).includes(pv.net)}">${(S.favCh || []).includes(pv.net) ? '★ Favorite' : '☆ Favorite'}</button>` : ''}<button class="pill" data-laterx="${reg(pv)}">${isLater(pv) ? '✓ Watch Later' : '⏰ Watch Later'}</button>${pv.start - now > 60000 ? `<button class="pill" data-remind="${esc(pv.key)}" data-rt="${esc(pv.title)}" data-rw="${pv.start}" data-rn="${esc(pv.net || '')}" data-rpage="${pv.isGame ? 2 : 0}" aria-pressed="${S.remind[pv.key] ? 'true' : 'false'}">${S.remind[pv.key] ? '✓ Reminder set' : '🔔 Remind me'}</button>` : ''}<button class="btn watch" data-i="${reg(pv)}" data-go>▶ ${live ? 'Watch Live' : 'Open'} ↗</button>${pv.show ? `<button class="pill" data-addlist="${reg(pv)}">${saved ? '✓ On My List' : '＋ My List'}</button>` : ''}</div>${whereRow(pv)}</div></section>`;
 }
 function guide() {
   if (S.err && !S.airings.length) return `<h1>Live TV Guide</h1><p>${esc(S.err)}</p>`;
@@ -60,11 +60,16 @@ function guide() {
   // Only channels this account can reach (Scott 11/08). YouTube TV is a live bundle, so it opens every network; nothing set up yet = ask them to set up.
   if (!S.mine.length) return `<h1>Live TV Guide</h1><p>Your guide shows only the channels you can watch. Set up your streaming accounts to fill it in.</p><button class="btn" data-tab="3">Set up my accounts</button>`;
   const canSee = n => !!livePkgFor(n) || (n === 'ESPN+' && S.mine.includes('ESPN')) || (!['ABC', 'FX'].includes(n) && S.mine.includes(NETWORK_SERVICE[n]));   // plain Hulu has these on demand, not live
-  const nets = Object.keys(by).filter(n => canSee(n) && (!kidsOn() || KIDS_NETS.has(n))).sort((a, b) => a.localeCompare(b));
+  const netsAll = Object.keys(by).filter(n => canSee(n) && (!kidsOn() || KIDS_NETS.has(n))).sort((a, b) => a.localeCompare(b));
+  // 12/05 MY CHANNELS (Scott "just go down list", 2.0 plan #3): favorite channels first, and one view at a time - All, Favorites, Sports,
+  // Movies, News, Kids, Free. The view and the favorites are kept on this device.
+  const favs = S.favCh || [], gv = GVIEWS.some(v => v[0] === S.gView) ? S.gView : 'all';
+  const nets = netsAll.filter(n => gv === 'all' ? true : gv === 'fav' ? favs.includes(n) : gv === 'free' ? false : netCat(n, by[n]) === gv)
+    .sort((a, b) => (favs.includes(b) - favs.includes(a)) || (favs.indexOf(a) - favs.indexOf(b)) || a.localeCompare(b));
   const freeSet = FREE_TV.filter(([n]) => S.setup.includes(n) && n !== 'Pluto TV');
   const freeRows = freeSet.map(([n, u]) => `<div class="row"><div class="ch"><b class="chn">${esc(n)}</b><small>Free</small></div><div class="track"><a class="cell freecell" data-free="${esc(n)}" href="${esc(u)}" target="_blank" rel="noopener" style="left:0;width:100%">Open ${esc(n)} live guide</a></div></div>`).join('');
   const freeCards = freeSet.map(([n, u]) => `<a class="card freecard" data-free="${esc(n)}" href="${esc(u)}" target="_blank" rel="noopener"><span class="t"><small>Free</small><b>${esc(n)}</b><small>Open its live guide</small></span></a>`).join('');
-  if (!nets.length && !freeSet.length) return `<h1>Live TV Guide</h1><p class="fine">None of your services have channel listings in the next 8 hours.</p>`;
+  if (!netsAll.length && !freeSet.length) return `<h1>Live TV Guide</h1><p class="fine">None of your services have channel listings in the next 8 hours.</p>`;
   const onNow = nets.flatMap(n => by[n].filter(a => a.start <= now && a.end > now));
   const pv = (S.sel && S.sel.net) ? S.sel : onNow.sort((a, b) => ((b.show && b.show.weight) || 0) - ((a.show && a.show.weight) || 0))[0] || null;
   const nowPct = (now - t0) / span * 100;
@@ -84,7 +89,7 @@ function guide() {
     const gapBox = (a, b) => { if (b - a < 10 * 60000) return; const x = { key: 'gap' + n + a, title: n + ' live', net: n, svc, options: ways, start: a, end: b, series: false, url: svc && SERVICE_URL[svc] ? SERVICE_URL[svc]('') : '' }; const l = (a - t0) / span * 100, r = (b - t0) / span * 100; gaps += `<button class="cell gap ${pv && pv.key === x.key ? 'on' : ''}" data-i="${reg(x)}" style="left:${l}%;width:${r - l}%"><span class="ci"><b>${esc(gapWord(n))}</b><small>${svc ? 'Watch live on ' + esc(svc) : 'Live channel'}</small></span></button>`; };
     for (const a of by[n].slice().sort((x, y) => x.start - y.start)) { if (a.start > cur) gapBox(cur, Math.min(a.start, t1)); cur = Math.max(cur, a.end); }
     if (cur < t1) gapBox(cur, t1);
-    return `<div class="row"><div class="ch ${pv && pv.net === n ? 'on' : ''}"><b class="chn">${esc(n)}</b><small class="${ok ? '' : 'no'}">${esc(svc || 'Network')}</small></div><div class="track">${cells}${gaps}<div class="nowline" style="left:${nowPct}%"></div></div></div>`;
+    return `<div class="row"><div class="ch ${pv && pv.net === n ? 'on' : ''}"><b class="chn">${favs.includes(n) ? '<span class="chfav">★</span> ' : ''}${esc(n)}</b><small class="${ok ? '' : 'no'}">${esc(svc || 'Network')}</small></div><div class="track">${cells}${gaps}<div class="nowline" style="left:${nowPct}%"></div></div></div>`;
   };
   const rows = nets.slice(0, gLim).map(gRow).join('');
   // FREE CHANNELS with real schedules (free_guide.json), one category at a time, on the same timeline; one row per channel, every service that has it
@@ -122,8 +127,9 @@ function guide() {
   }).join('');
   const today = new Date().toLocaleDateString([], { weekday: 'short', month: 'short', day: 'numeric' });
   return `${preview(pv, now)}<div class="gbar"><span class="gday">📅 Today, ${esc(today)}</span><button class="pill gsb" data-gs="-1" aria-label="Earlier">‹</button><button class="pill gsb" data-gs="1" aria-label="Later">›</button><span class="fine">${nets.length} channel${nets.length === 1 ? '' : 's'} you can watch · next 8 hours${Object.keys(LIVE_PKG).some(pk => S.mine.includes(pk) && LIVE_PKG[pk] !== '*') ? ' · package channels can vary by plan and area' : ''}</span></div>
-    <div class="grid" id="ggrid"><div class="times">${times}<span class="nowtab" style="left:${nowPct}%">NOW ${esc(clock(new Date(now)))}</span></div>${rows}${gHas ? `<div class="gsent" data-gmore="gLim" aria-hidden="true"></div>` : freeRows}</div><div class="phone">${list}${freeCards}</div>
-    ${odBar}<div class="grid gplut gond">${odRows}</div><div class="phone">${odCards}</div>
+    ${gviewBar(netsAll, by, favs, gv)}
+    ${gv === 'free' ? '' : nets.length ? `<div class="grid" id="ggrid"><div class="times">${times}<span class="nowtab" style="left:${nowPct}%">NOW ${esc(clock(new Date(now)))}</span></div>${rows}${gHas ? `<div class="gsent" data-gmore="gLim" aria-hidden="true"></div>` : freeRows}</div><div class="phone">${list}${freeCards}</div>` : `<p class="fine gvnone">${gv === 'fav' ? 'No favorite channels yet. Pick a show on a channel you like, then press ☆ Favorite in the panel above.' : 'None of your channels fit this view right now.'}</p>`}
+    ${gv === 'all' ? `${odBar}<div class="grid gplut gond">${odRows}</div><div class="phone">${odCards}</div>` : ''}
     ${fBar}<div class="grid" id="fgrid"><div class="times">${times}<span class="nowtab" style="left:${nowPct}%">NOW</span></div>${fRows}${fHas ? `<div class="gsent" data-gmore="fLim" aria-hidden="true"></div>` : ''}</div><div class="phone">${fCards}</div>${kidsOn() ? '' : ticker()}${freeTv()}${credit()}`;
 }
 const card = x => `<button class="card ${S.sel && S.sel.key === x.key ? 'on' : !x.svc || hasIt(x.svc) ? '' : 'off'}" data-i="${reg(x)}">${x.img ? `<img src="${esc(x.img)}"${tvmSet(x.img)} alt="" loading="lazy">` : ''}<span class="t"><b>${esc(x.title)}</b><small>${esc(x.note || '')}</small></span></button>`;
@@ -334,3 +340,26 @@ function shows() {
     ${catSection()}${mlShelf('YouTube', 12)}${rest.length ? `<div class="hh" style="margin-top:18px"><h2>On Today</h2><button class="more" data-tab="0">Guide ›</button></div><div class="lgrid">${rest.map(x => lposter(x)).join('')}</div>` : ''}${credit()}`;
 }
 // SPORTS = WHERE'S MY GAME (Scott 11/14 board; "Where Can I Watch My Team?" 11/08). Team names + team colors from ESPN, no team logos (trademarks).
+// MY CHANNELS (12/05): which view a channel is in. Kids = the Kids Lock list; Sports = sports networks or any channel with a game on;
+// News / Movies by network name. Favorites are this device's own (☆ Favorite in the guide's top panel).
+S.favCh = load('favCh', []); S.gView = load('gView', 'all');
+const GVIEWS = [['all', 'All channels'], ['fav', '★ Favorites'], ['sports', '🏈 Sports'], ['movies', '🎬 Movies'], ['news', '📰 News'], ['kids', '🧸 Kids'], ['free', '🆓 Free TV']];
+const NET_SPORTS = new Set(['ESPN', 'ESPN2', 'ESPNU', 'ESPNews', 'ESPN+', 'SEC Network', 'ACC Network', 'Big Ten Network', 'FS1', 'FS2', 'Fox Sports 1', 'NFL Network', 'NBA TV', 'MLB Network', 'NHL Network', 'Golf Channel', 'Tennis Channel', 'CBS Sports Network', 'beIN Sports', 'MotorTrend', 'Longhorn Network', 'Big 12 Now', 'TUDN', 'Fox Soccer Plus']);
+const NET_NEWS = new Set(['CNN', 'ABC News Live', 'MS NOW', 'MSNBC', 'Fox News', 'Fox News Channel', 'CNBC', 'Fox Business', 'NewsNation', 'CBS News', 'NBC News NOW', 'HLN', 'Bloomberg TV', 'The Weather Channel', 'CNN International', 'BBC News', 'C-SPAN', 'Newsmax']);
+const NET_MOVIES = new Set(['HBO', 'MGM+', 'Hallmark Channel', 'Hallmark Movies & Mysteries', 'Hallmark Family', 'Lifetime', 'Lifetime Movie Network', 'LMN', 'TCM', 'AMC', 'IFC', 'Sundance TV', 'SundanceTV', 'FXM', 'FX Movie Channel', 'Showtime', 'Starz', 'Cinemax', 'Epix', 'Sony Movies', 'Paramount Network', 'Ovation', 'REELZ']);
+function netCat(n, list) {
+  if (KIDS_NETS.has(n)) return 'kids';
+  if (NET_SPORTS.has(n) || (list || []).some(a => a.isGame)) return 'sports';
+  if (NET_NEWS.has(n)) return 'news';
+  if (NET_MOVIES.has(n)) return 'movies';
+  return 'other';
+}
+function gviewBar(all, by, favs, gv) {
+  const n = v => v === 'all' ? all.length : v === 'fav' ? all.filter(x => favs.includes(x)).length : v === 'free' ? null : all.filter(x => netCat(x, by[x]) === v).length;
+  return `<div class="gviews" role="group" aria-label="Guide view">${GVIEWS.filter(([v]) => !kidsOn() || v === 'all' || v === 'kids' || v === 'fav').map(([v, l]) => { const c = n(v); return `<button class="chip${v === gv ? ' on' : ''}" data-gview="${v}" aria-pressed="${v === gv}">${esc(l)}${c != null && v !== 'all' ? ` <small>${c}</small>` : ''}</button>`; }).join('')}</div>`;
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest && e.target.closest('button'); if (!t) return;
+  if (t.dataset.gview) { S.gView = t.dataset.gview; save('gView', S.gView); S.gLim = 0; const y = window.scrollY; draw(); window.scrollTo(0, y); const f = document.querySelector(`[data-gview="${S.gView}"]`); if (f) f.focus({ preventScroll: true }); return; }
+  if (t.dataset.favch) { const c = t.dataset.favch; S.favCh = (S.favCh || []).includes(c) ? S.favCh.filter(x => x !== c) : [...(S.favCh || []), c]; save('favCh', S.favCh); const y = window.scrollY; draw(); window.scrollTo(0, y); const f = document.querySelector(`[data-favch="${CSS.escape(c)}"]`); if (f) f.focus({ preventScroll: true }); }
+});

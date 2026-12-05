@@ -476,3 +476,4 @@ html.tvapp .htop{padding-right:80px}
 .mmwhy{margin:0;padding-left:18px;color:#D6D0F0;font-size:14px;display:flex;flex-direction:column;gap:3px}.mmwatch{margin-top:auto}
 @media (max-width:760px){.mmcards{grid-template-columns:minmax(0,1fr)}.mmbanner{flex-direction:column;align-items:stretch}.mmhead h1{font-size:30px}}
 .mscore{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0}.mscore .mlab{display:inline;font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:#FFE3A0}.mscore span{padding:2px 9px;border-radius:10px;background:#1E2550;color:#EDE6FF;font-weight:700;font-size:14px}.mscore span small{font-weight:400;color:#C9C3E8;font-size:12px}.mscore .mpct{background:#173A55;color:#7FD8FF}
+/* 12/05 MY CHANNELS */.gviews{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.gviews .chip small{opacity:.75;font-weight:400;margin-left:2px}.chfav{color:#FFD45A}.gvnone{margin:10px 2px 18px}
