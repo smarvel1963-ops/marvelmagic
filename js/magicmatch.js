@@ -29,13 +29,15 @@ function mmTaste(id) {
   return t;
 }
 // how well a movie fits one person: 0..1 (no likes told yet = a neutral 0.5)
+const mmGenres = x => (x.genres && x.genres.length ? x.genres : (x.show && x.show.genres) || []);
 function mmFit(x, t) {
   const pos = Object.values(t).filter(v => v > 0); if (!pos.length) return 0.5;
-  const top = Math.max(...pos), gs = x.genres || [];
+  const top = Math.max(...pos), gs = mmGenres(x);
   let s = 0; for (const g of gs) s += t[g] || 0;
   return Math.max(0, Math.min(1, 0.25 + s / (top * 1.6)));
 }
-const mmQuality = x => Math.max(0, Math.min(1, ((Number(x.rating) || 0) - 5.5) / 3));
+const mmRating = x => Number(x.rating) || Number(x.show && x.show.rating && x.show.rating.average) || 0;
+const mmQuality = x => Math.max(0, Math.min(1, (mmRating(x) - 5.5) / 3));
 const mmPct = (fit, x) => Math.round(Math.min(99, 52 + fit * 34 + mmQuality(x) * 13));
 const mmMins = m => m ? (m >= 60 ? Math.floor(m / 60) + 'h ' : '') + (m % 60) + 'm' : '';
 function mmPool() {
@@ -143,3 +145,19 @@ setInterval(() => { const st = S.mm; if (st && st.open && st.picks === 'wait' &&
 { const mb = window.mmBack; window.mmBack = () => { if (mmOpen() && !$('back').open) { S.mm.open = false; mmRedraw(); return true; } return mb ? mb() : false; }; }
 // leaving Home (a menu button) closes it, so Home opens as Home next time
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('button[data-tab]'); if (b && S.mm) S.mm.open = false; }, true);
+// MAGIC SCORE (Scott 12/05 "just go down list" - the 2.0 plan's #2: "show professional and audience ratings separately, plus an original
+// Marvel Magic recommendation score ... include a Family Match score"): the bar under a picked movie or show shows each source on its own,
+// named (TMDB for movies, TVmaze for shows - never blended into one number), then Your match % and, with a household, Family match %.
+function scoreRow(x) {
+  if (!x || x.sport || x.isGame || !x.title) return '';
+  const gs = mmGenres(x), bits = [];
+  if (Number(x.rating) && (Number(x.votes) || 0) >= 50) bits.push(`<span class="msrc">★ ${esc(String(x.rating))} <small>TMDB · ${Number(x.votes).toLocaleString()} ratings</small></span>`);
+  else if (x.show && x.show.rating && x.show.rating.average) bits.push(`<span class="msrc">★ ${esc(String(x.show.rating.average))} <small>TVmaze viewers</small></span>`);
+  if (gs.length) {
+    const people = mmPeople(), mine = mmPct(mmFit(x, mmTaste(people[0].id)), x);
+    bits.push(`<span class="mpct">${mine}% <small>your match</small></span>`);
+    if (people.length > 1) { const each = people.map(p => mmPct(mmFit(x, mmTaste(p.id)), x)), fam = Math.round(each.reduce((a, b) => a + b, 0) / each.length - (Math.max(...each) - Math.min(...each)) / 2);
+      bits.push(`<span class="mpct">${fam}% <small>family match</small></span>`); }
+  }
+  return bits.length ? `<div class="mscore"><b class="mlab">Magic Score</b>${bits.join('')}</div>` : '';
+}
