@@ -325,6 +325,7 @@ function openWin(url, svc, pre, ready) {   // pre = a tab already opened during 
   if (!webUrl(url)) { if (pre) try { pre.close(); } catch {} return; }   // 11/22 security: web addresses only
   if (svc && S.mine.length && !ownSvc(svc) && SERVICE_URL[svc]) { if (pre) try { pre.close(); } catch {} notOnYours(svc); return; }   // never open a service that isn't ticked
   if (!ready && needsReady(svc)) { readyCheck(url, svc, pre); return; }
+  if (openMeta) logOpen(svc, url, inTvApp() ? 'TV app' : 'browser');
   if (inTvApp()) { try { MMNative.open(url, svc || ''); } catch {} if (S.sel) { S.sel = null; const y = window.scrollY; draw(); window.scrollTo(0, y); } return; }   // Fire TV: the real app
   let w = null;
   if (pre && !pre.closed) { try { pre.location.href = url; w = pre; } catch {} }
@@ -340,6 +341,7 @@ function openWin(url, svc, pre, ready) {   // pre = a tab already opened during 
 // before opening, instead of opening the service's front page. Live listings and games keep their channel / app way in.
 // The browser tab is opened during the click (a tab opened after a wait gets blocked) and filled in when the page is known.
 function openIt(x) {
+  if (x && x._card === undefined) x._card = x.svc || '';   // 12/05 Recently opened: the service the card showed when pressed
   if (x && x.title && !x.exact && !x.sport && !x.start && !x.net && !x.chan) {
     const pre = inTvApp() || needsReady(bestSvc(x) || x.svc) ? null : window.open('about:blank', '_blank');   // first time here: the check opens it from its own button
     const note = document.createElement('div'); note.className = 'updtoast'; note.textContent = 'Finding “' + x.title + '”…'; document.body.appendChild(note);
@@ -356,7 +358,7 @@ function ownWays(x) {
   const n = x.net || x.chan, raw = n && !x.isGame ? waysFor(n) : (x.options || []);
   const seen = new Set(); return raw.filter(o => o && o.svc && (n && !x.isGame ? S.mine.includes(o.svc) || FREE_SVC.has(o.svc) : ownSvc(o.svc)) && !seen.has(o.svc) && seen.add(o.svc));
 }
-function pickSvc(x, ways, pre) {
+function pickSvc(x, ways, pre) { openMeta = null;   // the pick runs openNow again (logged then); Cancel logs nothing
   if (pre) try { pre.close(); } catch {}
   const b = $('back'); if (b.open) b.close();
   b.innerHTML = `<b>Watch ${esc(x.title)} on…</b><p>It's on more than one of your services. Pick one.</p><div class="act" style="flex-direction:column;align-items:stretch;gap:8px">${ways.map((o, i) => `<button class="btn" data-pk="${i}">▶ ${esc(o.svc)}</button>`).join('')}<button class="btn alt" data-pkx>Cancel</button></div>`;
@@ -365,6 +367,7 @@ function pickSvc(x, ways, pre) {
   b.showModal(); const f = b.querySelector('[data-pk]'); if (f) f.focus();
 }
 function openNow(x, pre) {
+  openMeta = { title: x && x.title, card: x && (x._card !== undefined ? x._card : x.svc) };
   if (!x._picked && !x.sport && S.mine.length) {
     const ways = ownWays(x), shown = x.svc && ways.some(o => o.svc === x.svc);
     if (!shown && ways.length > 1) { pickSvc(x, ways, pre); return; }

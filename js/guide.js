@@ -226,7 +226,15 @@ function settingsPage() {
     ${box('✨ Get more services', `<label class="fine" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-offersw ${offersOn() ? 'checked' : ''}> Show offers (free trials for services you don't have)</label>`
       + (offersOn() ? `<div class="svcs" style="margin-top:8px">${SERVICES.filter(x => OFFER[x] && !S.mine.includes(x)).map(x => `<button class="btn alt" data-offer="${esc(x)}">${esc(x)} ›</button>`).join('')}</div><p class="fine" style="opacity:.7;margin-top:8px">${OFFER_NOTE}</p>` : ''), 'stwide')}
     ${kidsSection()}
+    ${box('🕘 Recently opened', recentOpensHtml())}
     </div>`;
+}
+function recentOpensHtml() {   // 12/05: what each Watch press opened - read the top line to Claude when one goes to the wrong place
+  const r = load('recentOpens', []);
+  if (!r.length) return '<p class="fine">Nothing yet. Each time you press Watch, it shows here: the movie, the service its card showed, and where Marvel Magic sent it.</p>';
+  return `<p class="fine">Newest first. If one went to the wrong place, read the top line to Claude.</p><div class="ropens">${r.map(e => {
+    const off = e.card && e.svc && e.card !== e.svc;
+    return `<div class="ropen${off ? ' off' : ''}"><b>${esc(e.title || '(no title)')}</b><small>${esc(new Date(e.at).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))} · card: ${esc(e.card || '—')} · sent to: ${esc(e.svc || '—')}${off ? ' ⚠' : ''} · ${esc(e.how || '')}</small><small class="rurl">${esc(e.url || '')}</small></div>`; }).join('')}</div>`;
 }
 // FREE CHANNEL GUIDE (Scott 11/14): free_guide.json is rebuilt every 3 hours by tools/build_free_guide.py (GitHub Actions) from the community
 // XMLTV mirror at i.mjh.nz - Pluto TV, Samsung TV Plus, Plex, Roku Channel. Test build only: not licensed; licensed data before selling.

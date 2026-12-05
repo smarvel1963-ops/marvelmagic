@@ -91,7 +91,16 @@ function bestSvc(x) {
   if (ownSvc(x.svc)) return x.svc;
   const o = (x.options || []).find(p => ownSvc(p.svc)); return o ? o.svc : null;
 }
+// RECENTLY OPENED (Scott 12/05: a movie "goes to wrong streaming service" on the Fire TV, can't recall which): every Watch press is kept -
+// title, the service its card showed, the service it was handed to and the link sent - newest first, last 10, shown in Settings.
+let openMeta = null;
+function logOpen(svc, url, how) {
+  const m = openMeta || {}; openMeta = null;
+  const e = { at: Date.now(), title: String(m.title || '').slice(0, 80), card: String(m.card || '').slice(0, 40), svc: String(svc || '').slice(0, 40), url: String(url || '').slice(0, 300), how: String(how || '').slice(0, 40), tv: typeof inTvApp === 'function' && inTvApp() };
+  save('recentOpens', [e, ...load('recentOpens', [])].slice(0, 10));
+}
 function notOnYours(svc) {
+  if (openMeta) logOpen(svc, '', 'not on your services');
   const b = $('back'); if (b.open) return;
   b.innerHTML = `<b>Not on your services</b><p>${svc ? esc(svc) + ' isn’t' : 'That isn’t on any service'} ticked in your Settings, so Marvel Magic won’t open it. If you have it, tick it in ⚙ Settings → My Services.</p><div class="act"><button class="btn alt" data-nyok>OK</button><button class="btn" data-nyset>Open Settings</button></div>`
     + (svc && OFFER[svc] && offersOn() ? `<button class="btn" data-nyoffer style="width:100%;margin-top:8px">✨ Try ${esc(svc)}</button><p class="fine" style="margin:6px 0 0;opacity:.7">${OFFER_NOTE}</p>` : '');
