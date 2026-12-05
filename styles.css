@@ -462,3 +462,16 @@ html.tvapp .htop{padding-right:80px}
 /* 11/27 the version line at the top of Settings (same text as under the clock) */
 .stver{margin:6px 0 10px;opacity:.8}
 .ropens{display:flex;flex-direction:column;gap:8px}.ropen{padding:8px 10px;border:1px solid #2A3060;border-radius:8px}.ropen.off{border-color:#E0A030}.ropen small{display:block;color:#C9C3E8}.ropen .rurl{font-size:12px;opacity:.75;word-break:break-all}
+/* 12/05 MAGIC MATCH (magicmatch.js) */
+.mmbanner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 24px;margin:0 0 16px;border-radius:16px;background:linear-gradient(100deg,#2A1468,#5B2BC4 60%,#8E4BE8);border:1px solid #9C7BFF;box-shadow:0 8px 24px rgba(91,43,196,.35)}
+.mmbanner b{display:block;font-size:22px;color:#FFE3A0}.mmbanner small{display:block;color:#EDE6FF;font-size:15px;margin-top:4px}.mmbanner .btn{white-space:nowrap}
+.mmpage{max-width:1180px}.mmhead h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:40px;color:#FFE3A0}.mmhead p{color:#D6D0F0;margin:6px 0 16px}
+.mmask{display:flex;flex-direction:column;gap:14px;padding:18px 22px;border-radius:16px;background:#141A3C;border:1px solid #2F3878}.mmq h3{margin:0 0 8px;font-size:17px;color:#E2DAFF}
+.mmgo{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}.mmwait{margin:18px 4px}
+.mmres{margin-top:20px}.mmres h2{color:#FFE3A0;margin:0 0 12px}.mmcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mmcard{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#100A30;border:1px solid #4B3A9A}.mmart{aspect-ratio:2/3;max-height:300px;background:#0B0F26;display:flex;justify-content:center}.mmart img{height:100%;width:auto;max-width:100%;object-fit:cover}
+.mmin{padding:12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}.mmin h3{margin:0;font-size:19px}.mmin h3 small{color:#B9B2DD;font-weight:400}
+.mmscore{display:flex;align-items:baseline;gap:8px}.mmpct{font-size:30px;font-weight:800;color:#7FD8FF}.mmscore small{color:#C9C3E8}
+.mmeach{display:flex;flex-wrap:wrap;gap:6px}.mmeach span{font-size:13px;padding:2px 8px;border-radius:10px;background:#1E2550;color:#DCD6F5}
+.mmwhy{margin:0;padding-left:18px;color:#D6D0F0;font-size:14px;display:flex;flex-direction:column;gap:3px}.mmwatch{margin-top:auto}
+@media (max-width:760px){.mmcards{grid-template-columns:minmax(0,1fr)}.mmbanner{flex-direction:column;align-items:stretch}.mmhead h1{font-size:30px}}
