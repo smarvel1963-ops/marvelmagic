@@ -232,6 +232,7 @@ function settingsPage() {
     ${box('✨ Get more services', `<label class="fine" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-offersw ${offersOn() ? 'checked' : ''}> Show offers (free trials for services you don't have)</label>`
       + (offersOn() ? `<div class="svcs" style="margin-top:8px">${SERVICES.filter(x => OFFER[x] && !S.mine.includes(x)).map(x => `<button class="btn alt" data-offer="${esc(x)}">${esc(x)} ›</button>`).join('')}</div><p class="fine" style="opacity:.7;margin-top:8px">${OFFER_NOTE}</p>` : ''), 'stwide')}
     ${kidsSection()}
+    ${kidsOn() ? '' : box('💰 Subscription Saver', saverHtml(), 'stwide')}
     ${box('🕘 Recently opened', recentOpensHtml())}
     </div>`;
 }
@@ -363,3 +364,31 @@ document.addEventListener('click', e => {
   if (t.dataset.gview) { S.gView = t.dataset.gview; save('gView', S.gView); S.gLim = 0; const y = window.scrollY; draw(); window.scrollTo(0, y); const f = document.querySelector(`[data-gview="${S.gView}"]`); if (f) f.focus({ preventScroll: true }); return; }
   if (t.dataset.favch) { const c = t.dataset.favch; S.favCh = (S.favCh || []).includes(c) ? S.favCh.filter(x => x !== c) : [...(S.favCh || []), c]; save('favCh', S.favCh); const y = window.scrollY; draw(); window.scrollTo(0, y); const f = document.querySelector(`[data-favch="${CSS.escape(c)}"]`); if (f) f.focus({ preventScroll: true }); }
 });
+// SUBSCRIPTION SAVER (Scott 12/05 "just go down list" - 2.0 plan #4): every paid service ticked in My Services, its monthly price
+// (PRICE in sports.js - approximate, so it says "about"), how often it's opened and when last, and a plain verdict. Barely used = no
+// open in 30+ days (the same days the Home "haven't used it" card counts) - those add up to what you could save. Watch Later titles
+// on a service are shown so nobody drops a service with something saved on it. Free services listed at $0. Nothing is ever cancelled
+// from here - Manage opens that service's own account page.
+function saverRows() {
+  const now = Date.now(), DAYMS = 86400000;
+  return S.mine.filter(n => !FREE_SVC.has(n)).map(n => {
+    if (!S.svcSince[n]) { S.svcSince[n] = now; save('svcSince', S.svcSince); }
+    const days = Math.floor((now - (S.lastOpen[n] || S.svcSince[n])) / DAYMS), opens = S.opens[n] || 0;
+    const later = (S.later || []).filter(l => l.svc === n || (l.options || []).some(o => o.svc === n)).length;
+    const v = !S.lastOpen[n] && days < 14 ? 'new' : days <= 14 ? 'using' : days < 30 ? 'quiet' : 'barely';
+    return { n, price: PRICE[n] || 0, days, opens, later, v, last: S.lastOpen[n] || 0 };
+  }).sort((a, b) => ({ barely: 0, quiet: 1, new: 2, using: 3 }[a.v] - { barely: 0, quiet: 1, new: 2, using: 3 }[b.v]) || b.price - a.price);
+}
+function saverHtml() {
+  const rows = saverRows(), free = S.mine.filter(n => FREE_SVC.has(n));
+  if (!rows.length) return `<p class="fine">You have no paid services ticked${free.length ? ' - only free ones (' + esc(free.join(', ')) + '), $0 a month' : ''}. Tick them in My Services above.</p>`;
+  const money = x => '$' + x.toFixed(2), total = rows.reduce((a, r) => a + r.price, 0), save$ = rows.filter(r => r.v === 'barely').reduce((a, r) => a + r.price, 0);
+  const word = { using: ['✓ Using it', 'ok'], new: ['🆕 Just added', 'ok'], quiet: ['Not lately', 'warn'], barely: ['💤 Barely used', 'bad'] };
+  const when = r => r.last ? (r.days === 0 ? 'today' : r.days === 1 ? 'yesterday' : r.days + ' days ago') : 'not yet in Marvel Magic';
+  return `<div class="svsum"><div><small>You pay about</small><b>${money(total)}</b><small>a month for ${rows.length} service${rows.length === 1 ? '' : 's'}</small></div>`
+    + `<div class="${save$ ? 'svsave' : ''}"><small>You could save about</small><b>${money(save$)}</b><small>${save$ ? 'a month on the ones you barely use' : 'a month - you use everything you pay for'}</small></div></div>`
+    + `<div class="svrows">${rows.map(r => `<div class="svrow ${word[r.v][1]}"><span class="t"><b>${esc(r.n)}</b><small>${r.price ? 'about ' + money(r.price) + '/mo' : 'price not known'} · opened ${r.opens} time${r.opens === 1 ? '' : 's'} · last ${when(r)}${r.later ? ` · <span class="svlater">${r.later} on your Watch Later</span>` : ''}</small></span>`
+      + `<span class="svv">${word[r.v][0]}</span>${ACCOUNT_URL[r.n] ? `<a class="btn alt" href="${esc(ACCOUNT_URL[r.n])}" target="_blank" rel="noopener">Manage</a>` : ''}</div>`).join('')}</div>`
+    + (free.length ? `<p class="fine" style="margin-top:10px">Free, $0: ${esc(free.join(', '))}.</p>` : '')
+    + `<p class="fine">Prices are about what each service charges for its basic plan - check your bill. Counts are Watch presses in Marvel Magic on this account.</p>`;
+}
