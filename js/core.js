@@ -79,6 +79,19 @@ const waysFor = n => { const pk = Object.keys(LIVE_PKG).filter(k => S.mine.inclu
 // another network's app. The show and game cards use this, so what a card opens always matches the channel it lists.
 const chanWays = n => { const pk = Object.keys(LIVE_PKG).filter(k => pkgHas(k, n)), app = NETWORK_SERVICE[n] && !['ABC', 'FX'].includes(n) ? [NETWORK_SERVICE[n]] : [], more = NET_OPTS[String(n).toUpperCase()] || [];
   return [...new Set([...pk, ...app, ...more])].sort((a, b) => wayRank(a) - wayRank(b)).map(svc => ({ svc, url: chanUrl(svc, n) })); };
+// EVERY PLACE IT'S ON (Scott 12/13: "the channel finders dont always match or show you all the places a game or movie is on and it should
+// always go to live subscriptions or let you pic which one"): a game counts every channel it airs on (each channel's live packages + its
+// own app), a live show its channel, a movie / show its streaming homes - one list, your live TV packages first, then your other services
+// and free ones, then the places you don't have.
+const yourLive = svc => S.mine.includes(svc) && !!LIVE_PKG[svc];
+function allWays(x) {
+  if (!x) return [];
+  const nets = x.isGame || x.sport ? [...new Set([x.net, ...(x.tv || [])].filter(Boolean).map(t => typeof gnet === 'function' ? gnet(t) : t))] : (x.net || x.chan ? [x.net || x.chan] : []);
+  const seen = new Set();
+  const all = [...nets.flatMap(n => chanWays(n)), ...(x.options || [])].filter(o => o && o.svc && !seen.has(o.svc) && seen.add(o.svc));
+  const rank = o => yourLive(o.svc) ? 0 : hasIt(o.svc) ? (FREE_SVC.has(o.svc) ? 2 : 1) : 3;
+  return all.map((o, i) => ({ o, i })).sort((a, b) => rank(a.o) - rank(b.o) || a.i - b.i).map(({ o }) => o);
+}
 // the household's own way in for anything (Scott 11/14 "i got asked to watch hbo max"): a ticked service as is; a live show -> your package
 // or app that carries its channel (TNT -> Sling, not HBO Max); else one of its options you have; null = not on any of yours
 const FREE_WEB = new Set(['YouTube', 'Freevee']);   // free movie lists (catalogs.js) that aren't free TV services: free for everyone
@@ -327,10 +340,10 @@ function logWatch(e) { const at = Date.now(); S.history = [{ ...e, at }, ...S.hi
 function logPick(x) { if (!x || x.series) return; logWatch({ k: rateKey(x) + '-' + dayKey(Date.now()), title: x.title, kind: x.sport ? 'Sports' : 'Movie', svc: x.svc || x.place || '', img: x.img || null }); }
 function countOpen(svc) { if (!svc) return; S.opens[svc] = (S.opens[svc] || 0) + 1; save('opens', S.opens); S.lastOpen[svc] = Date.now(); save('lastOpen', S.lastOpen); }
 function whereRow(x) {
-  if (!x.options || !x.options.length) return '';
-  const o = x.options.filter(p => hasIt(p.svc) && webUrl(p.url));   // only services you ticked (Scott 11/14)
-  if (!o.length) return '<div class="where"><span>Not on any of your services.</span></div>';
-  return `<div class="where"><span>Watch on:</span>${o.map(p => `<a class="${hasIt(p.svc) ? 'yours' : 'notyours'}" data-opt href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.svc)}${hasIt(p.svc) ? ' ✓' : ''}</a>`).join('')}</div>`;
+  const all = allWays(x).filter(p => webUrl(p.url) || !hasIt(p.svc));
+  if (!all.length) return '';
+  const mine = all.filter(p => hasIt(p.svc)), other = all.filter(p => !hasIt(p.svc));
+  return `<div class="where">${mine.length ? `<span>Watch on:</span>${mine.map(p => `<a class="yours" data-opt href="${esc(p.url)}" target="_blank" rel="noopener">${yourLive(p.svc) ? '📺 ' : ''}${esc(p.svc)} ✓</a>`).join('')}` : '<span>Not on any of your services.</span>'}${other.length ? `<span class="alsoon">Also on: ${other.map(p => esc(p.svc)).join(', ')}</span>` : ''}</div>`;
 }
 function dock() {
   const d = $('dock'), x = S.sel; d.hidden = !x; if (!x) return;
