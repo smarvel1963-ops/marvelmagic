@@ -47,7 +47,7 @@ function sports() {
   const costs = !f ? '' : missing.length ? missing.map(o => `<div class="spcost"><b>${esc(o.svc)}</b><span class="spp">${PRICE[o.svc] ? 'about $' + PRICE[o.svc].toFixed(2) + '/mo' : 'price varies'}</span><small>Carries this game</small>${offersOn() && OFFER[o.svc] ? `<button class="btn alt" data-offer="${esc(o.svc)}">Try it ›</button>` : ''}</div>`).join('') : `<p class="spall">✓ You already have ${fo.length ? 'a service that carries this game' : 'what you need'}.</p>`;
   const rg = (f && f.state === 'pre') ? f : nextMine.find(g => g.when > now) || null, on = rg && S.remind[rg.key];
   const remind = rg ? `<button class="sprem" data-remind="${esc(rg.key)}" data-rt="${esc(rg.away + ' vs ' + rg.home)}" data-rw="${rg.when}" aria-pressed="${on ? 'true' : 'false'}"><span class="t"><b>🔔 Remind me 15 min before</b><small>${esc(rg.away)} vs ${esc(rg.home)} · ${esc(rg.detail)}</small></span><span class="tog ${on ? 'on' : ''}"><i></i></span></button>` : '';
-  return `<img class="top50ban" src="banner_sports.jpg" alt="Where's My Game? Find your game. See where it's on. Live, upcoming or final, all in one place.">
+  return `<img class="top50ban" src="banner_sports.jpg" alt="Where's My Game? Find your game. See where it's on. Live, upcoming or final, all in one place."><button class="btn quadbtn" data-quad>🔲 4-Screen</button>
     <div class="spgrid"><div class="spmain">${hero}
       <div class="hh" style="margin-top:18px"><h2>Today's Games <small class="fine">${shown.length}</small></h2><div class="filters">${chips}</div></div>
       <div class="filters spsports">${sportChips}</div>
@@ -191,7 +191,7 @@ function freePage() {
   const od = mergeByTitle(FREE_OD.flatMap(n => [...((S.cat[n + '|movie|' + (kidsOn() ? 1 : 0)] || {}).items || []), ...((S.cat[n + '|tv|' + (kidsOn() ? 1 : 0)] || {}).items || [])]))
     .map(x => ({ x, sc: (x.genres || []).filter(g => likes.includes(g)).length })).sort((a, b) => b.sc - a.sc).map(z => z.x).filter(x => x.img).slice(0, lite(12, 6));
   const why = likes.length || S.moods.length ? `Picked from what you like: ${[...likes.slice(0, 4), ...S.moods.slice(0, 2)].map(esc).join(', ')}.` : 'Tick what you like in ⚙ Settings and these get picked for you.';
-  return `<img class="top50ban" src="banner_free.jpg" alt="Free TV - Free Right Now: free channels and movies, no subscription required"><p class="fine" style="margin:0 0 6px">${(all.length || 1500).toLocaleString()} free channels and thousands of free movies. ${why}</p>
+  return `<img class="top50ban" src="banner_free.jpg" alt="Free TV - Free Right Now: free channels and movies, no subscription required"><button class="btn quadbtn" data-quad>🔲 4-Screen: watch 4 at once</button><p class="fine" style="margin:0 0 6px">${(all.length || 1500).toLocaleString()} free channels and thousands of free movies. ${why}</p>
     ${!all.length ? '<p class="fine" style="margin-top:16px">Loading free channels…</p>' : ''}
     ${top.length ? `<div class="hh" style="margin-top:18px"><h2>Free &amp; Live Now, Picked for You</h2><button class="more" data-tab="0">Full guide ›</button></div><div class="flgrid">${top.map(card).join('')}</div>` : ''}
     ${catRows.map(([c, r]) => `<div class="hh" style="margin-top:20px"><h2>Free ${esc(c)} On Now</h2></div><div class="flgrid">${r.map(card).join('')}</div>`).join('')}

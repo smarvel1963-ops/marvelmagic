@@ -6,12 +6,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>/* Scott 11/14 "layout on firestick looks like cell phone": the Fire TV app reports ~960px wide; give it the full TV layout, scaled to fit */ if (/MarvelMagicTV/.test(navigator.userAgent) || /[?&]tv=1/.test(location.search)) document.querySelector('meta[name=viewport]').setAttribute('content', 'width=1600');</script>
 <meta name="theme-color" content="#0B1020">
-<meta name="mm-version" content="1.7.27">
+<meta name="mm-version" content="1.7.29">
 <title>Marvel Magic</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="styles.css?v=8ba47c7366">
+<link rel="stylesheet" href="styles.css?v=c345f8cb7a">
 </head>
 <body>
 <div class="app">
@@ -27,13 +27,14 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script src="js/core.js?v=db63c1c37d"></script>
 <script src="js/guide.js?v=fd1bb13080"></script>
-<script src="js/sports.js?v=ce972df3d1"></script>
+<script src="js/sports.js?v=9a1de7a751"></script>
 <script src="js/home.js?v=e2de698ee8"></script>
 <script src="js/catalogs.js?v=c0e0cb8b57"></script>   <!-- 11/16 full movie lists + Free on YouTube (Scott: "Yes, every 2 weeks") -->
 <script src="js/browse.js?v=c0f41f8991"></script>   <!-- 11/16 Browse Movies + Free Tonight (Scott: "Yes, build both") -->
 <script src="js/phonehome.js?v=e2ae449c19"></script>   <!-- 11/27 phone home deck from Scott's 11/25 design -->
 <script src="js/push.js?v=a3796971c6"></script>   <!-- 11/27 alerts when Marvel Magic is closed (Scott: "yes build 4") -->
 <script src="js/app.js?v=e2546fef9d"></script>
+<script src="js/quad.js?v=f2d26cfddb"></script>   <!-- 12/13 Magic 4-Screen (Scott: "4 screen pic and choose what is in 4 screens" -> "Yes, build it") -->
 <script src="js/cast.js?v=d7e43a96cb"></script>   <!-- 11/18 one-tap Google Cast (Scott: "already have google account we paid for") -->
 <script src="/dayhub/voicefill.js" defer></script>   <!-- 11/24 a mic at the right end of every typing box, shared with every app (Scott: "all apps old and new") -->
 <script src="js/membership.js?v=ea45750321"></script>

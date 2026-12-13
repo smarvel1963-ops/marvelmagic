@@ -480,3 +480,20 @@ html.tvapp .htop{padding-right:80px}
 /* 12/05 SUBSCRIPTION SAVER */.svsum{display:flex;flex-wrap:wrap;gap:12px;margin:4px 0 12px}.svsum>div{flex:1;min-width:200px;background:#1E2550;border-radius:12px;padding:10px 14px}.svsum b{display:block;font-size:28px;color:#EDE6FF}.svsum small{color:#C9C3E8}.svsum .svsave{background:#173A2A}.svsum .svsave b{color:#7CF0A8}.svrow{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.svrow .t{flex:1;min-width:0}.svrow .t b{display:block}.svrow small{color:var(--dim)}.svv{font-weight:700;white-space:nowrap}.svrow.ok .svv{color:#7CF0A8}.svrow.warn .svv{color:#FFD45A}.svrow.bad .svv{color:#FF9A9A}.svlater{color:#7FD8FF}
 .svrow .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
 .where .alsoon{margin-left:6px;opacity:.75;font-size:12px}
+/* 12/13 Magic 4-Screen (quad.js) */
+.quadbtn{margin:0 0 10px}
+body.quadon{overflow:hidden}
+#quad{position:fixed;inset:0;z-index:900;background:#05070f;display:flex;flex-direction:column}
+#quad .qhead{display:flex;align-items:center;gap:10px;padding:8px 12px;flex-wrap:wrap}#quad .qhead b{font-size:18px}#quad .qhead .fine{flex:1;opacity:.75}
+#quad .qgrid{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:0 6px 6px;min-height:0}
+#quad .qbox{position:relative;background:#0B1020;border:2px solid #2A3154;border-radius:10px;overflow:hidden;min-height:0}
+#quad .qbox.snd{border-color:#FFC24B;box-shadow:0 0 0 2px #FFC24B55}
+#quad .qbox iframe{width:100%;height:100%;border:0;display:block}
+#quad .qbar{position:absolute;left:0;right:0;bottom:0;display:flex;gap:6px;align-items:center;padding:6px;background:linear-gradient(transparent,#000c);opacity:.25;transition:opacity .2s}
+#quad .qbox:hover .qbar,#quad .qbox:focus-within .qbar,#quad .qbox.snd .qbar{opacity:1}
+#quad .qbar span{flex:1;font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#quad .qbar .btn{min-height:30px;padding:0 10px;font-size:12px}
+#quad .qempty{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:16px;color:#9fb0d8;background:none;border:0;cursor:pointer}
+#quad .qempty span{font-size:46px;line-height:1;color:#FFC24B}#quad .qempty:focus,#quad .qempty:hover{background:#121a33}
+.qpicks{display:flex;flex-wrap:wrap;gap:6px}.qpicks .qpl{min-height:36px;font-size:13px}
+@media (max-width:700px){#quad .qgrid{grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(180px,1fr));overflow-y:auto}}
+#quad .qerr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#0B1020f2;text-align:center;padding:12px}#quad .qerr span{opacity:.8;font-size:13px}
