@@ -230,10 +230,18 @@ if (typeof window.MMNative !== 'undefined') document.documentElement.classList.a
 let myCopy = null, newCopy = false, lastTouch = Date.now();
 ['keydown', 'pointerdown', 'wheel', 'touchstart'].forEach(ev => addEventListener(ev, () => { lastTouch = Date.now(); }, { passive: true }));
 const pageSig = t => { let h = 0; for (let i = 0; i < t.length; i += 7) h = (h * 31 + t.charCodeAt(i)) | 0; return t.length + ':' + h; };
+// BIG GREEN UPDATE BUTTON (Scott 12/15 "remeber all apps supposed to have big green update button at top to update"): shows at the very top the moment
+// a newer copy is out; the 2-minutes-idle reload below still runs for a TV nobody is touching.
+function updBar() {
+  if ($('updBar')) return;
+  const d = document.createElement('div'); d.className = 'updbar'; d.id = 'updBar'; d.innerHTML = '<button type="button">⬆ Update now - new version ready</button>';
+  d.firstChild.onclick = () => { try { sessionStorage.setItem('mm_updated', '1'); } catch {} location.reload(); };
+  document.body.prepend(d); document.documentElement.classList.add('hasupd');
+}
 function checkForUpdate() {
   fetch(location.pathname + '?v=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : null).then(t => {
     if (!t) return; const sig = pageSig(t);
-    if (myCopy === null) myCopy = sig; else if (sig !== myCopy) newCopy = true;
+    if (myCopy === null) myCopy = sig; else if (sig !== myCopy) { newCopy = true; updBar(); }
   }).catch(() => {});
 }
 setInterval(() => {

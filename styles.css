@@ -497,3 +497,8 @@ body.quadon{overflow:hidden}
 .qpicks{display:flex;flex-wrap:wrap;gap:6px}.qpicks .qpl{min-height:36px;font-size:13px}
 @media (max-width:700px){#quad .qgrid{grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(180px,1fr));overflow-y:auto}}
 #quad .qerr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#0B1020f2;text-align:center;padding:12px}#quad .qerr span{opacity:.8;font-size:13px}
+/* BIG GREEN UPDATE BUTTON (Scott 12/15: "remeber all apps supposed to have big green update button at top to update"): a bar at the very top when a newer version is out */
+.updbar { position: sticky; top: 0; z-index: 800; height: 60px; box-sizing: border-box; padding: 6px 12px; background: #06281a; display: flex; justify-content: center; }
+.updbar button { display: block; text-align: center; width: 100%; max-width: 560px; min-height: 48px; border: 0; border-radius: 12px; background: #0b7a35; color: #fff; font: 800 18px/1.2 system-ui, "Segoe UI", sans-serif; cursor: pointer; box-shadow: 0 0 0 2px #35d073; }
+.updbar button:hover, .updbar button:focus-visible { background: #096a2d; outline: 3px solid #fff; outline-offset: 1px; }
+html.hasupd header { top: 60px; } @media (min-width:1000px){ html.hasupd .castbtn { top: 72px; } } html.hasupd #mmTip.small { top: 72px; } html.hasupd .htop, html.hasupd .ezhead { top: 60px; }
