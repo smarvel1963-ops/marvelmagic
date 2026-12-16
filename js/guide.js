@@ -234,6 +234,7 @@ function settingsPage() {
     ${kidsSection()}
     ${kidsOn() ? '' : box('💰 Subscription Saver', saverHtml(), 'stwide')}
     ${box('🕘 Recently opened', recentOpensHtml())}
+    ${kidsOn() || typeof acctBox !== 'function' ? '' : box('🔐 Privacy &amp; account', acctBox(), 'stwide')}
     ${kidsOn() || (typeof tipOnTv === 'function' && tipOnTv()) ? '' : box('📤 Our apps', '<div data-appsend="marvelmagic"></div>', 'stwide')}
     </div>`;
 }
