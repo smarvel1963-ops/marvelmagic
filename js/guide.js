@@ -234,6 +234,7 @@ function settingsPage() {
     ${kidsSection()}
     ${kidsOn() ? '' : box('💰 Subscription Saver', saverHtml(), 'stwide')}
     ${box('🕘 Recently opened', recentOpensHtml())}
+    ${kidsOn() || (typeof tipOnTv === 'function' && tipOnTv()) ? '' : box('📤 Our apps', '<div data-appsend="marvelmagic"></div>', 'stwide')}
     </div>`;
 }
 function recentOpensHtml() {   // 12/05: what each Watch press opened - read the top line to Claude when one goes to the wrong place
