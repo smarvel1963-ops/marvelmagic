@@ -191,6 +191,45 @@ function tvAppBox() {
     + `<button class="btn alt" data-liteforce>${on ? 'Stop always using low-memory mode' : 'Always use low-memory mode'}</button>`;
   return `<section class="glow plain stbox"><h3>📺 TV App</h3>${body}${mem}</section>`;
 }
+// SET UP THIS TV (Scott 12/21: "when you back out of a stream, that always goes back to Marvel Magic no matter what" + "when you move to a
+// new TV or new device, all the settings are not going with it for login to streaming"). What Marvel Magic can carry comes over with the
+// TV code (services, which are set up, lists, favorites - TV_PREFS in sports.js). What only the TV itself can do is listed here: the
+// Back-to-Marvel-Magic switch, each service's app, and signing in to each app once (no app keeps another TV's sign-in).
+let tvAppsAt = 0, tvAppsHave = {};
+const tvPlat = () => { try { return window.MMNative && MMNative.platform ? MMNative.platform() : ''; } catch (e) { return ''; } };
+function tvSvcs() {   // one entry per app: Sling Orange + Blue are one app
+  const seen = new Set(), fire = ['firetv', 'androidtv'].includes(tvPlat());
+  return S.mine.filter(n => (SERVICE_URL[n] || n === 'YouTube') && !(fire && n === 'Samsung TV Plus')).filter(n => { const a = appName(n); if (seen.has(a)) return false; seen.add(a); return true; });
+}
+function tvApps() {   // which of them are on this TV (asking the TV is slow-ish: once a minute, and again after coming back)
+  if (Date.now() - tvAppsAt < 60000) return tvAppsHave;
+  tvAppsAt = Date.now(); const r = {};
+  for (const n of tvSvcs()) { try { r[n] = MMNative.has(n) !== false; } catch (e) { r[n] = true; } }
+  return (tvAppsHave = r);
+}
+// The Fire TV app's Back-to-Marvel-Magic switch (TV app 1.8 says if it is on: MMNative.backHome / setupBackHome)
+function backHomeLine() {
+  const plat = tvPlat(); if (plat !== 'firetv' && plat !== 'androidtv') return '';
+  const tv = plat === 'firetv' ? 'Fire TV' : 'TV';
+  let on = null; try { if (typeof MMNative.backHome === 'function') on = !!MMNative.backHome(); } catch (e) { on = null; }
+  if (on === true) return tvStep(true, 'Back to Marvel Magic: on', 'Backing out of a show, or Home inside one, comes back here. Home again here leaves.');
+  if (on === false) return tvStep(false, 'Back to Marvel Magic: off', `Backing out of a show goes to the ${tv} home screen. Turn it on once: pick Marvel Magic, turn it ON, then press Back.`, '<button class="btn" data-tvbackhome>Turn it on</button>');
+  return tvStep(null, 'Back to Marvel Magic', `So backing out of a show always comes back here: ${tv} Settings › Accessibility › Marvel Magic › On. It turns off if Marvel Magic is force-stopped - turn it on again after.`);
+}
+const tvStep = (ok, title, text, act) => `<div class="tvstep${ok === true ? ' ok' : ok === false ? ' todo' : ''}"><span class="tvn">${ok === true ? '✓' : ok === false ? '!' : '•'}</span><span class="t"><b>${title}</b><small>${text}</small></span>${act || ''}</div>`;
+function newTvBox() {
+  if (!(typeof inTvApp === 'function' && inTvApp())) return '';
+  const signed = me && !me.isAnonymous, who = S.paired ? (S.paired.name || profName()) : '';
+  const mine = S.paired || signed
+    ? tvStep(true, 'Your settings are here', `${S.paired ? 'From ' + esc(who) + (S.paired.pid === 'owner' ? '’s account' : '’s profile') : 'Signed in as ' + esc(me.email || me.displayName || '')}: services, lists, favorites. They stay in step by themselves.`)
+    : tvStep(false, 'Bring your settings from your phone', 'Your services, which ones are set up, lists and favorites. Show a code here and approve it on your phone - nothing to type on this TV.', `<button class="btn" data-paircode>${S.pairCode ? 'New code' : 'Show a TV code'}</button>`);
+  const list = tvSvcs(), have = list.length ? tvApps() : {}, miss = list.filter(n => have[n] === false);
+  const apps = !list.length
+    ? tvStep(null, 'Your apps on this TV', S.paired || signed ? 'No services ticked yet: tick them in Settings › My Services on your phone.' : 'Step 1 brings your services; then this shows which apps this TV still needs.')
+    : tvStep(!miss.length, miss.length ? `Get ${miss.length} app${miss.length === 1 ? '' : 's'} on this TV` : 'Your apps are on this TV', `<span class="tvapps">${list.map(n => have[n] === false ? `<button class="btn alt" data-tvget="${esc(n)}">⬇ ${esc(appName(n))}</button>` : `<span class="tvhas">✓ ${esc(appName(n))}</span>`).join('')}</span>`);
+  const sign = list.length ? tvStep(null, 'Sign in to each app once', 'Every TV needs its own sign-in (the apps keep it on the TV, not in your account). Open each app and sign in; most show a short code - type it on your phone. The buttons below open each one.') : '';
+  return `<section class="glow amber stbox stwide newtv"><h3>📺 Set up this TV</h3><div class="tvsteps">${mine}${backHomeLine()}${apps}${sign}</div>${!S.paired && S.pairCode ? pairPanel() : ''}</section>`;
+}
 function memberBox() {
   const mm = window.mmMembership, join = `<a class="btn gold" href="${WHOP_MM}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Keep the Magic - $4.99/month ›</a>`;
   if (!mm) return `<p style="margin:0 0 8px"><b>30 days free, then $4.99 a month</b> for the whole household. Cancel any time.</p>${join}`;
@@ -203,7 +242,7 @@ function memberBox() {
   return `<p style="margin:0 0 8px"><b>${left ? left + ' free day' + (left === 1 ? '' : 's') + ' left.' : 'Your free days are up.'}</b> Then $4.99 a month for the whole household. Cancel any time.</p><p class="fine" style="margin:0 0 10px">Have a code? Enter it at checkout.</p><div style="display:flex;gap:8px;flex-wrap:wrap">${join}<button class="btn alt" data-mmunlock>Already joined? Unlock</button></div>`;
 }
 function settingsPage() {
-  if (S.paired) return `${pageHero('pwatch', '⚙ SETTINGS', 'This TV', 'Set up for ' + esc(profName()) + '. Nothing to sign in to.')}<div style="margin-top:18px">${signTvBox()}</div><div style="margin-top:18px">${tvAppBox()}</div><div style="margin-top:18px" class="glow plain" ><p>This screen belongs to <b>${esc(profName())}</b> in ${esc((S.house && S.house.name) || 'the household')}. To change it, the household owner removes it in their Settings.</p></div>`;
+  if (S.paired) return `${pageHero('pwatch', '⚙ SETTINGS', 'This TV', 'Set up for ' + esc(profName()) + '. Nothing to sign in to.')}<div style="margin-top:18px">${newTvBox()}</div><div style="margin-top:18px">${signTvBox()}</div><div style="margin-top:18px">${tvAppBox()}</div><div style="margin-top:18px" class="glow plain" ><p>This screen belongs to <b>${esc(profName())}</b> in ${esc((S.house && S.house.name) || 'the household')}. To change it, the household owner removes it in their Settings.</p></div>`;
   if (kidsOn()) return `${pageHero('pwatch', '⚙ SETTINGS', 'Settings', 'Locked while Kids Lock is on.')}<div style="margin-top:18px">${kidsSection()}</div>`;
   const mineT = t => S.teams.some(x => x.path === t.path && x.id === t.id);
   const hits = S.teamHits ? `<div class="teamhits">${S.teamHits.length ? S.teamHits.map((t, i) => `<button class="chip" data-team="${i}" ${mineT(t) ? 'disabled' : ''}>${esc(t.name)} · ${esc(t.league)}${mineT(t) ? ' ✓' : ''}</button>`).join('') : '<p class="fine">No team found.</p>'}</div>` : '';
@@ -213,6 +252,7 @@ function settingsPage() {
   return `<img class="top50ban" src="banner_settings.jpg" alt="Settings - My Settings: tell Marvel Magic what you like. It shapes For You, picks, Sports and alerts">
     <p class="fine stver">Marvel Magic ${esc(typeof mmVer === 'function' ? mmVer() : '')}</p>
     <div class="stgrid">
+    ${newTvBox()}
     ${box('🏠 My Household', houseBox(), 'stwide')}
     ${typeof tipBox === 'function' ? tipBox() : ''}
     ${box('🔔 Alerts', `${typeof pushBox === 'function' ? pushBox() : ''}<p class="fine" style="margin-top:12px">${notif}</p><label class="stck" style="margin-top:8px"><input type="checkbox" data-svcremind ${S.svcRemindOff ? '' : 'checked'}><span>Remind me when I haven't used a paid service for 30 days (again every 30)</span></label>`)}
@@ -364,7 +404,7 @@ function gviewBar(all, by, favs, gv) {
 document.addEventListener('click', e => {
   const t = e.target.closest && e.target.closest('button'); if (!t) return;
   if (t.dataset.gview) { S.gView = t.dataset.gview; save('gView', S.gView); S.gLim = 0; const y = window.scrollY; draw(); window.scrollTo(0, y); const f = document.querySelector(`[data-gview="${S.gView}"]`); if (f) f.focus({ preventScroll: true }); return; }
-  if (t.dataset.favch) { const c = t.dataset.favch; S.favCh = (S.favCh || []).includes(c) ? S.favCh.filter(x => x !== c) : [...(S.favCh || []), c]; save('favCh', S.favCh); const y = window.scrollY; draw(); window.scrollTo(0, y); const f = document.querySelector(`[data-favch="${CSS.escape(c)}"]`); if (f) f.focus({ preventScroll: true }); }
+  if (t.dataset.favch) { const c = t.dataset.favch; S.favCh = (S.favCh || []).includes(c) ? S.favCh.filter(x => x !== c) : [...(S.favCh || []), c]; save('favCh', S.favCh); if (typeof favChanged === 'function') favChanged(); const y = window.scrollY; draw(); window.scrollTo(0, y); const f = document.querySelector(`[data-favch="${CSS.escape(c)}"]`); if (f) f.focus({ preventScroll: true }); }
 });
 // SUBSCRIPTION SAVER (Scott 12/05 "just go down list" - 2.0 plan #4): every paid service ticked in My Services, its monthly price
 // (PRICE in sports.js - approximate, so it says "about"), how often it's opened and when last, and a plain verdict. Barely used = no
