@@ -504,3 +504,9 @@ body.quadon{overflow:hidden}
 html.hasupd header { top: 60px; } @media (min-width:1000px){ html.hasupd .castbtn { top: 72px; } } html.hasupd #mmTip.small { top: 72px; } html.hasupd .htop, html.hasupd .ezhead { top: 60px; }
 /* 12/16 Privacy + account (js/account.js) */
 a.acctbtn{display:inline-flex;align-items:center;text-decoration:none}.acctdlg{max-width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;box-sizing:border-box;padding:20px;border-radius:16px;border:1px solid var(--line);background:#14102a;color:#fff}.acctdlg::backdrop{background:rgba(0,0,0,.7)}.acctdlg h3{margin:0 0 10px}.acctdlg ul{margin:0 0 12px;padding-left:20px}.acctdlg li{margin:4px 0}.acctdlg a{color:#9fd8ff}.acctmsg{min-height:1.3em;font-weight:700}.btn.acctred{background:#b3261e;color:#fff}.btn:disabled{opacity:.45}
+/* 12/21 Set up this TV (guide.js newTvBox): settings from the phone, Back-to-Marvel-Magic switch, apps on this TV, sign in to each */
+.newtv .tvsteps{display:flex;flex-direction:column;gap:2px}.tvstep{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.tvstep:last-child{border-bottom:0}
+.tvstep .t{flex:1;min-width:0}.tvstep b{display:block}.tvstep small{display:block;font-size:13px;color:var(--dim);margin-top:2px}.tvstep .btn{flex:none}
+.tvn{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:900;background:var(--cell);color:var(--dim)}.tvstep.ok .tvn{background:#1F6F4A;color:#fff}.tvstep.todo .tvn{background:var(--gold);color:#1A1200}
+.tvapps{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.tvhas{display:inline-flex;align-items:center;padding:6px 10px;border-radius:10px;background:var(--cell);color:var(--text);font-size:13px}.tvapps .btn{padding:6px 12px;min-height:0;font-size:13px}
+.newtv .pairbox{margin:12px 0 0}
