@@ -545,6 +545,8 @@ document.addEventListener('click', e => {
   else if (t.dataset.svcrate) { svcRateBox(t.dataset.svcrate); }
   else if (t.dataset.thumb != null) { rateBox(items[Number(t.dataset.thumb)]); }
   else if (t.hasAttribute('data-paircode')) { startPair(); }
+  else if (t.dataset.tvget) { const n = t.dataset.tvget; tvAppsAt = 0; try { MMNative.open(SERVICE_URL[n] ? SERVICE_URL[n]('') : 'https://www.youtube.com/', n); } catch {} }   // 12/21 Set up this TV: not on the TV -> its store page
+  else if (t.hasAttribute('data-tvbackhome')) { try { MMNative.setupBackHome(); } catch {} }   // TV app 1.8: the Accessibility switch
   else if (t.dataset.tvsignin) { openWin(ACTIVATE[t.dataset.tvsignin] || '', t.dataset.tvsignin); }
   else if (t.dataset.rmdevice) { const dv = { ...(S.house.devices || {}) }; delete dv[t.dataset.rmdevice]; S.house.devices = dv; saveHouse({ devices: dv }).then(() => draw()).catch(() => {}); draw(); }
   else if (t.dataset.rkind) { S.rkind = t.dataset.rkind; draw(); }

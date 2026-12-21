@@ -261,6 +261,39 @@ function scoreList(uid, item) {   // someone opened a title from another viewer'
 const PERSONAL = ['list', 'ratings', 'history', 'likes', 'moods', 'later', 'order', 'teams', 'actors'];
 const PDEF = { list: [], ratings: {}, history: [], likes: [], moods: [], later: [], order: [], teams: [], actors: [] };
 const pick = () => Object.fromEntries(PERSONAL.map(k => [k, S[k]]));
+// NEW TV, SAME SETTINGS (Scott 12/21: "when you move to a new TV or new device, all the settings are not going with it for login to
+// streaming"). A TV can't use Google sign-in, so it gets the owner's account through the TV code (households/{owner}/profiles/owner).
+// Until now that carried only the lists above; the services came from the household's copy (added to, never taken away) and the rest
+// stayed behind. Now the owner's copy also holds 'prefs': the services, which ones are set up, their order, start dates and hearts, the
+// paid-service reminder switch, favorite channels and the offers switch. A TV set up as the owner takes them as they are.
+// Written in its own step (mergeFields) so it can never stop the lists from saving, and the list writes keep it (mergeFields too).
+const TV_PREFS = ['mine', 'setup', 'rank', 'svcSince', 'svcRate', 'svcRemindOff', 'favCh', 'offersOff'];
+const tvPrefs = () => ({ mine: S.mine, setup: S.setup, rank: S.rank, svcSince: S.svcSince, svcRate: S.svcRate, svcRemindOff: !!S.svcRemindOff, favCh: S.favCh || [], favAt: load('favAt', 0), offersOff: !offersOn() });
+// Favorite channels are starred on the TV as much as on the phone, so they go both ways: the newer list wins (favAt = when it changed).
+function favChanged() {
+  save('favAt', Date.now());
+  if (S.paired && S.paired.pid === 'owner' && me && db) db.collection('households').doc(S.paired.hid).collection('profiles').doc('owner').set({ prefs: { favCh: S.favCh || [], favAt: load('favAt', 0) } }, { mergeFields: ['prefs.favCh', 'prefs.favAt'] }).catch(() => {});
+}
+const profWrite = () => ({ mergeFields: [...PERSONAL, 'at'] });   // the lists only: never wipes the owner's prefs
+const stableJson = v => JSON.stringify(v, (k, x) => x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map(n => [n, x[n]])) : x);   // the database hands maps back in A-Z order
+let lastPrefs = '';
+function pushOwnerPrefs(force) {
+  if (!me || !db || me.isAnonymous || S.prof || S.houseRole !== 'owner') return Promise.resolve();
+  const p = tvPrefs(), j = stableJson(p); if (!force && j === lastPrefs) return Promise.resolve(); lastPrefs = j;
+  return db.collection('households').doc(me.uid).collection('profiles').doc('owner').set({ prefs: p, prefsAt: firebase.firestore.FieldValue.serverTimestamp() }, { mergeFields: ['prefs', 'prefsAt'] }).catch(() => { lastPrefs = ''; });
+}
+function applyTvPrefs(p) {   // on a TV set up as the owner
+  if (!p || typeof p !== 'object') return;
+  const keep = (k, v) => { try { localStorage.setItem('mm_' + k, JSON.stringify(v)); } catch {} };   // straight to this TV: nothing to send back
+  if (Array.isArray(p.mine) && p.mine.length) { S.mine = p.mine.slice(); keep('mine', S.mine); }   // the owner's own ticks, unticks too
+  if (Array.isArray(p.setup)) { S.setup = p.setup.slice(); keep('setup', S.setup); }
+  if (Array.isArray(p.rank) && p.rank.length) { S.rank = p.rank.slice(); keep('rank', S.rank); }
+  if (p.svcSince && typeof p.svcSince === 'object') { S.svcSince = { ...S.svcSince, ...p.svcSince }; keep('svcSince', S.svcSince); }
+  if (p.svcRate && typeof p.svcRate === 'object') { S.svcRate = { ...p.svcRate }; keep('svcRate', S.svcRate); }
+  if (typeof p.svcRemindOff === 'boolean') { S.svcRemindOff = p.svcRemindOff; keep('svcRemindOff', S.svcRemindOff); }
+  if (Array.isArray(p.favCh) && (p.favAt || 0) >= load('favAt', 0)) { S.favCh = p.favCh.slice(); keep('favCh', S.favCh); keep('favAt', p.favAt || 0); }   // unless starred here since
+  if (typeof p.offersOff === 'boolean') keep('offersOff', p.offersOff);
+}
 const houseMember = id => ((S.house && S.house.members) || []).find(m => m.id === id) || null;
 const myMember = () => S.houseRole === 'member' && me && ((S.house && S.house.members) || []).find(m => m.email && m.email === String(me.email || '').toLowerCase()) || null;
 const activeEasy = () => { const m = S.prof ? houseMember(S.prof) : S.paired ? houseMember(S.paired.pid) : myMember(); return !!(m && m.easy); };
@@ -305,6 +338,7 @@ async function startPair() {
 }
 function loadDevice() {
   if (!db || !S.paired || !me) return;
+  S.devAt = Date.now();   // 12/21: read again when Marvel Magic comes back after 10 minutes (mmResume), so the owner's changes arrive
   const H = db.collection('households').doc(S.paired.hid);
   H.get().then(d => {
     if (!d.exists || !(d.data().devices || {})[me.uid]) { S.paired = null; save('paired', null); S.house = null; S.houseRole = null; draw(); return; }   // removed by the owner
@@ -313,7 +347,7 @@ function loadDevice() {
     if (S.house.kidsPin) { S.kids = { ...S.kids, pin: S.house.kidsPin }; }
     const m = houseMember(S.paired.pid); if (m && m.type === 'Kid') S.kids = { ...S.kids, on: true };
     save('kids', S.kids);
-    return H.collection('profiles').doc(S.paired.pid).get().then(pd => { if (pd.exists) { const c = pd.data(); for (const k of PERSONAL) if (c[k] !== undefined) { S[k] = c[k]; try { localStorage.setItem('mm_' + k, JSON.stringify(c[k])); } catch {} } } draw(); loadEps(); });
+    return H.collection('profiles').doc(S.paired.pid).get().then(pd => { if (pd.exists) { const c = pd.data(); for (const k of PERSONAL) if (c[k] !== undefined) { S[k] = c[k]; try { localStorage.setItem('mm_' + k, JSON.stringify(c[k])); } catch {} } if (S.paired.pid === 'owner') applyTvPrefs(c.prefs); } draw(); loadEps(); });
   }).catch(() => draw());
 }
 async function approvePair(code, pid) {
@@ -323,10 +357,11 @@ async function approvePair(code, pid) {
   if (x.at && Date.now() - x.at.toMillis() > 20 * 60000) throw new Error('That code is too old. Press "Show a new code" on the TV.');
   S.house.devices = { ...(S.house.devices || {}), [x.anon]: pid };
   await db.collection('households').doc(me.uid).set({ devices: S.house.devices }, { merge: true });
-  if (pid === 'owner') await db.collection('households').doc(me.uid).collection('profiles').doc('owner').set({ ...pick(), at: firebase.firestore.FieldValue.serverTimestamp() }, { merge: true });   // the TV starts with my lists
+  if (pid === 'owner') { await db.collection('households').doc(me.uid).collection('profiles').doc('owner').set({ ...pick(), at: firebase.firestore.FieldValue.serverTimestamp() }, { merge: true }); await pushOwnerPrefs(true); }   // the TV starts with my lists + settings (12/21)
   await db.collection('pair').doc(code).update({ status: 'approved', hid: me.uid, pid, pname: m ? m.name : (firstName() || 'Me') });
 }
 const pairPanel = () => S.pairCode ? `<section class="pairbox"><div class="lk">📺 SET UP THIS TV</div><div class="pairrow"><div id="pairqr" class="pairqr"></div><div><div class="paircode">${S.pairCode.slice(0, 3)} ${S.pairCode.slice(3)}</div><p><b>Point your phone's camera at the square</b> and tap the link,</p><p>or open Marvel Magic → ⚙ Settings → 🏠 My Household → Add a TV and type the code.</p></div></div><p class="fine">This screen sets itself up as soon as you approve it.</p></section>`
+  : inTvApp() ? `<button class="pairask" data-paircode><span>📺</span><span class="t"><b>New TV? Bring your Marvel Magic here</b><small>Your services, lists and favorites come over from your phone: show a code here, approve it there. Nothing to type on this TV.</small></span><span class="fbgo">Show a TV code ›</span></button>`   // 12/21 a new TV is the owner's own TV too
   : `<button class="pairask" data-paircode><span>📺</span><span class="t"><b>Setting this up for someone else's TV?</b><small>Show a code and approve it from your phone - nothing to sign in to here.</small></span><span class="fbgo">Show a TV code ›</span></button>`;
 // QR + LINK APPROVAL (Scott 11/14): the TV's QR opens #pair=<code> on the phone; signed in as the owner, one tap adds the TV
 function drawPairQr() {
@@ -336,9 +371,16 @@ function drawPairQr() {
 }
 let linkPair = (location.hash.match(/^#pair=(\d{6})$/) || [])[1] || null;
 function maybeApproveFromLink() {
-  if (!linkPair || inTvApp() || S.paired) return;
+  if (!linkPair || inTvApp() || S.paired || !S.authReady) return;   // 12/21: not before the sign-in is known (draw() runs again then)
   const b = $('back'); if (b.open) return;
   if (!me || me.isAnonymous) { b.innerHTML = `<b>📺 Add a TV</b><p>Sign in first, then this TV is added with one tap.</p><div class="act"><button class="btn" data-pairsignin>Sign in with Google</button></div>`; b.querySelector('[data-pairsignin]').onclick = () => { b.close(); acctPress(); }; b.showModal(); return; }
+  if (S.houseRole !== 'owner' && !S.house && !S.houseErr && S.houseLoaded) {   // 12/21: no household yet - make it (just you) and add the TV in one tap (before: nothing happened)
+    const code = linkPair; b.innerHTML = `<b>📺 Add this TV</b><p>Code ${code.slice(0, 3)} ${code.slice(3)}. Your services, lists and favorites go to that TV.</p><p class="fine">Marvel Magic makes your household for it - just you for now. Add people any time in Settings → 🏠 My Household.</p><div class="act"><button class="btn alt" data-px>Cancel</button><button class="btn" data-pmk>Add this TV</button></div>`;
+    const done = () => { linkPair = null; history.replaceState(history.state, '', location.pathname); };
+    b.querySelector('[data-pmk]').onclick = () => { b.close(); done(); let made = false; S.house = { members: [] }; S.houseRole = 'owner'; saveHouse({}).then(() => { made = true; return approvePair(code, 'owner'); }).then(() => { alert('Done! The TV changes by itself in a moment.'); draw(); }).catch(err => { if (!made) { S.house = null; S.houseRole = null; } alert((err && err.message) || 'Could not add that TV. Try again.'); draw(); }); };
+    b.querySelector('[data-px]').onclick = () => { b.close(); done(); };
+    b.showModal(); return;
+  }
   if (S.houseRole !== 'owner') { if (!S.house && S.houseRole === null && !S.houseErr) return; b.innerHTML = `<b>📺 Add a TV</b><p>${S.house ? 'Only the household owner can add a TV.' : 'Make your household first: Settings → 🏠 My Household → Create my household.'}</p><div class="act"><button class="btn" data-px>OK</button></div>`; b.querySelector('[data-px]').onclick = () => { b.close(); linkPair = null; history.replaceState(history.state, '', location.pathname); showTab(10); }; b.showModal(); return; }
   const code = linkPair, opts = [['owner', 'Me (' + (S.house.ownerName || firstName() || 'owner') + ')'], ...((S.house.members || []).map(m => [m.id, m.name]))];
   b.innerHTML = `<b>📺 Add this TV</b><p>Code ${code.slice(0, 3)} ${code.slice(3)}. Who watches on it?</p><div class="pairpick">${opts.map(([id, n]) => `<button class="btn ${id === 'owner' ? '' : 'alt'}" data-pp="${esc(id)}">${esc(n)}</button>`).join('')}</div><div class="act"><button class="btn alt" data-px>Cancel</button></div>`;
@@ -365,12 +407,14 @@ let mirrorTimer = null;
 function pushOwnerMirror() {
   if (!me || !db || me.isAnonymous || S.prof || S.houseRole !== 'owner' || !Object.values((S.house && S.house.devices) || {}).includes('owner')) return;
   clearTimeout(mirrorTimer);
-  mirrorTimer = setTimeout(() => db.collection('households').doc(me.uid).collection('profiles').doc('owner').set({ ...pick(), at: firebase.firestore.FieldValue.serverTimestamp() }).catch(() => {}), 1500);
+  mirrorTimer = setTimeout(() => { db.collection('households').doc(me.uid).collection('profiles').doc('owner').set({ ...pick(), at: firebase.firestore.FieldValue.serverTimestamp() }, profWrite()).catch(() => {}); pushOwnerPrefs(); }, 1500);
 }
 function pullOwnerMirror() {
   if (!me || !db || me.isAnonymous || S.houseRole !== 'owner') return;
   db.collection('households').doc(me.uid).collection('profiles').doc('owner').get().then(d => {
     if (!d.exists) return; const c = d.data(); let ch = false;
+    if (c.prefs && Array.isArray(c.prefs.favCh) && (c.prefs.favAt || 0) > load('favAt', 0)) { S.favCh = c.prefs.favCh.slice(); save('favCh', S.favCh); save('favAt', c.prefs.favAt); }   // starred on my TV
+    if (stableJson(c.prefs || null) !== stableJson(tvPrefs())) pushOwnerPrefs(true);   // 12/21: a TV set up before today gets my settings too
     for (const [k, r] of Object.entries(c.ratings || {})) if (!S.ratings[k] || (r.at || 0) > (S.ratings[k].at || 0)) { S.ratings[k] = r; ch = true; }
     const lk = new Set(S.later.map(l => l.k)); for (const l of (c.later || [])) if (!lk.has(l.k)) { S.later.push(l); ch = true; }
     const hk = new Set(S.history.map(h => h.k)); for (const h of (c.history || [])) if (!hk.has(h.k)) { S.history.push(h); ch = true; }
@@ -384,7 +428,7 @@ function loadHouse() {
   const email = String(me.email || '').toLowerCase();
   db.collection('households').doc(me.uid).get().then(d => {
     if (d.exists) { S.house = { id: d.id, ...d.data() }; S.houseRole = 'owner'; return afterHouse(); }
-    if (!email) return;
+    if (!email) { S.houseLoaded = true; return; }
     return db.collection('households').where('memberEmails', 'array-contains', email).limit(1).get().then(q => {
       if (q.empty) { S.house = null; S.houseRole = null; } else { const h = q.docs[0]; S.house = { id: h.id, ...h.data() }; S.houseRole = 'member'; }
       afterHouse();
@@ -392,7 +436,7 @@ function loadHouse() {
   }).catch(() => { S.houseErr = true; draw(); });
 }
 function afterHouse() {
-  const h = S.house;
+  const h = S.house; S.houseLoaded = true;
   if (S.houseRole === 'owner') pullOwnerMirror();
   // v11/28 (Scott: "thats been done before"): a household made before the relay knew about households is sent once when the owner opens
   // Marvel Magic, and again whenever this device's copy is out of date - no need to edit the household first
